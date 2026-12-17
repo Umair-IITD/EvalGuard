@@ -1,0 +1,138 @@
+{
+  "status": "passed",
+  "offline": true,
+  "file_count": 310,
+  "inventory_sha256": "168c0d36a45494db9c7e60877241bbee2bd09f782f329b1157c62c81bd36d08b",
+  "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+  "freeze_file_sha256": "f4c724002dada69f177fb7fa04d32309e8f93768f19c5520277a94eaf2076f7f",
+  "original_freeze_reconstructed_identically": true,
+  "validate_freeze": true,
+  "validate_vm_preflight": true,
+  "vm_scope": "Frozen recorded fingerprint/evidence binding only; no current machine-specific SSH/config recomputation or live VM check",
+  "public_file_count": 18,
+  "public_bundle_fingerprint": "47af6a683f438e986bae43e0b2bdd41d65d32328da0955f93d596ffae22ad41f",
+  "imports": {
+    "python_files_parsed": 97,
+    "import_nodes_checked": 352,
+    "candidate_modules_executed": false,
+    "scope": "Static imports; bounded actual offline CLI checks are separate"
+  },
+  "exposure": {
+    "credential_findings": [],
+    "path_exposures": [
+      {
+        "path": "RELEASE_VERIFICATION.json",
+        "kinds": [
+          "windows_user_path"
+        ],
+        "classification": "Historical or source-code path metadata; no credential contents; private reviewer only"
+      },
+      {
+        "path": "quality_control/phase3_remediation/public-export-persistent.json",
+        "kinds": [
+          "windows_user_path"
+        ],
+        "classification": "Historical or source-code path metadata; no credential contents; private reviewer only"
+      },
+      {
+        "path": "scripts/guest_runtime/policy.py",
+        "kinds": [
+          "guest_account_path"
+        ],
+        "classification": "Historical or source-code path metadata; no credential contents; private reviewer only"
+      }
+    ],
+    "secret_values_logged": false,
+    "sanitized_originals": false,
+    "limitation": "Pattern scan is defense in depth, not proof that arbitrary data is nonsensitive"
+  },
+  "aggregate": {
+    "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+    "groups": [
+      {
+        "model_id": "gpt-6.2-sol",
+        "model_version": "unavailable",
+        "harness": "Codex CLI over SSH",
+        "harness_version": "0.177.4",
+        "reasoning_effort": "medium",
+        "solver_budget_seconds": 600,
+        "valid_attempts": 5,
+        "successes": 5,
+        "pass_at_1": 1.0,
+        "pass_at_3": 1.0,
+        "provisional": false,
+        "invalid_attempts": 0,
+        "unresolved_attempts": 0,
+        "run_ids": [
+          "codex-3717c0a23db3493798d4e98d51e4b60a",
+          "codex-f23c9d4c209440f0a2fa9405941b0436",
+          "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+          "codex-99298752ff2b4fdea84005b8401ab2ce",
+          "codex-8a800873747e4e97a798c77b369c9ccb"
+        ]
+      }
+    ],
+    "excluded_trials": [],
+    "total_attempts": 5
+  },
+  "trials": [
+    {
+      "run_id": "codex-3717c0a23db3493798d4e98d51e4b60a",
+      "reward": 1,
+      "cases": 469
+    },
+    {
+      "run_id": "codex-f23c9d4c209440f0a2fa9405941b0436",
+      "reward": 1,
+      "cases": 469
+    },
+    {
+      "run_id": "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+      "reward": 1,
+      "cases": 469
+    },
+    {
+      "run_id": "codex-99298752ff2b4fdea84005b8401ab2ce",
+      "reward": 1,
+      "cases": 469
+    },
+    {
+      "run_id": "codex-8a800873747e4e97a798c77b369c9ccb",
+      "reward": 1,
+      "cases": 469
+    }
+  ],
+  "metadata_difference_validated": true,
+  "historical_mutants_detected": 10,
+  "cli_checks": [
+    {
+      "script": "trusted_grade",
+      "exit_code": 0,
+      "help_sha256": "197a8af4909c8e599ec95c6a63f5bd3a76394386e7391cc68fa943dab66e8a32"
+    },
+    {
+      "script": "phase3_validation",
+      "exit_code": 0,
+      "help_sha256": "377d2bccbfb9bb0fcdd99c7bc723def6f61b016ad4f3ef166dd069758366f7b4"
+    },
+    {
+      "script": "reproduce_probes",
+      "exit_code": 0,
+      "help_sha256": "87345e9ae21e21620a670791ba9256a56da7350aeea1ea3a8ba1b0f055ae5d22"
+    },
+    {
+      "script": "export_solver_bundle",
+      "exit_code": 0,
+      "help_sha256": "59f53b24991814ad6b5ecc531cdf8b388a81dde68483ae3ac0b1e25e3e04c09e"
+    },
+    {
+      "script": "calibration_protocol",
+      "exit_code": 0,
+      "help_sha256": "cabf81a517a09a7bd0ba27d92103ebbef5299f9b0eb7f86e4c1698cf755ddd83"
+    }
+  ],
+  "fresh_docker_reproduction": false,
+  "new_provider_requests": false,
+  "candidate_modules_executed_on_host": false,
+  "limitation": "Fresh baseline/oracle Docker reproduction is deferred to Phase 5B; historical receipts are validated offline"
+}

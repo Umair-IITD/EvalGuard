@@ -1,0 +1,58 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "version",
+        "--format",
+        "{{json .Client.Version}} {{json .Server.Version}} {{.Server.Os}} {{.Server.Arch}}"
+      ],
+      "exit_code": 0,
+      "stdout": "\"29.7.2\" \"29.7.2\" linux amd64\n",
+      "stderr": "",
+      "elapsed_seconds": 0.16709820000687614
+    },
+    {
+      "argv": [
+        "docker",
+        "info",
+        "--format",
+        "{{.OSType}} {{.Architecture}} {{.NCPU}} {{.MemTotal}}"
+      ],
+      "exit_code": 0,
+      "stdout": "linux x86_64 12 3933425664\n",
+      "stderr": "",
+      "elapsed_seconds": 1.0830758000083733
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-a",
+        "--no-trunc",
+        "--format",
+        "{{.ID}} {{.State}}"
+      ],
+      "exit_code": 0,
+      "stdout": "29811c99c1f400dccf3389d7122cbd328e29f401f535a0e9403b021889a41dd7 exited\n",
+      "stderr": "",
+      "elapsed_seconds": 0.11595120001584291
+    },
+    {
+      "argv": [
+        "powershell",
+        "-NoProfile",
+        "-Command",
+        "Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory,TotalVisibleMemorySize | ConvertTo-Json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n    \"FreePhysicalMemory\":  897300,\n    \"TotalVisibleMemorySize\":  8052080\n}\n",
+      "stderr": "",
+      "elapsed_seconds": 1.2326322000008076
+    }
+  ],
+  "host_python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "host_executable": "C:\\Python314\\python.exe",
+  "author_volume_free_bytes": 58008866816,
+  "dedicated_evalguard_vm_contacted": false
+}

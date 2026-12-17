@@ -1,0 +1,15 @@
+# Protected supervisor package
+
+This is the bounded root supervisor implementation for Phase3++B2. It is **not deployed** until the administrator reviews and installs the sealed deployment bundle. Install configuration sets `allow_live:false`; it cannot run an EvalGuard solve. No background service is enabled by the coordinator.
+
+The root daemon exposes fixed create/upload/probe/run/status/retrieve/cleanup requests through a root-owned UNIX socket. Requests cannot choose executable paths, unit properties, host destinations or arbitrary commands. Native filesystem policy denies the socket/control directory to solver commands; this denial and peer-root verification need actual deployment probes. UID1001 alone is not isolation.
+
+Root lifecycle files are outside solver-writable workspaces. Fixed systemd249 transient services use UID1001, cgroup KillMode, Delegate=no, bounded memory/tasks/time and a protected GO handshake after populated-cgroup observation. Separately sessionized descendants remain in the same cgroup. Termination requires independent systemd state plus empty/removed previously observed cgroup; main-process exit or a solver marker never suffices. Root-only tombstones forbid trial reuse.
+
+Upload is staged privately as root, then published after safe replacement and ownership changes. Retrieval uses FD-relative no-follow regular-file extraction with existing bounds. Authentication stays in the existing guest Codex home, never copied. Native profile exposes only its nonsecret helper-alias subtree, not auth files or history. Fresh SQLite state, ephemeral exec, ignored user config/rules, disabled memory/skills/web/apps/browser and filtered shell environment prevent intentional reuse; actual behavioral probes remain required.
+
+`install.py` validates the immutable bundle and administrator boundary. Its optional explicit `--start-preflight` starts this specific reviewed unit, without enabling boot startup. Administrator approval is required before executing it. The package contains no hidden verifier/reference/expected benchmark outputs. Only the exact separate public bundle may later reach a solver.
+
+## Phase3++C corrections
+
+Probe homes now live only at /srv/evalguard-trials/<trial>/probe-home, created beneath no-follow root-owned ancestors with fchown on directory descriptors. Root service no longer has /home/evalsolver in ReadWritePaths; existing authentication remains untouched. Denial probes establish UID1001 positive read/write controls and structured operation-stage output using the authenticated policy; startup errors cannot pass. Fresh-state validation requires two distinct actual ephemeral Codex harness thread IDs plus trusted seeded-canary denial and both cleanup receipts. Provider interruptions/resources/capture failures are invalid; only completed normal turns or root-attributed600-second deadlines with real activity/provenance/termination are grade eligible. These corrections require a new immutable deployment; old B2 receipts remain historical.

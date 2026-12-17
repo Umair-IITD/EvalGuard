@@ -1,0 +1,72 @@
+{
+  "step": "baseline",
+  "status": "completed",
+  "actual_cli": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction\\scripts\\trusted_grade.py",
+    "--package",
+    "tasks/eval-comparability-repair/environment/starter/evalguard",
+    "--evidence",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\baseline",
+    "--image",
+    "sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950",
+    "--mode",
+    "staged",
+    "--timeout",
+    "30",
+    "--workers",
+    "4",
+    "--batch-size",
+    "8"
+  ],
+  "wrapper_argv": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\HP\\Desktop\\Liitos-Terminal-Bench\\quality_control\\phase5b-20261216T205126Z\\run_cli_worker.py",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+    "evalguard.phase5b.owner=2f9c5d9e94194cbd98c520726251d032",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\baseline-owned-containers.jsonl",
+    "trusted_grade.py",
+    "--package",
+    "tasks/eval-comparability-repair/environment/starter/evalguard",
+    "--evidence",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\baseline",
+    "--image",
+    "sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950",
+    "--mode",
+    "staged",
+    "--timeout",
+    "30",
+    "--workers",
+    "4",
+    "--batch-size",
+    "8"
+  ],
+  "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+  "authoring_python_environment_removed": true,
+  "exit_code": 0,
+  "stdout": "{\"status\": \"failure\", \"suite_scope\": \"staged\", \"authoritative\": true, \"benchmark_reward\": 0, \"reward\": 0, \"case_count\": 8, \"passed_count\": 3, \"expected_case_count\": 469, \"elapsed_seconds\": 14.509, \"infrastructure_errors\": []}\r\n",
+  "stderr": "",
+  "elapsed_seconds": 15.555135000002338,
+  "started_utc": "2026-12-16T21:01:05.429215+00:00",
+  "finished_utc": "2026-12-16T21:01:20.984357+00:00",
+  "aggregate_window_seconds": 600,
+  "per_case_timeout_seconds": 30,
+  "worker_termination_verified": true,
+  "owned_container_cleanup_verified": true,
+  "cleanup_audit": [
+    {
+      "operation": "list_owned",
+      "exit_code": 0,
+      "container_ids": []
+    },
+    {
+      "operation": "verify_absence",
+      "exit_code": 0,
+      "container_ids": []
+    }
+  ],
+  "owner_label": "evalguard.phase5b.owner=2f9c5d9e94194cbd98c520726251d032",
+  "frozen_runner_files_modified": false
+}

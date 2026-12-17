@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "mock_only": true,
+  "stop_below_max_10GiB_5percent": true,
+  "no_disk_filling_test": true
+}

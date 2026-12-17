@@ -1,0 +1,29 @@
+{
+  "excluded_trials": [],
+  "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+  "groups": [
+    {
+      "harness": "Codex CLI over SSH",
+      "harness_version": "0.177.4",
+      "invalid_attempts": 0,
+      "model_id": "gpt-6.2-sol",
+      "model_version": "unavailable",
+      "pass_at_1": 1.0,
+      "pass_at_3": 1.0,
+      "provisional": false,
+      "reasoning_effort": "medium",
+      "run_ids": [
+        "codex-3717c0a23db3493798d4e98d51e4b60a",
+        "codex-f23c9d4c209440f0a2fa9405941b0436",
+        "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+        "codex-99298752ff2b4fdea84005b8401ab2ce",
+        "codex-8a800873747e4e97a798c77b369c9ccb"
+      ],
+      "solver_budget_seconds": 600,
+      "successes": 5,
+      "unresolved_attempts": 0,
+      "valid_attempts": 5
+    }
+  ],
+  "total_attempts": 5
+}

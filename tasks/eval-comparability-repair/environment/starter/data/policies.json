@@ -1,0 +1,16 @@
+{
+  "policies": [
+    {
+      "policy_id": "exact-match",
+      "version": "1"
+    },
+    {
+      "policy_id": "exact-match",
+      "version": "2"
+    },
+    {
+      "policy_id": "normalized-match",
+      "version": "1"
+    }
+  ]
+}

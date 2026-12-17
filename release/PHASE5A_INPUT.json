@@ -1,0 +1,11 @@
+{
+  "zip_sha256": "552b1ccd8560a687179737c34b825d089a13af686bb9f212af0d913b432c7c8d",
+  "inventory_sha256": "428798c17e34c2f8ff18f7a6f20be5d60f3f57da6ab885dcb315d33eb0dc42e7",
+  "original_files": 303,
+  "document_original_mapping": {
+    "README.md": "provenance/phase5a/README.md",
+    "REPRODUCTION.md": "provenance/phase5a/REPRODUCTION.md",
+    "PORTFOLIO_TIME_LOG.md": "provenance/phase5a/PORTFOLIO_TIME_LOG.md"
+  },
+  "source": "Approved Phase5A ZIP; no authoring .git metadata"
+}

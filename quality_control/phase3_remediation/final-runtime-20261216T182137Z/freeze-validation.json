@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+  "freeze_file_sha256": "f4c724002dada69f177fb7fa04d32309e8f93768f19c5520277a94eaf2076f7f",
+  "producer_exit": 0,
+  "validate_freeze": true,
+  "validate_vm_preflight": true,
+  "actual_coordinator_gates_accepted": true,
+  "coordinator_stopped_before_transport": true,
+  "actual_model_request": false,
+  "protected_service_identity": "dca1b3c9008329187721ed95279cfa02f0302e06adea0ab5dce1ac280816d55e",
+  "vm_config_fingerprint": "85a315ddc0088a219fe44fea590db81ea1f3239fa15ab7b04654c0eec0f8645c",
+  "public_bundle_sha256": "47af6a683f438e986bae43e0b2bdd41d65d32328da0955f93d596ffae22ad41f",
+  "image_id": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+  "case_count": 469,
+  "workers": 4,
+  "batch_size": 8,
+  "budget_seconds": 600,
+  "scope": "Producer and actual consumer agreement; coordinator pre-transport boundary check is not a live trial"
+}

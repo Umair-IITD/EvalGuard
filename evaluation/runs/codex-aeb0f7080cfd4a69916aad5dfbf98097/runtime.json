@@ -1,0 +1,80 @@
+{
+  "command_deadline_seconds": 10,
+  "device_auth_supported": true,
+  "discovery_deadline_seconds": 25,
+  "harness_version": "0.177.4",
+  "help_sha256": {
+    "exec_help": "1a988791a3a34197fbfd00bec7fd9fa064d233bc12e10526b2ae2db433a85dd5",
+    "global_help": "f2fd67261b18257273f3c33e479b0d9e104bac0a8508b7d9e5abbf32fe19fc10",
+    "login_help": "5a7fa99dd2e3db675779d00641867b0ad8ef50327af190bad0a199280af54204",
+    "version": "a4133535fc3cd3904ebf8e13561cfbfd9ef3cb6e3e0f8d530ccb58eceb95e6f4"
+  },
+  "interpreter_identity": {
+    "cleanup_dir_fd": true,
+    "cleanup_symlink_safe": true,
+    "configured_path": "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12",
+    "executable_sha256": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+    "path_integrity": {
+      "/": {
+        "mode": "0o755",
+        "symlink": false,
+        "uid": 0,
+        "writable": false
+      },
+      "/opt": {
+        "mode": "0o755",
+        "symlink": false,
+        "uid": 0,
+        "writable": false
+      },
+      "/opt/evalguard": {
+        "mode": "0o755",
+        "symlink": false,
+        "uid": 0,
+        "writable": false
+      },
+      "/opt/evalguard/python": {
+        "mode": "0o755",
+        "symlink": false,
+        "uid": 0,
+        "writable": false
+      },
+      "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu": {
+        "mode": "0o755",
+        "symlink": false,
+        "uid": 0,
+        "writable": false
+      },
+      "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin": {
+        "mode": "0o755",
+        "symlink": false,
+        "uid": 0,
+        "writable": false
+      },
+      "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": {
+        "mode": "0o755",
+        "symlink": false,
+        "uid": 0,
+        "writable": false
+      }
+    },
+    "resolved_path": "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12",
+    "version": "3.12.16"
+  },
+  "os": "linux",
+  "provider_ok": false,
+  "python_version": "3.12.16",
+  "status": "passed",
+  "supported_flags": [
+    "--ephemeral",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "--json"
+  ],
+  "synthetic": false,
+  "termination_verified": false,
+  "transport_deadline_seconds": 55,
+  "uid": 1001
+}

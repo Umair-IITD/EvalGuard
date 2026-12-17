@@ -1,0 +1,21 @@
+{
+  "original_path": "tasks/eval-comparability-repair/task.toml",
+  "release_path": "release/task.release.toml",
+  "original_sha256": "76c0bf2e5fa935f3757e71052fa4c760cb3e2aecbbe4d297b1c32f65edefeba3",
+  "release_sha256": "5130f516df551c59469acfb37d113390c3b53cbbb84dd0fce75fa5a0c8961811",
+  "release_status": "validated portfolio v1.0; five independent successes; difficulty target not met; Harbor unverified",
+  "changed_fields": [
+    "metadata.status",
+    "verifier.timeout_sec"
+  ],
+  "original_verifier_timeout_seconds": 120,
+  "release_recommended_aggregate_reserve_seconds": 1800,
+  "original_canonical_file_preserved": true,
+  "actual_solver_budget_seconds": 600,
+  "actual_case_timeout_seconds": 30,
+  "actual_workers": 4,
+  "actual_batch_size": 8,
+  "required_cases": 469,
+  "harbor_validated": false,
+  "scope": "Release-only metadata recommendation; does not change frozen host grader or prove Harbor behavior"
+}

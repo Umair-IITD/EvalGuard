@@ -1,0 +1,23 @@
+{
+  "file_count": 18,
+  "files_sha256": {
+    "README.md": "4eb1fb2e10b16169de755dc3e7338a059e2a1eaab7e6687f12a9a1e3546d2803",
+    "RUNNER_NOTES.md": "f3db5c5c18c8501ea7ca74f6be138b09efff480988d106623f8c3c92d9760c45",
+    "data/datasets/control.json": "8aaf09b1caa03827d2d57a80cf8b7ad0406157e11e4f703dac179a24411b857d",
+    "data/datasets/example-v1.json": "509e90c87339a2d10381061a40c3321e9eba793f17582e3a562a29712912a281",
+    "data/datasets/example-v2.json": "86f8cf55ce6ba9cf27950b5042adf3b1c227a29d067edb00379bc3f58dc78277",
+    "data/policies.json": "96db0533134746d4e696e9f823968b414d176e0f928b7f35960135850a44c815",
+    "data/results.jsonl": "ce7e2fa402e3af2bed173eb92f560fca69878282048e0d0f82cca222e1f460ae",
+    "data/runs.json": "3045d5101fec29c176394059aeacef06374b3b76e9eecb417474503c3273ed9f",
+    "evalguard/__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+    "evalguard/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "evalguard/attempts.py": "a214aeea83bd24679bcfb960add64a8eccc54ad4ff1c3d6bb37831c894a87a86",
+    "evalguard/cli.py": "01c7d9930d87c6d214c145c8b62a8f10e369bf4c47673bb87921131b6e250d8f",
+    "evalguard/compatibility.py": "dbc41303c94d2a47158d155fb1a509abf44ebf85da65feb8c5043bda09d53220",
+    "evalguard/loader.py": "df628be30e80c3bbe1131a55b00a7f4dbffa58dbab65cf6b1ffc6bb700c614bf",
+    "evalguard/metrics.py": "c6bebf99d2e35b403eeb443493db5837ae87ef4257342475f243c3e60f95e29e",
+    "evalguard/report.py": "f2091dd2e5c5a06cb14f2f163af630ca5aad2328beaadd76a4df11b095d3c8c8",
+    "evalguard/validation.py": "8aa02460ebdf00c628c777a964a0dcf97745d7da2d3de3eb5369fa2c5de8edd1",
+    "instruction.md": "02712994971f329db1abb61e258932564e115c3f669420d7342ddb421b072d8e"
+  }
+}

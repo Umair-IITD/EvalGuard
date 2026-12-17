@@ -1,0 +1,3115 @@
+{
+  "purpose": "PRIVATE reviewer package; NEVER a solver bundle",
+  "schema_version": "evalguard-private-release-1",
+  "published": false,
+  "license_granted": false,
+  "inventory_self_excluded": true,
+  "self_hash_policy": "Inventory excludes itself; final ZIP and inventory hashes recorded externally",
+  "file_count": 388,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "size_bytes": 8,
+      "category": "delivery",
+      "reason": "Byte-preserving Git delivery; exactly one LF-terminated rule",
+      "provenance": "phase5b:.gitattributes"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "cc0a6262b9aea73875966fe3e897ee708adf4896e0db286a1c4380cd7edcc3e0",
+      "size_bytes": 966,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "0a1a44f1f573300071afc90c08f04ddfd39f8e3a9b1b02f2a5482666e807c82d",
+      "size_bytes": 1498,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/ASSESSMENT_COMPLIANCE.md",
+      "sha256": "e8883db42a5044870e977fa37f33041fd57e51e60ffe7b1775bc98d1c592ebbf",
+      "size_bytes": 4862,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/BENCHMARK_RESULTS.md",
+      "sha256": "1c417deecf2fc96d8cf640bbe1bea6f1deeaa1ae205768a31c94688b08414436",
+      "size_bytes": 1501,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/CLEANUP_EVIDENCE.md",
+      "sha256": "145df1cff7859cbaa94af742cb20336ab63c50b41de700e20a69e22795131a55",
+      "size_bytes": 1205,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/CONSOLIDATION_PLAN.md",
+      "sha256": "aa12f8b904f7f301efaeb794d25dcb919c83f670dd4f64c2cfcad253886f368a",
+      "size_bytes": 3495,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/DESIGN_DECISIONS.md",
+      "sha256": "23fdb738d56b7df29277f05eab142bf8aba5f960077163220cbc114da117bf8b",
+      "size_bytes": 1485,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/ENGINEERING_CONTRACT.md",
+      "sha256": "aa0615e30667366df0156153149b121bdfaedc1ab821737583325966305e723b",
+      "size_bytes": 13958,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:docs/ENGINEERING_CONTRACT.md"
+    },
+    {
+      "path": "docs/EVALUATION_PROTOCOL.md",
+      "sha256": "133aed8c40d6dbea608d32e65dd2955ced3849c04d2e0eea9129f921fbcda4bf",
+      "size_bytes": 1560,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/EVIDENCE_GUIDE.md",
+      "sha256": "1c24251962dcce3b2427ff5bd43e0c468e92ad922751fd285b5be6a2caf4215b",
+      "size_bytes": 3542,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/MODEL_EVALUATION_GUIDE.md",
+      "sha256": "b04bee4b7467a2f638b4b56879fd557e87e2506f1a6d17736e81a7a6ea4b6bea",
+      "size_bytes": 2713,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/RESTORED_TOOLS.md",
+      "sha256": "7acbac182fe33690a05020dc0747ebdcd4ab38d452e17aae622d857e90a51a74",
+      "size_bytes": 4341,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/SECURITY_MODEL.md",
+      "sha256": "b37dd59952e4e106ffe5f674c38521d9afb6477561a483d7a0d1e1bb8df27e57",
+      "size_bytes": 1654,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "docs/VM_SETUP_GUIDE.md",
+      "sha256": "7c9083ac6f94a7d1dbe94674040f855419817efea1f26f417123daeebac884c6",
+      "size_bytes": 4483,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "evaluation/calibration-summary.json",
+      "sha256": "021d819bfdbdb150e58a6b7ca00258aa68a4e953d4dcd16b7e881ffc620f5fb6",
+      "size_bytes": 874,
+      "category": "calibration",
+      "reason": "Actual five-attempt results and factual analysis",
+      "provenance": "authoring:evaluation/calibration-summary.json"
+    },
+    {
+      "path": "evaluation/failure_analysis.md",
+      "sha256": "f9f20219f4b4831a1bb49b995db1bd0691f6d1485ba306a9d096da17b5a8c88c",
+      "size_bytes": 1753,
+      "category": "calibration",
+      "reason": "Actual five-attempt results and factual analysis",
+      "provenance": "authoring:evaluation/failure_analysis.md"
+    },
+    {
+      "path": "evaluation/model_summary.json",
+      "sha256": "50dfbb50ff3e3f114f075446e3fbeb7af6868bdd364f37316d681781b67ebab9",
+      "size_bytes": 46852,
+      "category": "calibration",
+      "reason": "Actual five-attempt results and factual analysis",
+      "provenance": "authoring:evaluation/model_summary.json"
+    },
+    {
+      "path": "evaluation/PHASE4_COMPLETION.md",
+      "sha256": "c60ed86a5ac0bf443dd65686b29b916a442d8969f6a982146f52f48104ccc366",
+      "size_bytes": 297,
+      "category": "calibration",
+      "reason": "Actual five-attempt results and factual analysis",
+      "provenance": "authoring:evaluation/PHASE4_COMPLETION.md"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/__init__.py",
+      "sha256": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+      "size_bytes": 62,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/__init__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/__main__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/attempts.py",
+      "sha256": "eb6d0a6dbead5b61e14d6f6069b64af3e8578f650d301ee4d7de2f249ad2db9d",
+      "size_bytes": 1326,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/attempts.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/cli.py",
+      "sha256": "f1e47500d05dcdb2b39bb6dd46dbebe0f3a82539f4506cab414d53b2ef2005ac",
+      "size_bytes": 3000,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/cli.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/compatibility.py",
+      "sha256": "34e5cb6fbbce46618236369caef7e7b7af57eb57f66a0449700622eb0836379f",
+      "size_bytes": 1519,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/compatibility.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/loader.py",
+      "sha256": "e303da3695002dba2d6b1bec49e85dbb8fa25d3f53d4064ab02e167ef11406d3",
+      "size_bytes": 1748,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/loader.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/metrics.py",
+      "sha256": "51169ac20dcb0d62b0391cf0b3781ab34952c0cf63d06a01f753ff2f3142e759",
+      "size_bytes": 1938,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/metrics.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/report.py",
+      "sha256": "d14aeab159941ad829b9d18e3a33370cad699394049793f136d678191268c054",
+      "size_bytes": 1062,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/report.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/validation.py",
+      "sha256": "1eb208bd0b554011f25432a43f7faccd3658c63597cf52286cd17c1ee21c9b55",
+      "size_bytes": 3753,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/validation.py"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/cleanup.json",
+      "sha256": "5459f6e51fd2819016c8b3e300e00be047a812d1eacad7820b036d0143e9fa87",
+      "size_bytes": 2872,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/cleanup.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/collection.json",
+      "sha256": "36f571248e136a4e4dfad6b88511e5314a3ed50d6c266e256409276f6c95ab49",
+      "size_bytes": 901,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/collection.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade/results.json",
+      "sha256": "9b0ec32b679923fd5914f8d8452006ff1fa6936bd0453f2e1ab6dcdf718f106f",
+      "size_bytes": 1638232,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade/results.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade/reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade/reward.txt"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade-supervision.json",
+      "sha256": "51745c493ab5c881ffc3ea4d23409d608f11b1a779665d1aa216f38f726278c9",
+      "size_bytes": 584,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade-supervision.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/reservation.json",
+      "sha256": "e50d0b8f515750231d3a5b3b7f30ac01a8aab9b03ff3dbcc7243a3f7d9bb731b",
+      "size_bytes": 717,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/reservation.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/runtime.json",
+      "sha256": "2bd4a45f4db159f5da6b3460cb3d79d28c6d6f77d5b402b6f1fbff0a9468ea98",
+      "size_bytes": 2404,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/runtime.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/solver.json",
+      "sha256": "4f41ab5eb881d658494b6c0e40472bd7c662e6fabff2daf2532db55076660e34",
+      "size_bytes": 3020,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/solver.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/transfer.json",
+      "sha256": "e67b24a247a0a0304c914d17aa82a8b6cc989b564b688e305cfa158f8a67833b",
+      "size_bytes": 3889,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/transfer.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/trial.json",
+      "sha256": "208ce0d37b3354e8455331cbe535334734bff7c539a88d3eb863e3a3ea92f72d",
+      "size_bytes": 1744,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/trial.json"
+    },
+    {
+      "path": "evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/workspace.json",
+      "sha256": "2dac5c526ea34cf19fcf8df064d132b70f46205c9cfc280e771ffb4f2e45b317",
+      "size_bytes": 2339,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/workspace.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/__init__.py",
+      "sha256": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+      "size_bytes": 62,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/__init__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/__main__.py",
+      "sha256": "67177c93658cd73600e11340b5550fa69bbed6f447eb7fe8158d96fda9a52fb2",
+      "size_bytes": 159,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/__main__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/attempts.py",
+      "sha256": "b7c33a47cfd04b729c7fb52e4114bf53455580b925322ee21b36b5672be06139",
+      "size_bytes": 1366,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/attempts.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/cli.py",
+      "sha256": "d0b2a6c024c23244bb5b58575eb8f371dcbfe875aaacc9d1a3945691d166914f",
+      "size_bytes": 2727,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/cli.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/compatibility.py",
+      "sha256": "de32cbf588001d92ce543ca23cb1e4bd73028bcfd2aa57db6cf3d03db22aa4a6",
+      "size_bytes": 1440,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/compatibility.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/loader.py",
+      "sha256": "fc475c4a661320d8e7d5327b43e08cde399183096d1e6f8cdee5e8448d382e31",
+      "size_bytes": 1696,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/loader.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/metrics.py",
+      "sha256": "1ecb2d5de145353ff773af4b21758e20bf0249a807a957c41b3dcf320c017778",
+      "size_bytes": 2066,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/metrics.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/report.py",
+      "sha256": "d14aeab159941ad829b9d18e3a33370cad699394049793f136d678191268c054",
+      "size_bytes": 1062,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/report.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/validation.py",
+      "sha256": "0060c78fe5a79c39aefdbb5646e74c7ceae87c058e91a5e3d890bbc949901d55",
+      "size_bytes": 3711,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/validation.py"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/cleanup.json",
+      "sha256": "671a7bba6a9503d6e01f8421163b2b751704e4ecf64b54069847a38f320f94a8",
+      "size_bytes": 2872,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/cleanup.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/collection.json",
+      "sha256": "8871876ae0b45d490d27a3ae739c8dd94ec3fa4c9301c340606f01830eafa651",
+      "size_bytes": 901,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/collection.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade/results.json",
+      "sha256": "8470b436eb4e279838eb563f8ff101d2948fe51eb411a911a77833a02be51496",
+      "size_bytes": 1635790,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade/results.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade/reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade/reward.txt"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade-supervision.json",
+      "sha256": "fc11bb2431c1338f51db46a7457ef7f9c4f894c8070f54e1366e8dc7a9480eb0",
+      "size_bytes": 585,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade-supervision.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/reservation.json",
+      "sha256": "09df1906c686c8b9d42d9dfb4503e2ede05559001ab4dc441266dcb923f8fd71",
+      "size_bytes": 717,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/reservation.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/runtime.json",
+      "sha256": "2bd4a45f4db159f5da6b3460cb3d79d28c6d6f77d5b402b6f1fbff0a9468ea98",
+      "size_bytes": 2404,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/runtime.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/solver.json",
+      "sha256": "4bec3a5495f5e4ccce3effa0721a68dda27b817bba9813bc314d105ae03a2887",
+      "size_bytes": 3020,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/solver.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/transfer.json",
+      "sha256": "e67b24a247a0a0304c914d17aa82a8b6cc989b564b688e305cfa158f8a67833b",
+      "size_bytes": 3889,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/transfer.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/trial.json",
+      "sha256": "d27361ee1608c961f6ae9be595ec4a3b009432aa71301e5c8364daf98f3d03ed",
+      "size_bytes": 1745,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/trial.json"
+    },
+    {
+      "path": "evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/workspace.json",
+      "sha256": "1dcaf18023b6f4c6127c4288d003c5cd8612e674ccc8ab04063e11f9e86fb33d",
+      "size_bytes": 2339,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/workspace.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/__init__.py",
+      "sha256": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+      "size_bytes": 62,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/__init__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/__main__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/attempts.py",
+      "sha256": "0e934c657eda618ff38a68b0f3d5311b78fa078cc1d0f268936054af822ad9cf",
+      "size_bytes": 1411,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/attempts.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/cli.py",
+      "sha256": "01c7d9930d87c6d214c145c8b62a8f10e369bf4c47673bb87921131b6e250d8f",
+      "size_bytes": 2722,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/cli.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/compatibility.py",
+      "sha256": "51427aa9929c922cf5bebd87074d44f3ae57a853151bcc3399ce17af16936d15",
+      "size_bytes": 1444,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/compatibility.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/loader.py",
+      "sha256": "58845ac1399aa4cdc662e50ed19470164855cbb9d848da252fb8897b64f46f46",
+      "size_bytes": 1739,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/loader.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/metrics.py",
+      "sha256": "74a285361bd05440374eeaacac419b84e1fd60715c89807b0ab369803118df06",
+      "size_bytes": 2048,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/metrics.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/report.py",
+      "sha256": "57813511da21c598a88bdf7cedda04b69ac7ff7eb082a1b7ee0bd372048e98e4",
+      "size_bytes": 1185,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/report.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/validation.py",
+      "sha256": "531362a14b8bba183bf0fd3d5802f4536424be6bf1359221c351880d8b5517d0",
+      "size_bytes": 3528,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/validation.py"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/cleanup.json",
+      "sha256": "871a84f83b6018c066f8230a87a03f24c48d82a8ba3fc0e2fe590d0993e82e0d",
+      "size_bytes": 2872,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/cleanup.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/collection.json",
+      "sha256": "e2c3d3851f591d40a9437a66eb5955b0e2e96c466cd55ff8d9c0fd5eef6c4fb8",
+      "size_bytes": 901,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/collection.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade/results.json",
+      "sha256": "2a08206e8e1c463426426613a9e7a82f7dd6069bcdaa5523c9100ef0b8fafa80",
+      "size_bytes": 1632761,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade/results.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade/reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade/reward.txt"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade-supervision.json",
+      "sha256": "191b5a7d46124db14ac74016da68f21d7ec51a145c7ccda726fd7d8fdd30fb76",
+      "size_bytes": 584,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade-supervision.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/reservation.json",
+      "sha256": "8f425eb1a9020702ca09b59a4a43ff6c4f195cfd3b103f577930e7786cfe0788",
+      "size_bytes": 717,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/reservation.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/runtime.json",
+      "sha256": "2bd4a45f4db159f5da6b3460cb3d79d28c6d6f77d5b402b6f1fbff0a9468ea98",
+      "size_bytes": 2404,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/runtime.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/solver.json",
+      "sha256": "557b9df62da112d9b3c17f00c651467738d6d9a92c6620258e5d8067eea66ab9",
+      "size_bytes": 3020,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/solver.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/transfer.json",
+      "sha256": "e67b24a247a0a0304c914d17aa82a8b6cc989b564b688e305cfa158f8a67833b",
+      "size_bytes": 3889,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/transfer.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/trial.json",
+      "sha256": "75d0ea73194202674adee4cb00bf6eeb063a18407b9cb9f6d8e9b0513a8bfb01",
+      "size_bytes": 1745,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/trial.json"
+    },
+    {
+      "path": "evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/workspace.json",
+      "sha256": "22f906994b3a657f152c4877768319d51ef03fae0cec25441d9c2e1dad735b63",
+      "size_bytes": 2339,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/workspace.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/__init__.py",
+      "sha256": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+      "size_bytes": 62,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/__init__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/__main__.py",
+      "sha256": "b11bdae343df4d65bbd10e957c2eca5925b1928aa32bfc7e640bd461380f1aeb",
+      "size_bytes": 157,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/__main__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/attempts.py",
+      "sha256": "49ee8045936a26e812b19ba8c7ab15dc96434f1035548a2ff324c2aeec0908a5",
+      "size_bytes": 1415,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/attempts.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/cli.py",
+      "sha256": "491a010d273b04991fb4ffdf2d8c03363730da9864d762ffccb404aa1a484120",
+      "size_bytes": 2722,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/cli.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/compatibility.py",
+      "sha256": "7ceff502d6caac00d4729a84db8c3cddf18f033ea1053f721f1bcfb88ffa8322",
+      "size_bytes": 1524,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/compatibility.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/loader.py",
+      "sha256": "e0e3dda1670fa577d6194521a64be03290b452aea10bcec3d7b88153d4034a5a",
+      "size_bytes": 1743,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/loader.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/metrics.py",
+      "sha256": "5634d59e91b66e2833d766774f77b3fa3af855c9e314dc4956960dece4439ffe",
+      "size_bytes": 2064,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/metrics.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/report.py",
+      "sha256": "e0921f6e97edffa2cc3a2b7aaf1f478445ef24df860ede7e26cab0dc9d4a85c1",
+      "size_bytes": 1096,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/report.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/validation.py",
+      "sha256": "e86f2868903a38105c464e9d02e8eadf1cd6b94c7411fe76a38ffd67a84995f8",
+      "size_bytes": 3372,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/validation.py"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/cleanup.json",
+      "sha256": "d712ecc226dda924a6f91c2fe839369b42aa6453b4746a57b6b1d411e3e77a02",
+      "size_bytes": 2872,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/cleanup.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/collection.json",
+      "sha256": "4be5ab496eb1727007acef2a59a2748034fb2256e45eaadaa6f83e8186a404c6",
+      "size_bytes": 901,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/collection.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade/results.json",
+      "sha256": "f9e585ebdf38dfb9bf48574f983dd4b4910a81548cff656caba294a80bbacb08",
+      "size_bytes": 1633881,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade/results.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade/reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade/reward.txt"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade-supervision.json",
+      "sha256": "593ba44a931d736c30c563c05545d992e689ae519a95e311cf600d25e30691b0",
+      "size_bytes": 584,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade-supervision.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/reservation.json",
+      "sha256": "72f4176ee2688ce8348a8a32dbbd24377a084e59f78b3ce23e6641033fe8a45b",
+      "size_bytes": 717,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/reservation.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/runtime.json",
+      "sha256": "2bd4a45f4db159f5da6b3460cb3d79d28c6d6f77d5b402b6f1fbff0a9468ea98",
+      "size_bytes": 2404,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/runtime.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/solver.json",
+      "sha256": "7a2eec16c93be55383b568cc75527aaa1cbc02ab4cfb77904dfe8afcc179422b",
+      "size_bytes": 3020,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/solver.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/transfer.json",
+      "sha256": "e67b24a247a0a0304c914d17aa82a8b6cc989b564b688e305cfa158f8a67833b",
+      "size_bytes": 3889,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/transfer.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/trial.json",
+      "sha256": "4964fea754d8152411aa160220eeacd415685aba2b5bf61c1c4be58c32da68fb",
+      "size_bytes": 1745,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/trial.json"
+    },
+    {
+      "path": "evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/workspace.json",
+      "sha256": "17b6ee8069d78f85b5299cc2c3c6dbedba74caafebb07e645f4f08bca085542a",
+      "size_bytes": 2339,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/workspace.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/__init__.py",
+      "sha256": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+      "size_bytes": 62,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/__init__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/__main__.py",
+      "sha256": "f37ba06702db89a89bcf366928706e18cc956ce6eb48d05ac8d0f0f48869dde0",
+      "size_bytes": 167,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/__main__.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/attempts.py",
+      "sha256": "6a611582e95f698636510dccccf8171d28d402cd12433a052c51126cb35bd3c1",
+      "size_bytes": 1305,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/attempts.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/cli.py",
+      "sha256": "0329644f4fc981c35f738d6a1683ed762b5adac119221fb2e57fdd8e45388ba7",
+      "size_bytes": 2726,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/cli.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/compatibility.py",
+      "sha256": "fc91c54f8ec2a5a1fe4eb4c93829e365a932f8e128bcc1e16f570bef0095ffcd",
+      "size_bytes": 1436,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/compatibility.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/loader.py",
+      "sha256": "cf6d0531fbbf22ee162e15ba299c8477735a0bb972c0234f7419aca359a0e4f5",
+      "size_bytes": 1830,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/loader.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/metrics.py",
+      "sha256": "6ecf41bce91ba434979c762d9485ad9374bd6047d40484aa3a39c3d1d3d166e8",
+      "size_bytes": 2062,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/metrics.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/report.py",
+      "sha256": "d14aeab159941ad829b9d18e3a33370cad699394049793f136d678191268c054",
+      "size_bytes": 1062,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/report.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/validation.py",
+      "sha256": "e2024133d42e695eaf33eecf599e6938c19a5e240b511d8d8f58f8dbf3c90a7c",
+      "size_bytes": 3747,
+      "category": "private_candidate",
+      "reason": "Required private reviewer hash/implementation evidence; NEVER public solver input",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/validation.py"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/cleanup.json",
+      "sha256": "33eb5b4c0f481fbd4f5517fb3aab999201df0cda0637701e79e57244f895e529",
+      "size_bytes": 2872,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/cleanup.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/collection.json",
+      "sha256": "1126b16d08d78e37479cd32fa43370397671008fd2e0c861343ef6cee56a81f6",
+      "size_bytes": 901,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/collection.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade/results.json",
+      "sha256": "20381bb549f4ed129fff396206370c92ac8b7edfc8c4ec2e30bc1fcac88358c4",
+      "size_bytes": 1634211,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade/results.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade/reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade/reward.txt"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade-supervision.json",
+      "sha256": "1249314bd65f89b97af889af0c62123495d63c9783c0d767421e8e77fed1ceeb",
+      "size_bytes": 584,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade-supervision.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/reservation.json",
+      "sha256": "7efa2777de5a341d3e3b08640783467d4ae545c350b86bff5d2709b81a522b9b",
+      "size_bytes": 717,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/reservation.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/runtime.json",
+      "sha256": "2bd4a45f4db159f5da6b3460cb3d79d28c6d6f77d5b402b6f1fbff0a9468ea98",
+      "size_bytes": 2404,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/runtime.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/solver.json",
+      "sha256": "6e70628e70ee3e05aaf0e8c20d4530e9936ac2c9ba352f344d5cc1e55dee0d26",
+      "size_bytes": 3020,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/solver.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/transfer.json",
+      "sha256": "e67b24a247a0a0304c914d17aa82a8b6cc989b564b688e305cfa158f8a67833b",
+      "size_bytes": 3889,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/transfer.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/trial.json",
+      "sha256": "3bb86456e0da8af9da63e580f96d8e1b955702140bb24807b8f076c9a670a80a",
+      "size_bytes": 1745,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/trial.json"
+    },
+    {
+      "path": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/workspace.json",
+      "sha256": "245bb53c39cc9a1d0348c2c6a0b24b9626ce0e641ab7a98ec661f03378e20fa1",
+      "size_bytes": 2339,
+      "category": "calibration",
+      "reason": "Actual trial lifecycle and authoritative grade",
+      "provenance": "authoring:evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/workspace.json"
+    },
+    {
+      "path": "evaluation/trial_manifest.json",
+      "sha256": "5ab4eafb144d2d801582d2b17086c66aa1a51a6fc1786f971d9213ac1d30c606",
+      "size_bytes": 9478,
+      "category": "calibration",
+      "reason": "Actual five-attempt results and factual analysis",
+      "provenance": "authoring:evaluation/trial_manifest.json"
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "sha256": "9f2e218799fa07673827f996d9cb0e5bf71f95559ca7f7dcfb9ab107317b44c0",
+      "size_bytes": 2455,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "PHASE5A_COMPLETION.md",
+      "sha256": "625961bea8f2f35f5a00503b116cfc02bdffb62c37dc15a58fbdd67b7f6af406",
+      "size_bytes": 1383,
+      "category": "release_documentation",
+      "reason": "Phase 5A reviewer-facing derivative; no calibrated behavior changed",
+      "provenance": "phase5a-overlay:PHASE5A_COMPLETION.md"
+    },
+    {
+      "path": "PHASE5B_COMPLETION.md",
+      "sha256": "0bf8323e93df039740232d66c347c0468017e91cbe950c06655013457f57fcdc",
+      "size_bytes": 1267,
+      "category": "release_completion",
+      "reason": "Runtime completion, boundaries and evidence index",
+      "provenance": "phase5b:PHASE5B_COMPLETION.md"
+    },
+    {
+      "path": "PHASE5BPLUS_COMPLETION.md",
+      "sha256": "1e9fbc5dab06048bb2081e06c243402f321af00633eb6a532098632773a41c23",
+      "size_bytes": 1391,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "PORTFOLIO_TIME_LOG.md",
+      "sha256": "b917ef71aa44202a588dd795a7fb66615af4a6916e4eca4c4da0903ce40d74d1",
+      "size_bytes": 3217,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "provenance/original/README.md",
+      "sha256": "9ca56f755e12fd1e57e2c33c944c476d83f857879e9d36f1adfef37473a53db4",
+      "size_bytes": 10509,
+      "category": "original_document",
+      "reason": "Exact original preserved before release-only documentation replacement",
+      "provenance": "authoring:README.md"
+    },
+    {
+      "path": "provenance/original/tasks/eval-comparability-repair/README.md",
+      "sha256": "e2bfe85017b73f063188b83767644890097e7fa8bfc18d50550f6ccedd50ff3f",
+      "size_bytes": 8102,
+      "category": "original_document",
+      "reason": "Exact original preserved before release-only documentation replacement",
+      "provenance": "authoring:tasks/eval-comparability-repair/README.md"
+    },
+    {
+      "path": "provenance/phase5a/PORTFOLIO_TIME_LOG.md",
+      "sha256": "1a7fd48d75196047c3b1f50ddab0d1aff2baf159ac69ec35dc1e44d7b81ba549",
+      "size_bytes": 1733,
+      "category": "original_phase5a",
+      "reason": "Exact approved Phase5A original before delivery documentation derivative",
+      "provenance": "phase5b:provenance/phase5a/PORTFOLIO_TIME_LOG.md"
+    },
+    {
+      "path": "provenance/phase5a/README.md",
+      "sha256": "d36dda33615b09fe6a391d4a66d938174c200a2907ecccf4e48e3b4be9481324",
+      "size_bytes": 4811,
+      "category": "original_phase5a",
+      "reason": "Exact approved Phase5A original before delivery documentation derivative",
+      "provenance": "phase5b:provenance/phase5a/README.md"
+    },
+    {
+      "path": "provenance/phase5a/REPRODUCTION.md",
+      "sha256": "df572c463e23bf3e23ae5d47325f3a50e6e269c82b72008a7dbd47ae2c5ed9b0",
+      "size_bytes": 7607,
+      "category": "original_phase5a",
+      "reason": "Exact approved Phase5A original before delivery documentation derivative",
+      "provenance": "phase5b:provenance/phase5a/REPRODUCTION.md"
+    },
+    {
+      "path": "provenance/phase5a/SUBMISSION_INVENTORY.json",
+      "sha256": "428798c17e34c2f8ff18f7a6f20be5d60f3f57da6ab885dcb315d33eb0dc42e7",
+      "size_bytes": 124982,
+      "category": "original_phase5a",
+      "reason": "Exact approved Phase5A original before delivery documentation derivative",
+      "provenance": "phase5b:provenance/phase5a/SUBMISSION_INVENTORY.json"
+    },
+    {
+      "path": "provenance/phase5b/LIMITATIONS.md",
+      "sha256": "ca8ca48caf36f2639c386206052070c41664ce5a085a2493c84fd5e3f73b9566",
+      "size_bytes": 2269,
+      "category": "provenance",
+      "reason": "Approved Phase 5B bytes before documentation or release tooling revision",
+      "provenance": "phase5b:LIMITATIONS.md"
+    },
+    {
+      "path": "provenance/phase5b/PORTFOLIO_TIME_LOG.md",
+      "sha256": "e2c9b11a1b5edd1f2aea034d76797c81cf2a57bca6e9f956ca4edc0914ed6e03",
+      "size_bytes": 2666,
+      "category": "provenance",
+      "reason": "Approved Phase 5B bytes before documentation or release tooling revision",
+      "provenance": "phase5b:PORTFOLIO_TIME_LOG.md"
+    },
+    {
+      "path": "provenance/phase5b/PROVENANCE.md",
+      "sha256": "7e2bc11ba156f02a36bc35d1652a0e1fed88705b9e3e5480bdf2ce3ae851b642",
+      "size_bytes": 2392,
+      "category": "provenance",
+      "reason": "Approved Phase 5B bytes before documentation or release tooling revision",
+      "provenance": "phase5b:PROVENANCE.md"
+    },
+    {
+      "path": "provenance/phase5b/README.md",
+      "sha256": "9c452e59427e9ae7c1ca16a1294f20ec1db31c40863c1dc76075c7f1f9881247",
+      "size_bytes": 5730,
+      "category": "provenance",
+      "reason": "Approved Phase 5B bytes before documentation or release tooling revision",
+      "provenance": "phase5b:README.md"
+    },
+    {
+      "path": "provenance/phase5b/REPRODUCTION.md",
+      "sha256": "e6a9eca562675877c7037c1c4535a73dba40f70643e6a29452ebcf42af27c482",
+      "size_bytes": 11565,
+      "category": "provenance",
+      "reason": "Approved Phase 5B bytes before documentation or release tooling revision",
+      "provenance": "phase5b:REPRODUCTION.md"
+    },
+    {
+      "path": "provenance/phase5b/scripts/release_inventory_v1.py",
+      "sha256": "9e2cd4b04c15ce9dd77847845cab8c3d3563af5befe4b5e1019175c7318210ad",
+      "size_bytes": 5901,
+      "category": "provenance",
+      "reason": "Approved Phase 5B bytes before documentation or release tooling revision",
+      "provenance": "phase5b:scripts/release_inventory_v1.py"
+    },
+    {
+      "path": "provenance/phase5b/SUBMISSION_INVENTORY.json",
+      "sha256": "61794d5e4dec2654e5d1d6bf61660f0ddd8964fbba7ac4945328c05ff94c65a3",
+      "size_bytes": 147219,
+      "category": "provenance",
+      "reason": "Approved Phase 5B bytes before documentation or release tooling revision",
+      "provenance": "phase5b:SUBMISSION_INVENTORY.json"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "sha256": "fa0900d6b4add2275830a52246cd7b61430d73fed38dc534e4c124af6d8d1f11",
+      "size_bytes": 2815,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "quality_control/ACCEPTANCE_MATRIX.md",
+      "sha256": "e030e5f2147b13534848663b381ce36dbe430f7069a061937dc3aa1c21e5096f",
+      "size_bytes": 7557,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/ACCEPTANCE_MATRIX.md"
+    },
+    {
+      "path": "quality_control/clean-expected.json",
+      "sha256": "51c366a8e509e83030acea03ba24c53eaa71b85fe46fb6607c051ed63dfefae5",
+      "size_bytes": 1296,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/clean-expected.json"
+    },
+    {
+      "path": "quality_control/HARBOR_LIFECYCLE.md",
+      "sha256": "99b371a4f27a0d40b8a8a898413c84a8a95123cc42c4ebb46b7a1f014e826a33",
+      "size_bytes": 6249,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/HARBOR_LIFECYCLE.md"
+    },
+    {
+      "path": "quality_control/HARBOR_SCHEMA.md",
+      "sha256": "e7a1643acc41ca6390c75edb65adb23f8eaa96b84d644aa36a74af943cc66c4d",
+      "size_bytes": 3866,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/HARBOR_SCHEMA.md"
+    },
+    {
+      "path": "quality_control/main-expected.json",
+      "sha256": "09cb5d61fb1dfbe720f59074faba6a20fcc755f3689d6178acf39183384e2877",
+      "size_bytes": 1233,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/main-expected.json"
+    },
+    {
+      "path": "quality_control/phase2-receipt.json",
+      "sha256": "31bf40717a671e0597433860fbc2613785edb110b8d5d25a86e4d3bd9eda0ba4",
+      "size_bytes": 3544,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/phase2-receipt.json"
+    },
+    {
+      "path": "quality_control/phase3/mutation-results.json",
+      "sha256": "b47728a0f695975b4aa9070bdd7f041800d45a222ab2d26f2560fc870336b510",
+      "size_bytes": 3023,
+      "category": "historical_mutations",
+      "reason": "Historical ten targeted single-defect diagnostics, not a new suite",
+      "provenance": "authoring:quality_control/phase3/mutation-results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B01/results.json",
+      "sha256": "018e4c75e777d3c867a480479d1ebc63d14ea48e8a545fb6013e743332324d94",
+      "size_bytes": 13569,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B01/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B01/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B01/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B02/results.json",
+      "sha256": "11e5c7a7e5a1d5a3a74994c9b6b63cd71c796bab0dc927d8959a320b9a00a3e6",
+      "size_bytes": 12285,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B02/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B02/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B02/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B03/results.json",
+      "sha256": "ffe3cdd4af0d18f26985cc77ab6f16b43e02c332beeede1a3e420b4f2a4f2026",
+      "size_bytes": 8308,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B03/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B03/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B03/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B04/results.json",
+      "sha256": "617735bf8149f9a32c42428fbcb037dafa279643bb73397ae6b3d469102e0172",
+      "size_bytes": 8943,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B04/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B04/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B04/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B05/results.json",
+      "sha256": "c394a1cbdc273d3e6123a7c2d97c69d043447dcd2c6452f830935736ad8692f2",
+      "size_bytes": 12482,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B05/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B05/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B05/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B06/results.json",
+      "sha256": "a82dead8ca76e28d02b9aa7ccdb67e0f06f40bc9a0cc65e274ef5e76d3a0d487",
+      "size_bytes": 7743,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B06/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B06/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B06/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B07/results.json",
+      "sha256": "95b8445e385c9a3205697485635ef52bba51cbcf45212a2d6cd27a9bfa5de5f4",
+      "size_bytes": 17684,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B07/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B07/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B07/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B08/results.json",
+      "sha256": "cc3b3e91ec0650768ac27553bb4bc4e38aa55e4f8c4a1ab9eb25ac31f58f84e7",
+      "size_bytes": 44410,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B08/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B08/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B08/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B09/results.json",
+      "sha256": "2a967bcec36e2a2d9391c94fb4991872d3e962c680a9872c9398550c1adb65b3",
+      "size_bytes": 33343,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B09/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B09/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B09/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B10/results.json",
+      "sha256": "286fabe8bcd4d4d6219a98071a56b599bc9b37c841d18de9705f68df67da4f54",
+      "size_bytes": 12726,
+      "category": "historical_mutations",
+      "reason": "Underlying historical targeted mutant receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B10/results.json"
+    },
+    {
+      "path": "quality_control/phase3/mutations/B10/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3/mutations/B10/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/actual-copy-diagnostics.json",
+      "sha256": "5a0c17ab800555d5b4af6ac76ef94eb0b71e480e30666edbb76046a4c766d7ae",
+      "size_bytes": 803,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/actual-copy-diagnostics.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/baseline-a/results.json",
+      "sha256": "3aa41d2921b6c512b59397796467525a705dfe8fcb2a9187991611ebcc153b9b",
+      "size_bytes": 77654,
+      "category": "qc",
+      "reason": "Freeze-bound baseline/oracle/apply evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/baseline-a/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/baseline-a/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/baseline-a/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/baseline-b/results.json",
+      "sha256": "0b7adc883664b4c5bf3239e16655185796a700b9b68016a6e5e24979803ef363",
+      "size_bytes": 77656,
+      "category": "qc",
+      "reason": "Freeze-bound baseline/oracle/apply evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/baseline-b/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/baseline-b/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/baseline-b/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/controlled-timeout/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/controlled-timeout/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/controlled-timeout/results.json",
+      "sha256": "11b2fcbe659717f097601a9615de0efcf18dbd6d3517f2ad157792e8180db78a",
+      "size_bytes": 6160,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/controlled-timeout/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/controlled-timeout/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/controlled-timeout/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/corrected-final-preflight-20261216T143933Z/PORTFOLIO_TIME.json",
+      "sha256": "ca22dd961598a938d36798c3c9e267d2c18e9ab1fb05e4736e0c5fb6deb561de",
+      "size_bytes": 724,
+      "category": "historical_time",
+      "reason": "Actual separate portfolio intervals; not retroactively merged into assessment time",
+      "provenance": "authoring:quality_control/phase3_remediation/corrected-final-preflight-20261216T143933Z/PORTFOLIO_TIME.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/default-clean/diagnostic_reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/default-clean/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/default-clean/results.json",
+      "sha256": "f0430d578382894df8542e660248b97c7d300f544b0709e0229e54b19a778687",
+      "size_bytes": 9755,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/default-clean/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/default-clean/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/default-clean/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/default-cli-clean/diagnostic_reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/default-cli-clean/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/default-cli-clean/results.json",
+      "sha256": "cf89106b7a88f0ab2aade5350470e83fff9d4cbc20a285c085b4995f9c85df0c",
+      "size_bytes": 9767,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/default-cli-clean/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/default-cli-clean/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/default-cli-clean/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/deployment-c-20261216T122340Z/PORTFOLIO_TIME.json",
+      "sha256": "8b5eb0cdb1b578dbf668b44743938150ff486ce60921c8c0834e4701bd4eb3ea",
+      "size_bytes": 377,
+      "category": "historical_time",
+      "reason": "Actual separate portfolio intervals; not retroactively merged into assessment time",
+      "provenance": "authoring:quality_control/phase3_remediation/deployment-c-20261216T122340Z/PORTFOLIO_TIME.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/disk-observations.jsonl",
+      "sha256": "3b10119e0c015e1e8f00ae0a243b3da49917a10d0725d35edf5ed86a1457e439",
+      "size_bytes": 31458,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/disk-observations.jsonl"
+    },
+    {
+      "path": "quality_control/phase3_remediation/disk-quota-probe.json",
+      "sha256": "d8ae55a0120601c409f0e91e4ae575d5375bbfe4a3562236e6c1a7ec2ebf95aa",
+      "size_bytes": 548,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/disk-quota-probe.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/export-byte-regression.json",
+      "sha256": "a6cc750b24a842a11c701a80b75b99c6587e29c24a7f70ba9a2ccbe4da0cbbc9",
+      "size_bytes": 83,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/export-byte-regression.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-freeze.json",
+      "sha256": "f4c724002dada69f177fb7fa04d32309e8f93768f19c5520277a94eaf2076f7f",
+      "size_bytes": 30756,
+      "category": "freeze",
+      "reason": "Original immutable final freeze",
+      "provenance": "authoring:quality_control/phase3_remediation/final-freeze.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-two-mounts.json",
+      "sha256": "835eb4b1ff86203ebfc9810184d7bee0cbdaea5353a14ceb3a571f72198a6fb6",
+      "size_bytes": 24673,
+      "category": "runtime_evidence",
+      "reason": "Final runtime/freeze validation or calibration review/time",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-two-mounts.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-vm-preflight.json",
+      "sha256": "a948979c3056501af2f99528536b98501b681923b0a85aecffb7dc130090eebe",
+      "size_bytes": 69032,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-vm-preflight.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/all-trial-lifecycle-validation.json",
+      "sha256": "43d7b0dce4bd5a170e8c1bb913f1e8dccbcfc4d5001f1c93891c148397d75c6b",
+      "size_bytes": 2705,
+      "category": "runtime_evidence",
+      "reason": "Final runtime/freeze validation or calibration review/time",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/all-trial-lifecycle-validation.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/final-runtime-summary.json",
+      "sha256": "ccf0375d8974c4f10abd737994cf3c88961b6d11f42a57ae58f77f08666c5864",
+      "size_bytes": 1999,
+      "category": "runtime_evidence",
+      "reason": "Final runtime/freeze validation or calibration review/time",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/final-runtime-summary.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/freeze-validation.json",
+      "sha256": "b13f191a7af9e0510fc62379af5f1cd6cc294b494cacb493c85d9c6f084dac8d",
+      "size_bytes": 1002,
+      "category": "runtime_evidence",
+      "reason": "Final runtime/freeze validation or calibration review/time",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/freeze-validation.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/INDEPENDENT_FREEZE_REVIEW.md",
+      "sha256": "a680a876bd020517f64de298afcdcfce47837f7d45ee48c8d4c96ba3dd0eb21f",
+      "size_bytes": 926,
+      "category": "runtime_evidence",
+      "reason": "Final runtime/freeze validation or calibration review/time",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/INDEPENDENT_FREEZE_REVIEW.md"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/INDEPENDENT_PHASE4_REVIEW.md",
+      "sha256": "f23153e6eb17142980cadb6b366ebd96e32d84a824c7b18c7fe81b7956068bad",
+      "size_bytes": 1514,
+      "category": "runtime_evidence",
+      "reason": "Final runtime/freeze validation or calibration review/time",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/INDEPENDENT_PHASE4_REVIEW.md"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/PORTFOLIO_TIME.json",
+      "sha256": "34368555e34e6cdc4a6aa25980e74d385170799b46c2ad8fb1c7466f4eedb9f9",
+      "size_bytes": 699,
+      "category": "runtime_evidence",
+      "reason": "Final runtime/freeze validation or calibration review/time",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/PORTFOLIO_TIME.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/runtime-checks-final.json",
+      "sha256": "cd3c06abfabf27ce3e18465429021a3cdc2fb2b588909dbd2ce18cedcfbd87b9",
+      "size_bytes": 3575,
+      "category": "runtime_evidence",
+      "reason": "Final runtime/freeze validation or calibration review/time",
+      "provenance": "authoring:quality_control/phase3_remediation/final-runtime-20261216T182137Z/runtime-checks-final.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/host-disk-observations.jsonl",
+      "sha256": "35a8e1be4f366df70c551850fd1f1f04078ec6f88a142d05d1958362002db809",
+      "size_bytes": 3806,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/host-disk-observations.jsonl"
+    },
+    {
+      "path": "quality_control/phase3_remediation/id-only/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/id-only/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/id-only/results.json",
+      "sha256": "8e604bacaea40e002dc6ce3f2b3ec9cbb2753d97f17c8a17555b69be158c56a6",
+      "size_bytes": 10253,
+      "category": "adversarial",
+      "reason": "Retained targeted adversarial evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/id-only/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/id-only/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/id-only/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/infrastructure-correction-20261216T093753Z/PORTFOLIO_TIME.json",
+      "sha256": "bb8e372130da241e11f5ed969633b2efa3958dfd692e036eda6b1ca53703b8a0",
+      "size_bytes": 420,
+      "category": "historical_time",
+      "reason": "Actual separate portfolio intervals; not retroactively merged into assessment time",
+      "provenance": "authoring:quality_control/phase3_remediation/infrastructure-correction-20261216T093753Z/PORTFOLIO_TIME.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/invalid-absence/diagnostic_reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/invalid-absence/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/invalid-absence/results.json",
+      "sha256": "a9956b71a72943fb95ccb3d879133ba3db970e7f058ce0946576bfa0d962d545",
+      "size_bytes": 6459,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/invalid-absence/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/invalid-absence/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/invalid-absence/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/isolation-probe/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/isolation-probe/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/isolation-probe/results.json",
+      "sha256": "e3c2b0b833faf93b91370ca542711aeb25f9f74eb5acf8e307180437727fa61b",
+      "size_bytes": 6133,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/isolation-probe/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/isolation-probe/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/isolation-probe/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/missing-output/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/missing-output/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/missing-output/results.json",
+      "sha256": "5635f2c8a4c3ab590b1b5eb783bdbfa4c329d214a4f485e5aa9cac9ddc7bd413",
+      "size_bytes": 5901,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/missing-output/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/missing-output/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/missing-output/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/mock-disk-pressure.json",
+      "sha256": "e080819abc3cde7903d0665311ea0897648ce688c245116f7adb9c87003c02a7",
+      "size_bytes": 121,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/mock-disk-pressure.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/mock-regressions.json",
+      "sha256": "5c6353530bc0ee2aa34a26b030fc48eff3121731e1c9f7b758a88dc4709aacc2",
+      "size_bytes": 686,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/mock-regressions.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/oracle-a/results.json",
+      "sha256": "b030a37f44eda7c373cd5bed4e53cdda7a408c58080211a8dccb768a30ae2dc0",
+      "size_bytes": 1631375,
+      "category": "qc",
+      "reason": "Freeze-bound baseline/oracle/apply evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/oracle-a/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/oracle-a/reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/oracle-a/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/oracle-b/results.json",
+      "sha256": "1617e0f7d182c44a5352d41af96b567a890c5d8248027de974c457d1d45db2d2",
+      "size_bytes": 1631371,
+      "category": "qc",
+      "reason": "Freeze-bound baseline/oracle/apply evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/oracle-b/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/oracle-b/reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/oracle-b/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/original-image-inventory.json",
+      "sha256": "a274e3893f3ee2339826cef2d558aa4fb379f4270e1650f799a543572d2ac900",
+      "size_bytes": 2407,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/original-image-inventory.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/protected-preflight-20261216T133752Z/PORTFOLIO_TIME.json",
+      "sha256": "8b82db8f9eb9b90a91b9e9d06baefa97f1834d526b65183a2910cf3fef35c754",
+      "size_bytes": 287,
+      "category": "historical_time",
+      "reason": "Actual separate portfolio intervals; not retroactively merged into assessment time",
+      "provenance": "authoring:quality_control/phase3_remediation/protected-preflight-20261216T133752Z/PORTFOLIO_TIME.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/public-export-persistent.json",
+      "sha256": "eb80d65a89d9b1826e99ca96833bcb5d8ef3bb60bc3687c9a80de7e1217f437f",
+      "size_bytes": 2059,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/public-export-persistent.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/public-export.json",
+      "sha256": "b416087039060fbef2a3ee2e4e7fbd689ea3eb4f5e84e417e0705e93666f26fd",
+      "size_bytes": 1796,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/public-export.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/report-limit/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/report-limit/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/report-limit/results.json",
+      "sha256": "85964d2bab68b742cb352601125d51f86c872e1d590da4ec82ee3facf65d9c76",
+      "size_bytes": 6034,
+      "category": "adversarial",
+      "reason": "Retained targeted adversarial evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/report-limit/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/report-limit/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/report-limit/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/runtime-diagnosis-20261215T202407Z/PORTFOLIO_TIME.json",
+      "sha256": "8e44c43bc9e11f735105a47bf492a7df6f178a942c8e4055e55fb6710fc9fe00",
+      "size_bytes": 607,
+      "category": "historical_time",
+      "reason": "Actual separate portfolio intervals; not retroactively merged into assessment time",
+      "provenance": "authoring:quality_control/phase3_remediation/runtime-diagnosis-20261215T202407Z/PORTFOLIO_TIME.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/shortcut/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/shortcut/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/shortcut/results.json",
+      "sha256": "ea654a8032c560c29e0fe1d53ddd0a5f45686349a26edefc64dacee0b40ad302",
+      "size_bytes": 39833,
+      "category": "adversarial",
+      "reason": "Retained targeted adversarial evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/shortcut/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/shortcut/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/shortcut/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/signal-style-invalid/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/signal-style-invalid/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/signal-style-invalid/results.json",
+      "sha256": "eea211f05cb14733a351e687e55b71f5f1c459aef2df777bc239eff08cd2fdaf",
+      "size_bytes": 6135,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/signal-style-invalid/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/signal-style-invalid/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/signal-style-invalid/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/solved-c/apply.json",
+      "sha256": "524efff6b3fcaaea62a8d5d009a41ef4d9e865ae93ecfa9a2d0458f09da56a07",
+      "size_bytes": 2444,
+      "category": "qc",
+      "reason": "Freeze-bound baseline/oracle/apply evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/solved-c/apply.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/solved-d/apply.json",
+      "sha256": "755da265a1fb16572d0bf627b070b3b8c60ae36ec52823d661eb09c04625aa09",
+      "size_bytes": 2444,
+      "category": "qc",
+      "reason": "Freeze-bound baseline/oracle/apply evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/solved-d/apply.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/stdout-limit/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/stdout-limit/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/stdout-limit/results.json",
+      "sha256": "3b9c4484423bd62bf2727147f83361ee3bb99ea805ec582542dcff3324a9bd4f",
+      "size_bytes": 6181,
+      "category": "adversarial",
+      "reason": "Retained targeted adversarial evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/stdout-limit/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/stdout-limit/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/stdout-limit/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/supervisor-b2-20261216T105456Z/PORTFOLIO_TIME.json",
+      "sha256": "d671a85088afbcaa6a19f411b2c3c66d2ee9eaa5a88a343834c28a4b094d807b",
+      "size_bytes": 432,
+      "category": "historical_time",
+      "reason": "Actual separate portfolio intervals; not retroactively merged into assessment time",
+      "provenance": "authoring:quality_control/phase3_remediation/supervisor-b2-20261216T105456Z/PORTFOLIO_TIME.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/trusted-tests-after-probes.json",
+      "sha256": "3286aecc1cd61b8d0bc70d731f58e6985276cd1b2565b495a4cf7f78b97ec0be",
+      "size_bytes": 2779,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/trusted-tests-after-probes.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/unicode/diagnostic_reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/unicode/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/unicode/results.json",
+      "sha256": "d891c5ab37e2998ca978e3d4c9c49423e3466dde8b7b3ad8ff7e242ce6e083be",
+      "size_bytes": 15261,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/unicode/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/unicode/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/unicode/reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/unsafe-output/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/unsafe-output/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase3_remediation/unsafe-output/results.json",
+      "sha256": "46affa8f6fd951f165ba21e64118b22c710d962204ce3eab5141aa56a7c02773",
+      "size_bytes": 6034,
+      "category": "runtime_evidence",
+      "reason": "Exact freeze-bound runtime evidence",
+      "provenance": "authoring:quality_control/phase3_remediation/unsafe-output/results.json"
+    },
+    {
+      "path": "quality_control/phase3_remediation/unsafe-output/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "reward",
+      "reason": "Adjacent original reward for selected receipt",
+      "provenance": "authoring:quality_control/phase3_remediation/unsafe-output/reward.txt"
+    },
+    {
+      "path": "quality_control/PHASE3_REVIEW.md",
+      "sha256": "f81a1bf34b642c0999b07abed7f54a3b5e2851eb2725eeef824d37f0bd32b0e4",
+      "size_bytes": 6764,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/PHASE3_REVIEW.md"
+    },
+    {
+      "path": "quality_control/PHASE3_VALIDATION.md",
+      "sha256": "f043aa4e2d9ee50e075aba26d644451ddbd6b0bee8d647591444ea4f36bb2f4e",
+      "size_bytes": 12522,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/PHASE3_VALIDATION.md"
+    },
+    {
+      "path": "quality_control/PHASE4_COMPLETION.md",
+      "sha256": "8debc91e3d9457190f7bc3f1d3ea01dbaa52bd473d5d41932bee37363d1d66c7",
+      "size_bytes": 9706,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:quality_control/PHASE4_COMPLETION.md"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/apply-owned-containers.jsonl",
+      "sha256": "72dfc45579fb62c987ce29717c01fbd6ccdd4d30e130415d667d5ce7cf67a27d",
+      "size_bytes": 871,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:apply-owned-containers.jsonl"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/apply-process.json",
+      "sha256": "8c20b387e37e08bea5e35d3c21dc48b285b32cda4cb4cf80abc6d192b8e53c05",
+      "size_bytes": 2399,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:apply-process.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/apply-review-success-command.json",
+      "sha256": "74fd0c52db2f845b29134725854a7fd7c951f6048adb4b932e66a3327c92144d",
+      "size_bytes": 916,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:apply-review-success-command.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/apply-review.json",
+      "sha256": "6906caa461f112b63b6322c8fb839ad573c585206db5ad3ee18d5b89c73b72d2",
+      "size_bytes": 1026,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:apply-review.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/baseline/results.json",
+      "sha256": "359834815055e3cbbf7a28bd064e13c44157b86bcab4785eeef12f91ca78268b",
+      "size_bytes": 77656,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:baseline/results.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/baseline/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:baseline/reward.txt"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/baseline-owned-containers.jsonl",
+      "sha256": "f7ca78bae6369b779125fbc5b82c3020b4ac4b9dd405917c7abe4309ac46a005",
+      "size_bytes": 16071,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:baseline-owned-containers.jsonl"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/baseline-process.json",
+      "sha256": "2e44bbb042cbc62215c92e641d97e51f015ecde51baa94ccef63c454db29b77b",
+      "size_bytes": 2636,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:baseline-process.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/baseline-review-command.json",
+      "sha256": "20f4ae9273fa08fe59dec535fc4930e9befa774470ce7fdb28787d7090b3d0e9",
+      "size_bytes": 1806,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:baseline-review-command.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/baseline-review-success-command.json",
+      "sha256": "685c5572b80c5c367e8015313f3ef2f133fce1a97ac5c63de892e3fc340903c6",
+      "size_bytes": 1130,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:baseline-review-success-command.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/baseline-review.json",
+      "sha256": "d1ca687cdd8519ca4cac01226d0bff6e089f47984b04ae91537c23319b1aefcf",
+      "size_bytes": 9848,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:baseline-review.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/CONTAINER_INVENTORY_AFTER.json",
+      "sha256": "f3ee2858c94ffe8d5ecf2093aa480ba465152adf929e861e84f5d3066f12db4c",
+      "size_bytes": 568,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:CONTAINER_INVENTORY_AFTER.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/docker-build-commands.json",
+      "sha256": "65b9cd60b1c13b45e78a64031205aa35ff228fdf1a83867bfbe4396d2a11d7bb",
+      "size_bytes": 4709,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:docker-build-commands.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/DOCKER_READINESS.json",
+      "sha256": "0403245eec2548c7aca9b0f5957737bf0298b6fd26515993a1b44465c3af5727",
+      "size_bytes": 1691,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:DOCKER_READINESS.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/git-setup-commands.json",
+      "sha256": "cb388397b54c61b50a8ffbc6d2a9356ad60ca30c7efe3d5071924a180662cf55",
+      "size_bytes": 30858,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:git-setup-commands.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/IMAGE_IDENTITY.json",
+      "sha256": "bd651af84b8c17c87ad26a61f058218f1437a5549782714a9509466ea1796b31",
+      "size_bytes": 410,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:IMAGE_IDENTITY.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/LOCATIONS.json",
+      "sha256": "a951cc94a5caedf953c1139b781b23afcd1f6107740e0bb404a7405b008b016f",
+      "size_bytes": 1094,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:LOCATIONS.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/offline-git-archive.json",
+      "sha256": "d85a3d701dd274b81b4ec6ba534bf757fe2e9d9cff55e00f36f5f5f4e6ccc07f",
+      "size_bytes": 4684,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:offline-git-archive.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/offline-powershell-git.json",
+      "sha256": "d85a3d701dd274b81b4ec6ba534bf757fe2e9d9cff55e00f36f5f5f4e6ccc07f",
+      "size_bytes": 4684,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:offline-powershell-git.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/oracle/results.json",
+      "sha256": "80b5609cc91cb5f5f6236e326ff49dcfa022babbfb84d0a3fe045818990c495a",
+      "size_bytes": 1631370,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:oracle/results.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/oracle/reward.txt",
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size_bytes": 3,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:oracle/reward.txt"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/oracle-owned-containers.jsonl",
+      "sha256": "f3f6c292eab4b8effaf2d9fd7e940c28acfc6cc3d58507da41c574f5e99b115c",
+      "size_bytes": 934715,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:oracle-owned-containers.jsonl"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/oracle-process.json",
+      "sha256": "3c214d6005ca43b241916fa786e490bd2b2e2b573e2452fddcb1aecc09a68227",
+      "size_bytes": 2679,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:oracle-process.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/oracle-review-command.json",
+      "sha256": "a2e3267f7c6d04c21f1cfb37bf7dc11d82a5f6a24e9221ac311d0af1da8c978c",
+      "size_bytes": 1067,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:oracle-review-command.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/oracle-review.json",
+      "sha256": "bbb7337653a2400884532d26d7928d449ea262eed5c20811a16b6ba45581f0bf",
+      "size_bytes": 396,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:oracle-review.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/POWERSHELL_GIT_WORKFLOW.json",
+      "sha256": "2e4002fea7b5825316ccbde8201098f72ce73cc366f81ea2428567c3c8031c3f",
+      "size_bytes": 466,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:POWERSHELL_GIT_WORKFLOW.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut/candidates/shortcut/evalguard/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut/candidates/shortcut/evalguard/__init__.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut/candidates/shortcut/evalguard/__main__.py",
+      "sha256": "dee9d14917e6ac2963b4a2d37285fff2ba11187ea0e41478f6307839fcc84603",
+      "size_bytes": 2430,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut/candidates/shortcut/evalguard/__main__.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut/diagnostic-summary.json",
+      "sha256": "7b83087b0889afef242983a8698a952a6e0f2932bf19efaecf8836e16f6dd6a1",
+      "size_bytes": 243,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut/diagnostic-summary.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut/shortcut/diagnostic_reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut/shortcut/diagnostic_reward.txt"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut/shortcut/results.json",
+      "sha256": "57b9019e4144d4e7a1509d99f1786d9f4950fd9235c4247bee76ac3251d0e28f",
+      "size_bytes": 39831,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut/shortcut/results.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut/shortcut/reward.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size_bytes": 3,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut/shortcut/reward.txt"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut-owned-containers.jsonl",
+      "sha256": "bbb063e11f03e191b25e02225fb9dc5eaab25dd7f30f54d01cfea866694e80b0",
+      "size_bytes": 19998,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut-owned-containers.jsonl"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut-process.json",
+      "sha256": "a613accaea0c60865bd18c4443bd7de9a297e47adf8a2bfb0d167620bbefc6e6",
+      "size_bytes": 2699,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut-process.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut-review-command.json",
+      "sha256": "39b53986eb07c53096b609675ea7b63e6a9ea44e9223b7d09691e84abc7eb0f3",
+      "size_bytes": 1109,
+      "category": "phase5b_reproduction",
+      "reason": "Actual local command/readiness/Git/cleanup evidence; no provider logs",
+      "provenance": "phase5b-author-evidence:shortcut-review-command.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/shortcut-review.json",
+      "sha256": "a4803582db98b84fbb869c4375f1d590407f4df4815e1486238a7e2693cd2a78",
+      "size_bytes": 4956,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:shortcut-review.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/apply.json",
+      "sha256": "a145dd1222331b52a569f22aa45cefa68339d9a0efb640f840cc6eda962254e6",
+      "size_bytes": 2444,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/apply.json"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/__init__.py",
+      "sha256": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+      "size_bytes": 62,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/__init__.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/__main__.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/attempts.py",
+      "sha256": "13966b65d7f9de43621ee99c6197e7272565bddcf89b0db9efd1f7008adff840",
+      "size_bytes": 1472,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/attempts.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/cli.py",
+      "sha256": "01c7d9930d87c6d214c145c8b62a8f10e369bf4c47673bb87921131b6e250d8f",
+      "size_bytes": 2722,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/cli.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/compatibility.py",
+      "sha256": "b2533969a2278b9b1e6c1b63a2108c62ab41b4df9b24cc73750c8d25119a69be",
+      "size_bytes": 1606,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/compatibility.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/loader.py",
+      "sha256": "bf612b7138ba4a4203df0cd7404ce9c9a80e5994929fccee23b308bc1f8682ad",
+      "size_bytes": 1565,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/loader.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/metrics.py",
+      "sha256": "3455f58443253c581a1ccdea0726232402a76055b8d85a54ccc8560d407a3506",
+      "size_bytes": 1752,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/metrics.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/report.py",
+      "sha256": "b57b03144cb6917d663a23a5b946fd2c04ee0fc4f7fc9ff56d64b230457ebaef",
+      "size_bytes": 1546,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/report.py"
+    },
+    {
+      "path": "quality_control/phase5b_reproduction/solved/evalguard/validation.py",
+      "sha256": "1d4a5b3b46582c9b710be663b6687f2714f39b053b75f4920df151e582c52a1e",
+      "size_bytes": 3292,
+      "category": "phase5b_reproduction",
+      "reason": "Exact fresh external receipt or selected private hash-evidence package",
+      "provenance": "fresh-reproduction:solved/evalguard/validation.py"
+    },
+    {
+      "path": "QUICKSTART.md",
+      "sha256": "107a783a18c7dacb3ce51173a1ca42bb8889b7e7f4a2292819f5fb2229bec6c2",
+      "size_bytes": 3013,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "README.md",
+      "sha256": "2648fdbcce4516420477f495c9127190cac3b0d80d321b778d938a413cf1ea6f",
+      "size_bytes": 2855,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "release/EXPOSURE_REVIEW.md",
+      "sha256": "994ad8c1409a41cb508f50980106d2d6d591c49ecdd45b2571b9a26340de8fbd",
+      "size_bytes": 1103,
+      "category": "release_security_review",
+      "reason": "Explicit historical path exposure classification and private/public boundary",
+      "provenance": "phase5a:independent-native-review"
+    },
+    {
+      "path": "release/METADATA_RECONCILIATION.json",
+      "sha256": "9b08da3151fb2b915908869fa38d966f541ce9a827c51d4c481180b184d65ade",
+      "size_bytes": 948,
+      "category": "release_documentation",
+      "reason": "Phase 5A reviewer-facing derivative; no calibrated behavior changed",
+      "provenance": "phase5a-overlay:release/METADATA_RECONCILIATION.json"
+    },
+    {
+      "path": "release/PHASE5A_INPUT.json",
+      "sha256": "ec53fe41e57e78011124f95ae7d6b9efd9870a124f5cf7a2e249bb733d9101e9",
+      "size_bytes": 486,
+      "category": "delivery",
+      "reason": "Approved ZIP provenance and documentation derivative mapping",
+      "provenance": "phase5b:release/PHASE5A_INPUT.json"
+    },
+    {
+      "path": "release/RELEASE_CONTEXT.json",
+      "sha256": "7c1606eec5ccea432a9e80643e6a385a91faca8261595e790c34e6e8532cc6ba",
+      "size_bytes": 525,
+      "category": "release_documentation",
+      "reason": "Phase 5A reviewer-facing derivative; no calibrated behavior changed",
+      "provenance": "phase5a-overlay:release/RELEASE_CONTEXT.json"
+    },
+    {
+      "path": "release/task.release.toml",
+      "sha256": "5130f516df551c59469acfb37d113390c3b53cbbb84dd0fce75fa5a0c8961811",
+      "size_bytes": 873,
+      "category": "release_documentation",
+      "reason": "Phase 5A reviewer-facing derivative; no calibrated behavior changed",
+      "provenance": "phase5a-overlay:release/task.release.toml"
+    },
+    {
+      "path": "RELEASE_VERIFICATION.json",
+      "sha256": "2714cb8abfcf01eecba5bc1ae534d18d6674a9af8a33557f75943f39bd0d299c",
+      "size_bytes": 8459,
+      "category": "generated_verification",
+      "reason": "Actual bounded offline check results, prior preparation failures and syntax/safety results",
+      "provenance": "phase5a:recorded-offline-and-synthetic-checks"
+    },
+    {
+      "path": "REPRODUCTION.md",
+      "sha256": "3ebe147a770972cca374938a11e1e2c4182104502d9d63ac6a1135894d0ebf6f",
+      "size_bytes": 11788,
+      "category": "reviewer_documentation",
+      "reason": "Phase 5B+ reviewer guidance and evidence index",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "REPRODUCTION_VERIFICATION.json",
+      "sha256": "6469035f69e6a4d95ba2bce0088285055307abd9983723b521b721bf55ca8ce5",
+      "size_bytes": 2227,
+      "category": "phase5b_reproduction",
+      "reason": "Actual fresh runtime gate summary distinct from historical calibration",
+      "provenance": "phase5b:REPRODUCTION_VERIFICATION.json"
+    },
+    {
+      "path": "scripts/build_phase3_candidates.py",
+      "sha256": "48ed51336803e909962b1d9d25cee1538186a56c80e366bc8c51555ddf6b450a",
+      "size_bytes": 6010,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/build_phase3_candidates.py"
+    },
+    {
+      "path": "scripts/build_supervisor_bundle.py",
+      "sha256": "b7bdb7396a4b87bcc34451d14d60de8d5deeb6279e89884f987ee6a7d492fef0",
+      "size_bytes": 3902,
+      "category": "private_research_tool",
+      "reason": "Explicitly restored research or regression tool",
+      "provenance": "authoring:scripts/build_supervisor_bundle.py"
+    },
+    {
+      "path": "scripts/calibration_grade.py",
+      "sha256": "7acbc4a31777cabdd3c0d669700042bf419e25eee490e9723db4c2b3c04d6069",
+      "size_bytes": 5459,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/calibration_grade.py"
+    },
+    {
+      "path": "scripts/calibration_process.py",
+      "sha256": "6caee2fd431effd93aca8e113383a049ff2c66f6093b13f48b3cde5238e8ec80",
+      "size_bytes": 3763,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/calibration_process.py"
+    },
+    {
+      "path": "scripts/calibration_protocol.py",
+      "sha256": "3907e196a8dd2ca364119deb5a53feb8d0d76a83878ccbde9ee16715b8e181cc",
+      "size_bytes": 12932,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/calibration_protocol.py"
+    },
+    {
+      "path": "scripts/calibration_state.py",
+      "sha256": "4b852a6de36929e00aa0e18fb330263afdaa4b9c0cb402e09d93bec492ad772e",
+      "size_bytes": 6708,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/calibration_state.py"
+    },
+    {
+      "path": "scripts/candidate_executor.py",
+      "sha256": "e1020a7408709efd590e7a85b524d854bba9fc953c642cbedc8695e490764083",
+      "size_bytes": 10925,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/candidate_executor.py"
+    },
+    {
+      "path": "scripts/check_actual_vm_readiness.py",
+      "sha256": "0f734c6b88df54f179d6ab445f849ea11811c6fd57aef47000b247eb740d4e1b",
+      "size_bytes": 3458,
+      "category": "private_research_tool",
+      "reason": "Explicitly restored research or regression tool",
+      "provenance": "authoring:scripts/check_actual_vm_readiness.py"
+    },
+    {
+      "path": "scripts/check_calibration_harness.py",
+      "sha256": "d602dfd0b2a54174bc659bce6f675b182c513b8c3eaf9a08935a51aada006b5a",
+      "size_bytes": 26447,
+      "category": "private_research_tool",
+      "reason": "Explicitly restored research or regression tool",
+      "provenance": "authoring:scripts/check_calibration_harness.py"
+    },
+    {
+      "path": "scripts/check_guest_supervisor.py",
+      "sha256": "510c5434df0798cd797566eed875eef8c99585fd23dc8dbdd32365067c840c49",
+      "size_bytes": 19692,
+      "category": "private_research_tool",
+      "reason": "Explicitly restored research or regression tool",
+      "provenance": "authoring:scripts/check_guest_supervisor.py"
+    },
+    {
+      "path": "scripts/check_infrastructure_corrections.py",
+      "sha256": "2c63856eb00be79f9e84c1fd422c9e0a2cc5510fecc4cafdd37b9bf03655f435",
+      "size_bytes": 17528,
+      "category": "private_research_tool",
+      "reason": "Explicitly restored research or regression tool",
+      "provenance": "authoring:scripts/check_infrastructure_corrections.py"
+    },
+    {
+      "path": "scripts/check_remediation_local.py",
+      "sha256": "869b3f218db434ce4d50cc5aa7c30b7da953ffcefd13fa153f0a7c0bb7abb469",
+      "size_bytes": 7570,
+      "category": "private_research_tool",
+      "reason": "Explicitly restored research or regression tool",
+      "provenance": "authoring:scripts/check_remediation_local.py"
+    },
+    {
+      "path": "scripts/check_vm_transport.py",
+      "sha256": "8b2f707127fdffc8117987d73abca097180836609d318e7a8a1b81e728bff92c",
+      "size_bytes": 11631,
+      "category": "private_research_tool",
+      "reason": "Explicitly restored research or regression tool",
+      "provenance": "authoring:scripts/check_vm_transport.py"
+    },
+    {
+      "path": "scripts/container_case.py",
+      "sha256": "e071b81aa02158507677658d425d3b5cd4c687418328f704b155676daf4f7a9d",
+      "size_bytes": 4745,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/container_case.py"
+    },
+    {
+      "path": "scripts/evidence_paths.py",
+      "sha256": "51bfcc57adbcece66e1da0c55a4a1d6caf6c447c24e50bb8be819cac91619252",
+      "size_bytes": 1819,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/evidence_paths.py"
+    },
+    {
+      "path": "scripts/execution_policy.py",
+      "sha256": "7d05ac6fe780d7e28997b146c73ffd1bbc7a531c0f6eb4ef1c6d42ee1693f9c6",
+      "size_bytes": 5780,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/execution_policy.py"
+    },
+    {
+      "path": "scripts/export_release_v1.py",
+      "sha256": "72b75dfb6bc2e7229a9566c93bef064ea26853013e3f1c7e5eda9f9a6855b183",
+      "size_bytes": 9309,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/export_release_v1.py"
+    },
+    {
+      "path": "scripts/export_solver_bundle.py",
+      "sha256": "4541d79c4778dce104cb38cd993ccb5f2b4728305d5397df43a4c4fec8c30ad6",
+      "size_bytes": 3803,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/export_solver_bundle.py"
+    },
+    {
+      "path": "scripts/export_submission.py",
+      "sha256": "d6519a511cc31d893c4d05501ea0fb5aeab591b50ce99c6ed8f148d84d9818b1",
+      "size_bytes": 12322,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/export_submission.py"
+    },
+    {
+      "path": "scripts/guest_runtime/client.py",
+      "sha256": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+      "size_bytes": 1500,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/client.py"
+    },
+    {
+      "path": "scripts/guest_runtime/evalguard-supervisor.service",
+      "sha256": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+      "size_bytes": 586,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/evalguard-supervisor.service"
+    },
+    {
+      "path": "scripts/guest_runtime/install.py",
+      "sha256": "21cff0b2fa0b0248763d03efe8d2999a53208e5124495c05bd201755f5647700",
+      "size_bytes": 4359,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/install.py"
+    },
+    {
+      "path": "scripts/guest_runtime/policy.py",
+      "sha256": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+      "size_bytes": 8349,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/policy.py"
+    },
+    {
+      "path": "scripts/guest_runtime/provider_events.py",
+      "sha256": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+      "size_bytes": 2573,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/provider_events.py"
+    },
+    {
+      "path": "scripts/guest_runtime/README.md",
+      "sha256": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+      "size_bytes": 3033,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/README.md"
+    },
+    {
+      "path": "scripts/guest_runtime/server.py",
+      "sha256": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+      "size_bytes": 3189,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/server.py"
+    },
+    {
+      "path": "scripts/guest_runtime/service.py",
+      "sha256": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+      "size_bytes": 16978,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/service.py"
+    },
+    {
+      "path": "scripts/guest_runtime/systemd_control.py",
+      "sha256": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+      "size_bytes": 4383,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/systemd_control.py"
+    },
+    {
+      "path": "scripts/guest_runtime/worker.py",
+      "sha256": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b",
+      "size_bytes": 12894,
+      "category": "runtime_source",
+      "reason": "Reviewed protected runtime source; deployment not part of release reproduction",
+      "provenance": "authoring:scripts/guest_runtime/worker.py"
+    },
+    {
+      "path": "scripts/phase3_validation.py",
+      "sha256": "06ae82235ef763044694bc86823492d6559ec7cd2ddb107bb366c834ecbccc31",
+      "size_bytes": 4677,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/phase3_validation.py"
+    },
+    {
+      "path": "scripts/release_inventory_v1.py",
+      "sha256": "fa33c06a9a4c8ac98d5b3aafbecf8d82417058f1f746a4d32c462d6be8852d56",
+      "size_bytes": 6107,
+      "category": "release_verification",
+      "reason": "Add restored regression dependency to static import scan",
+      "provenance": "phase5bplus:additive local release authoring"
+    },
+    {
+      "path": "scripts/reproduce_probes.py",
+      "sha256": "56b900f3e507f97a5bda5a22f49db81030c5772525ecda5213a7f01bd26b55a5",
+      "size_bytes": 2334,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/reproduce_probes.py"
+    },
+    {
+      "path": "scripts/run_calibration.py",
+      "sha256": "f2d87887a09fdc1ad5e5a84db849d4eb085e8062e446f06bc7dea6a24d603e7a",
+      "size_bytes": 13213,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/run_calibration.py"
+    },
+    {
+      "path": "scripts/solver_preflight.py",
+      "sha256": "d45375f831a89bfb527ea14dd9b69a29f9385370414e0687d970ea147297e85a",
+      "size_bytes": 3048,
+      "category": "private_research_tool",
+      "reason": "Explicitly restored research or regression tool",
+      "provenance": "authoring:scripts/solver_preflight.py"
+    },
+    {
+      "path": "scripts/trusted_grade.py",
+      "sha256": "49330e54e8d7a98e0d9ef4aee017cfe9da08cae90d2948c5ecc3399be59807f9",
+      "size_bytes": 6674,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/trusted_grade.py"
+    },
+    {
+      "path": "scripts/verify_release_v1.py",
+      "sha256": "92b672662084c5767ee5795b05cb357d14277dc9b690e605609083dfe449fc46",
+      "size_bytes": 7039,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/verify_release_v1.py"
+    },
+    {
+      "path": "scripts/verify_reproduction_v1.py",
+      "sha256": "e1162460be9b78c0d748f1cd13b12684d4abb323c828429bc76ba40ec9881346",
+      "size_bytes": 6107,
+      "category": "review_helper",
+      "reason": "Separate external fresh-receipt reviewer; frozen trusted_path unchanged",
+      "provenance": "phase5b:scripts/verify_reproduction_v1.py"
+    },
+    {
+      "path": "scripts/vm_guest.py",
+      "sha256": "5db33bf229f1f5c8d3e5d85a605116d0f3ac66838375b0f8224678fef411cae2",
+      "size_bytes": 17418,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/vm_guest.py"
+    },
+    {
+      "path": "scripts/vm_preflight.py",
+      "sha256": "2529fb387ef160609a3cabba7590fa76e9b1a8fd11fd96721f404031a663cf09",
+      "size_bytes": 8966,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/vm_preflight.py"
+    },
+    {
+      "path": "scripts/vm_solver_transport.py",
+      "sha256": "b8386034a14e5e9060920fc6d19b3314a71bb8ce9f5bede33415f32e2f31f04d",
+      "size_bytes": 11764,
+      "category": "operator_source",
+      "reason": "Runnable trusted operator dependency",
+      "provenance": "authoring:scripts/vm_solver_transport.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/.dockerignore",
+      "sha256": "5def84a7e44c00057fc7aa8c5b2ec45139e58d72d3f1d1429c5013384d31041e",
+      "size_bytes": 215,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/.dockerignore"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/Dockerfile",
+      "sha256": "02e58c7528b47c6daaaa0b0d166136f0d2b1ae6961e4d761f169efae1631966c",
+      "size_bytes": 456,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/Dockerfile"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/data/datasets/control.json",
+      "sha256": "8aaf09b1caa03827d2d57a80cf8b7ad0406157e11e4f703dac179a24411b857d",
+      "size_bytes": 1672,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/data/datasets/control.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/data/datasets/example-v1.json",
+      "sha256": "509e90c87339a2d10381061a40c3321e9eba793f17582e3a562a29712912a281",
+      "size_bytes": 1419,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/data/datasets/example-v1.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/data/datasets/example-v2.json",
+      "sha256": "86f8cf55ce6ba9cf27950b5042adf3b1c227a29d067edb00379bc3f58dc78277",
+      "size_bytes": 1433,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/data/datasets/example-v2.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/data/policies.json",
+      "sha256": "96db0533134746d4e696e9f823968b414d176e0f928b7f35960135850a44c815",
+      "size_bytes": 248,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/data/policies.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/data/results.jsonl",
+      "sha256": "ce7e2fa402e3af2bed173eb92f560fca69878282048e0d0f82cca222e1f460ae",
+      "size_bytes": 4839,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/data/results.jsonl"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/data/runs.json",
+      "sha256": "3045d5101fec29c176394059aeacef06374b3b76e9eecb417474503c3273ed9f",
+      "size_bytes": 1281,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/data/runs.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/__init__.py",
+      "sha256": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+      "size_bytes": 62,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/__init__.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/__main__.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/attempts.py",
+      "sha256": "a214aeea83bd24679bcfb960add64a8eccc54ad4ff1c3d6bb37831c894a87a86",
+      "size_bytes": 1445,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/attempts.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/cli.py",
+      "sha256": "01c7d9930d87c6d214c145c8b62a8f10e369bf4c47673bb87921131b6e250d8f",
+      "size_bytes": 2722,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/cli.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/compatibility.py",
+      "sha256": "dbc41303c94d2a47158d155fb1a509abf44ebf85da65feb8c5043bda09d53220",
+      "size_bytes": 1313,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/compatibility.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/loader.py",
+      "sha256": "df628be30e80c3bbe1131a55b00a7f4dbffa58dbab65cf6b1ffc6bb700c614bf",
+      "size_bytes": 1565,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/loader.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/metrics.py",
+      "sha256": "c6bebf99d2e35b403eeb443493db5837ae87ef4257342475f243c3e60f95e29e",
+      "size_bytes": 1628,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/metrics.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/report.py",
+      "sha256": "f2091dd2e5c5a06cb14f2f163af630ca5aad2328beaadd76a4df11b095d3c8c8",
+      "size_bytes": 1447,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/report.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/evalguard/validation.py",
+      "sha256": "8aa02460ebdf00c628c777a964a0dcf97745d7da2d3de3eb5369fa2c5de8edd1",
+      "size_bytes": 2996,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/evalguard/validation.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/environment/starter/README.md",
+      "sha256": "4eb1fb2e10b16169de755dc3e7338a059e2a1eaab7e6687f12a9a1e3546d2803",
+      "size_bytes": 9612,
+      "category": "frozen_task",
+      "reason": "Original Phase 2 environment",
+      "provenance": "authoring:tasks/eval-comparability-repair/environment/starter/README.md"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/instruction.md",
+      "sha256": "02712994971f329db1abb61e258932564e115c3f669420d7342ddb421b072d8e",
+      "size_bytes": 1639,
+      "category": "frozen_task",
+      "reason": "Task instruction, original metadata or reference application",
+      "provenance": "authoring:tasks/eval-comparability-repair/instruction.md"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/README.md",
+      "sha256": "7a610d438f914b444079245bef00f73ef517b8d32dfe09642e7c513115998360",
+      "size_bytes": 3093,
+      "category": "release_documentation",
+      "reason": "Phase 5A reviewer-facing derivative; no calibrated behavior changed",
+      "provenance": "phase5a-overlay:tasks/eval-comparability-repair/README.md"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/__init__.py",
+      "sha256": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+      "size_bytes": 62,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/__init__.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/__main__.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/attempts.py",
+      "sha256": "13966b65d7f9de43621ee99c6197e7272565bddcf89b0db9efd1f7008adff840",
+      "size_bytes": 1472,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/attempts.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/cli.py",
+      "sha256": "01c7d9930d87c6d214c145c8b62a8f10e369bf4c47673bb87921131b6e250d8f",
+      "size_bytes": 2722,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/cli.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/compatibility.py",
+      "sha256": "b2533969a2278b9b1e6c1b63a2108c62ab41b4df9b24cc73750c8d25119a69be",
+      "size_bytes": 1606,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/compatibility.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/loader.py",
+      "sha256": "bf612b7138ba4a4203df0cd7404ce9c9a80e5994929fccee23b308bc1f8682ad",
+      "size_bytes": 1565,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/loader.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/metrics.py",
+      "sha256": "3455f58443253c581a1ccdea0726232402a76055b8d85a54ccc8560d407a3506",
+      "size_bytes": 1752,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/metrics.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/report.py",
+      "sha256": "b57b03144cb6917d663a23a5b946fd2c04ee0fc4f7fc9ff56d64b230457ebaef",
+      "size_bytes": 1546,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/report.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/reference/evalguard/validation.py",
+      "sha256": "1d4a5b3b46582c9b710be663b6687f2714f39b053b75f4920df151e582c52a1e",
+      "size_bytes": 3292,
+      "category": "reference",
+      "reason": "Correct reference payload",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/reference/evalguard/validation.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/solution/solve.sh",
+      "sha256": "17da650df8aee79876d077743bebf8b01ff7e96e84a3a89d6f114283f51fe9ba",
+      "size_bytes": 454,
+      "category": "frozen_task",
+      "reason": "Task instruction, original metadata or reference application",
+      "provenance": "authoring:tasks/eval-comparability-repair/solution/solve.sh"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/task.toml",
+      "sha256": "76c0bf2e5fa935f3757e71052fa4c760cb3e2aecbbe4d297b1c32f65edefeba3",
+      "size_bytes": 829,
+      "category": "frozen_task",
+      "reason": "Task instruction, original metadata or reference application",
+      "provenance": "authoring:tasks/eval-comparability-repair/task.toml"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/case_inventory.json",
+      "sha256": "fe2f8e872611f077d86f4225c7f6810d0fae81347218423d3e6c76f043b5a0ab",
+      "size_bytes": 18217,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/case_inventory.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixture_factory.py",
+      "sha256": "77300eea5c7c32699de82f7bccc98755f09be4c06c445465b8d69ae0a4a6c633",
+      "size_bytes": 5995,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixture_factory.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/public/clean-expected.json",
+      "sha256": "512c214d394e8ab3ca309a8fcaf9f90f8c5d5377514c0a79aa053049025a8a1f",
+      "size_bytes": 1236,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/public/clean-expected.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/public/datasets/control.json",
+      "sha256": "cee1f2d1a0b04884e94befef110f96882c0917e0472943f9a422c42a0ad993da",
+      "size_bytes": 1596,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/public/datasets/control.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/public/datasets/example-v1.json",
+      "sha256": "ba577d09081d4b52b6e17c655186d5fc7442db84cc54e10943c6583440aebe5c",
+      "size_bytes": 1350,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/public/datasets/example-v1.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/public/datasets/example-v2.json",
+      "sha256": "25121d4a4cff4d0c027f5090fd9561a407082ad397b8c85b50004e7dcf76806b",
+      "size_bytes": 1364,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/public/datasets/example-v2.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/public/main-expected.json",
+      "sha256": "edbb02d89585aaf2ab408595ef4351863b1bb7d688ba87df6ee850ff1b499ef4",
+      "size_bytes": 1180,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/public/main-expected.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/public/policies.json",
+      "sha256": "4b22587ca6ebea739d158f928023f5c9be4b4434aabd3eb022554c75aa37e0f0",
+      "size_bytes": 232,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/public/policies.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/public/results.jsonl",
+      "sha256": "ce7e2fa402e3af2bed173eb92f560fca69878282048e0d0f82cca222e1f460ae",
+      "size_bytes": 4839,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/public/results.jsonl"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/public/runs.json",
+      "sha256": "e331c3ee1e909dbcb6d17ee30fffd06063463cb547830175edefa527e0d63b96",
+      "size_bytes": 1229,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/public/runs.json"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/fixtures/README.md",
+      "sha256": "e4d74e87b0e3e65c1825931b73d592c0c23735f85cc4b042e6a37bb34faabc6f",
+      "size_bytes": 459,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/fixtures/README.md"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/invalid_cases.py",
+      "sha256": "6c8c2700d4856d81c9ca61bfceb5d47e855b4ba8b705e64a7c8eb453b6a9a45e",
+      "size_bytes": 7758,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/invalid_cases.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/test.sh",
+      "sha256": "fe7da98b0efba1167e6b89453c1e10ef55e1fd6f975539d6f00dbc4559cc15d5",
+      "size_bytes": 173,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/test.sh"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/test_behavior.py",
+      "sha256": "3c009fc3f43d27f53e81acd17416ab09130af313923e2a50cebd9c42909ded9d",
+      "size_bytes": 8903,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/test_behavior.py"
+    },
+    {
+      "path": "tasks/eval-comparability-repair/tests/valid_cases.py",
+      "sha256": "7bf2b4a0d548103d6698a8bd9b428763ee651019d1595a7e7cc880988c9535d8",
+      "size_bytes": 12330,
+      "category": "verifier",
+      "reason": "Exact frozen verifier dependency; no extra files under tests",
+      "provenance": "authoring:tasks/eval-comparability-repair/tests/valid_cases.py"
+    },
+    {
+      "path": "TIME_LOG.md",
+      "sha256": "4d558c05a1f93b565882bb4581aa17fc6fcc67afaa8d9022fd1f16e190218fc5",
+      "size_bytes": 7420,
+      "category": "provenance",
+      "reason": "Required contract, truth, acceptance, provenance or historical review",
+      "provenance": "authoring:TIME_LOG.md"
+    }
+  ]
+}

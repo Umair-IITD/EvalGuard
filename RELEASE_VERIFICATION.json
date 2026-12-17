@@ -1,0 +1,277 @@
+{
+  "status": "passed",
+  "offline": true,
+  "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+  "freeze_file_sha256": "f4c724002dada69f177fb7fa04d32309e8f93768f19c5520277a94eaf2076f7f",
+  "original_freeze_reconstructed_identically": true,
+  "validate_freeze": true,
+  "validate_vm_preflight": true,
+  "vm_scope": "Frozen recorded fingerprint/evidence binding only; no current machine-specific SSH/config recomputation or live VM check",
+  "public_file_count": 18,
+  "public_bundle_fingerprint": "47af6a683f438e986bae43e0b2bdd41d65d32328da0955f93d596ffae22ad41f",
+  "imports": {
+    "python_files_parsed": 96,
+    "import_nodes_checked": 344,
+    "candidate_modules_executed": false,
+    "scope": "Static imports; bounded actual offline CLI checks are separate"
+  },
+  "exposure": {
+    "credential_findings": [],
+    "path_exposures": [
+      {
+        "path": "quality_control/phase3_remediation/public-export-persistent.json",
+        "kinds": [
+          "windows_user_path"
+        ],
+        "classification": "Historical or source-code path metadata; no credential contents; private reviewer only"
+      },
+      {
+        "path": "scripts/guest_runtime/policy.py",
+        "kinds": [
+          "guest_account_path"
+        ],
+        "classification": "Historical or source-code path metadata; no credential contents; private reviewer only"
+      }
+    ],
+    "secret_values_logged": false,
+    "sanitized_originals": false,
+    "limitation": "Pattern scan is defense in depth, not proof that arbitrary data is nonsensitive"
+  },
+  "aggregate": {
+    "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+    "groups": [
+      {
+        "model_id": "gpt-6.2-sol",
+        "model_version": "unavailable",
+        "harness": "Codex CLI over SSH",
+        "harness_version": "0.177.4",
+        "reasoning_effort": "medium",
+        "solver_budget_seconds": 600,
+        "valid_attempts": 5,
+        "successes": 5,
+        "pass_at_1": 1.0,
+        "pass_at_3": 1.0,
+        "provisional": false,
+        "invalid_attempts": 0,
+        "unresolved_attempts": 0,
+        "run_ids": [
+          "codex-3717c0a23db3493798d4e98d51e4b60a",
+          "codex-f23c9d4c209440f0a2fa9405941b0436",
+          "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+          "codex-99298752ff2b4fdea84005b8401ab2ce",
+          "codex-8a800873747e4e97a798c77b369c9ccb"
+        ]
+      }
+    ],
+    "excluded_trials": [],
+    "total_attempts": 5
+  },
+  "trials": [
+    {
+      "run_id": "codex-3717c0a23db3493798d4e98d51e4b60a",
+      "reward": 1,
+      "cases": 469
+    },
+    {
+      "run_id": "codex-f23c9d4c209440f0a2fa9405941b0436",
+      "reward": 1,
+      "cases": 469
+    },
+    {
+      "run_id": "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+      "reward": 1,
+      "cases": 469
+    },
+    {
+      "run_id": "codex-99298752ff2b4fdea84005b8401ab2ce",
+      "reward": 1,
+      "cases": 469
+    },
+    {
+      "run_id": "codex-8a800873747e4e97a798c77b369c9ccb",
+      "reward": 1,
+      "cases": 469
+    }
+  ],
+  "metadata_difference_validated": true,
+  "historical_mutants_detected": 10,
+  "cli_checks": [
+    {
+      "script": "trusted_grade",
+      "exit_code": 0,
+      "help_sha256": "197a8af4909c8e599ec95c6a63f5bd3a76394386e7391cc68fa943dab66e8a32"
+    },
+    {
+      "script": "phase3_validation",
+      "exit_code": 0,
+      "help_sha256": "377d2bccbfb9bb0fcdd99c7bc723def6f61b016ad4f3ef166dd069758366f7b4"
+    },
+    {
+      "script": "reproduce_probes",
+      "exit_code": 0,
+      "help_sha256": "87345e9ae21e21620a670791ba9256a56da7350aeea1ea3a8ba1b0f055ae5d22"
+    },
+    {
+      "script": "export_solver_bundle",
+      "exit_code": 0,
+      "help_sha256": "59f53b24991814ad6b5ecc531cdf8b388a81dde68483ae3ac0b1e25e3e04c09e"
+    },
+    {
+      "script": "calibration_protocol",
+      "exit_code": 0,
+      "help_sha256": "cabf81a517a09a7bd0ba27d92103ebbef5299f9b0eb7f86e4c1698cf755ddd83"
+    }
+  ],
+  "fresh_docker_reproduction": false,
+  "new_provider_requests": false,
+  "candidate_modules_executed_on_host": false,
+  "limitation": "Fresh baseline/oracle Docker reproduction is deferred to Phase 5B; historical receipts are validated offline",
+  "initial_checked_payload_file_count": 295,
+  "inventory_scope": "Recorded payload verification before this generated receipt; final inventory and archive checks are separate and externally hash-bound",
+  "packaging_regressions": {
+    "scope": "Synthetic local packaging checks only; not Docker/model evidence",
+    "checks": [
+      {
+        "name": "valid inventory",
+        "passed": true
+      },
+      {
+        "name": "changed bytes",
+        "passed": true
+      },
+      {
+        "name": "unexpected file",
+        "passed": true
+      },
+      {
+        "name": "junction directory inventory",
+        "passed": true
+      },
+      {
+        "name": "junction directory verification",
+        "passed": true
+      },
+      {
+        "name": "forbidden empty directory",
+        "passed": true
+      },
+      {
+        "name": "reject ../escape",
+        "passed": true
+      },
+      {
+        "name": "reject /absolute",
+        "passed": true
+      },
+      {
+        "name": "reject vm-config.json",
+        "passed": true
+      },
+      {
+        "name": "reject .git/config",
+        "passed": true
+      },
+      {
+        "name": "synthetic credential detection, no actual secret",
+        "passed": true
+      },
+      {
+        "name": "missing transitive import",
+        "passed": true
+      }
+    ],
+    "count": 12,
+    "status": "passed"
+  },
+  "powershell_syntax": {
+    "checks": [
+      {
+        "file": "README.md",
+        "syntax_passed": true,
+        "powershell_blocks": 1,
+        "commands_executed": false
+      },
+      {
+        "file": "REPRODUCTION.md",
+        "syntax_passed": true,
+        "powershell_blocks": 2,
+        "commands_executed": false
+      },
+      {
+        "file": "tasks/eval-comparability-repair/README.md",
+        "syntax_passed": true,
+        "powershell_blocks": 0,
+        "commands_executed": false
+      }
+    ],
+    "scope": "PowerShell AST syntax only; Docker commands not executed",
+    "status": "passed"
+  },
+  "shell_syntax": {
+    "status": "passed",
+    "checks": [
+      {
+        "argv": [
+          "C:/Program Files/Git/bin/bash.exe",
+          "--noprofile",
+          "--norc",
+          "-n",
+          "C:/Users/HP/Desktop/Liitos-Terminal-Bench/quality_control/phase5a-20261216T200957Z/documentation-shell-0.sh"
+        ],
+        "block": 0,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "C:/Program Files/Git/bin/bash.exe",
+          "--noprofile",
+          "--norc",
+          "-n",
+          "C:/Users/HP/Desktop/Liitos-Terminal-Bench/quality_control/phase5a-20261216T200957Z/documentation-shell-1.sh"
+        ],
+        "block": 1,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    ],
+    "scope": "Git Bash shell syntax only; not actual Linux/Docker reproduction",
+    "initial_sandbox_attempt": "MSYS startup denied NtCreateDirectoryObject 0xC0000022 before syntax parse; retried authorized read-only check outside sandbox"
+  },
+  "packaging_failures_resolved": {
+    "failures": [
+      {
+        "operation": "first release offline check",
+        "exit_code": 1,
+        "cause": "New TOML LF expected hash versus Windows text-write CRLF bytes",
+        "frozen_files_changed": false,
+        "evidence": "METADATA_NEWLINE_DIAGNOSIS.json"
+      },
+      {
+        "operation": "second release offline check",
+        "exit_code": 1,
+        "cause": "New check counted historical mutation summary adversary metadata as extra mutants",
+        "actual_mutant_keys": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10"
+        ],
+        "extra_records": [
+          "id_only_adversary",
+          "shortcut"
+        ],
+        "correction": "Validate explicit B01-B10 and retain both adversary records",
+        "historical_receipts_changed": false
+      }
+    ]
+  }
+}

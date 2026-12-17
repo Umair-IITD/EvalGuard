@@ -1,0 +1,60 @@
+{
+  "step": "apply",
+  "status": "completed",
+  "actual_cli": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction\\scripts\\phase3_validation.py",
+    "--solution",
+    "tasks/eval-comparability-repair/solution",
+    "--destination",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\solved\\evalguard",
+    "--receipt",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\solved\\apply.json",
+    "--image",
+    "sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950"
+  ],
+  "wrapper_argv": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\HP\\Desktop\\Liitos-Terminal-Bench\\quality_control\\phase5b-20261216T205126Z\\run_cli_worker.py",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+    "evalguard.phase5b.owner=28122c9d9aca413ca1613eac1cd3a8ec",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\apply-owned-containers.jsonl",
+    "phase3_validation.py",
+    "--solution",
+    "tasks/eval-comparability-repair/solution",
+    "--destination",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\solved\\evalguard",
+    "--receipt",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\solved\\apply.json",
+    "--image",
+    "sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950"
+  ],
+  "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+  "authoring_python_environment_removed": true,
+  "exit_code": 0,
+  "stdout": "{\"solve_exit\": 0, \"files\": 9}\r\n",
+  "stderr": "",
+  "elapsed_seconds": 4.387065899994923,
+  "started_utc": "2026-12-16T21:02:35.981799+00:00",
+  "finished_utc": "2026-12-16T21:02:40.368873+00:00",
+  "aggregate_window_seconds": 600,
+  "per_case_timeout_seconds": 30,
+  "worker_termination_verified": true,
+  "owned_container_cleanup_verified": true,
+  "cleanup_audit": [
+    {
+      "operation": "list_owned",
+      "exit_code": 0,
+      "container_ids": []
+    },
+    {
+      "operation": "verify_absence",
+      "exit_code": 0,
+      "container_ids": []
+    }
+  ],
+  "owner_label": "evalguard.phase5b.owner=28122c9d9aca413ca1613eac1cd3a8ec",
+  "frozen_runner_files_modified": false
+}

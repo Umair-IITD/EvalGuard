@@ -1,0 +1,142 @@
+{
+  "B01": {
+    "case_count": 2,
+    "failed_cases": [
+      "V03-manual-default",
+      "V03-manual-equality"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "V03"
+  },
+  "B02": {
+    "case_count": 2,
+    "failed_cases": [
+      "V04-conflict-duplicates",
+      "V04-permutation"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "V04"
+  },
+  "B03": {
+    "case_count": 1,
+    "failed_cases": [
+      "V07-canonical-content"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "V07"
+  },
+  "B04": {
+    "case_count": 1,
+    "failed_cases": [
+      "V06-policy-version-precedence"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "V06-policy-version"
+  },
+  "B05": {
+    "case_count": 2,
+    "failed_cases": [
+      "V03-manual-default",
+      "V03-manual-equality"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "V03"
+  },
+  "B06": {
+    "case_count": 1,
+    "failed_cases": [
+      "V06-matching-policy"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "V06-matching-policy"
+  },
+  "B07": {
+    "case_count": 3,
+    "failed_cases": [
+      "V06-policy-version-precedence",
+      "V06-policy-id-precedence",
+      "V06-matching-policy"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "V06"
+  },
+  "B08": {
+    "case_count": 8,
+    "failed_cases": [
+      "G019-permuted"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "G019"
+  },
+  "B09": {
+    "case_count": 6,
+    "failed_cases": [
+      "V08-empty",
+      "V08-left-empty",
+      "V08-right-empty",
+      "V08-missing",
+      "V08-disjoint"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "V08"
+  },
+  "B10": {
+    "case_count": 2,
+    "failed_cases": [
+      "I-attempt-bool-absent",
+      "I-attempt-bool-sentinel"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "selected_prefix": "I-attempt-bool"
+  },
+  "id_only_adversary": {
+    "case_count": 1,
+    "failed_cases": [
+      "V07-canonical-content"
+    ],
+    "infrastructure_errors": [],
+    "killed": true,
+    "reward": 0,
+    "same_single_fault_package_as": "B03",
+    "selected_prefix": "V07"
+  },
+  "shortcut": {
+    "case_count": 10,
+    "infrastructure_errors": [],
+    "public_cases": {
+      "V01-public": true,
+      "V02-public": true
+    },
+    "reward": 0,
+    "unseen_failures": [
+      "G019",
+      "G019-permuted",
+      "G019-repeat",
+      "G019-delivery",
+      "G019-later",
+      "G019-metadata",
+      "G019-answer",
+      "G019-threshold"
+    ]
+  }
+}

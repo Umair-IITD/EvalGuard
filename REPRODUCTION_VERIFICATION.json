@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "actual_fresh_docker_reproduction": true,
+  "host": "Windows Docker Desktop Linux engine",
+  "native_linux_host_reproduced": false,
+  "initial_local_reproduction_commit": "5450f3a1f659a1c6dd52a48e2f684c381eda899f",
+  "initial_git_archive_sha256": "0e964e01c7d0404356434589f155dcffd541404fb0a52f8973684dc98a11671e",
+  "actual_image": {
+    "id": "sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950",
+    "os": "linux",
+    "architecture": "amd64",
+    "workdir": "/workspace",
+    "user": "1000:1000",
+    "tag": "evalguard-phase5b:20261216t205126z",
+    "pinned_base": "python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "actual_build": true,
+    "historical_freeze_modified": false
+  },
+  "baseline": {
+    "executed": 8,
+    "passed": 3,
+    "authoritative": true,
+    "reward": 0,
+    "main_failed": true,
+    "clean_control_passed": true
+  },
+  "apply": {
+    "solve_exit": 0,
+    "stale_package_file_removed": true,
+    "reference_files": 9,
+    "actual_container_execution": true
+  },
+  "oracle": {
+    "executed": 469,
+    "passed": 469,
+    "authoritative": true,
+    "reward": 1,
+    "full_suite_completed": true,
+    "grade_seconds": 531.135
+  },
+  "shortcut": {
+    "executed": 10,
+    "passed": 2,
+    "authoritative": false,
+    "benchmark_reward": null,
+    "diagnostic_reward": 0,
+    "unseen_rejected": true
+  },
+  "all_four_owned_cleanups_verified": true,
+  "unrelated_container_inventory_unchanged": true,
+  "original_phase5a_payload_entries_preserved": 303,
+  "documentation_original_mapping": {
+    "README.md": "provenance/phase5a/README.md",
+    "REPRODUCTION.md": "provenance/phase5a/REPRODUCTION.md",
+    "PORTFOLIO_TIME_LOG.md": "provenance/phase5a/PORTFOLIO_TIME_LOG.md"
+  },
+  "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+  "historical_calibration_unchanged": true,
+  "new_model_attempts": 0,
+  "dedicated_vm_contacted": false,
+  "historical_image_not_replaced": true,
+  "secure_harbor_validated": false,
+  "fresh_evidence_prefix": "quality_control/phase5b_reproduction/",
+  "final_archive_hash_location": "External verification sidecar; no circular hash inside archive"
+}

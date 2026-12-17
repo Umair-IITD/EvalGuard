@@ -1,0 +1,32 @@
+schema_version = "1.4"
+
+[metadata]
+task_id = "eval-comparability-repair"
+category = "data-processing"
+status = "prototype — Phase 3+ remediation; calibration blocked"
+validated_execution_path = "trusted host Python controlling disposable Docker containers"
+harbor_trial_validated = false
+plain_docker_storage_policy = "No verified hard quota; monitored free-space stop below max(10 GiB, 5 percent)"
+provenance = "original synthetic task; no third-party task code"
+license = "pending author selection"
+
+[agent]
+timeout_sec = 600.0
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 300.0
+os = "linux"
+cpus = 1
+memory_mb = 512
+storage_mb = 1024
+gpus = 0
+network_mode = "no-network"
+
+[[artifacts]]
+source = "/workspace/evalguard"
+destination = "evalguard"

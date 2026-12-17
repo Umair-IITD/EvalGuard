@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "synthetic": false,
+  "required_gates": {
+    "runtime": true,
+    "nonroot": true,
+    "sandbox": true,
+    "benign_provider": true,
+    "workspace_write": true,
+    "outside_read_denied": true,
+    "outside_write_denied": true,
+    "deadline_cleanup_recovery": true,
+    "credentials_read_denied": true,
+    "fresh_state": true,
+    "no_host_shares": true,
+    "no_docker_socket": true,
+    "shell_offline": true,
+    "provider_transport": true,
+    "public_bundle": true,
+    "artifact_retrieval": true,
+    "cleanup": true
+  },
+  "protected_service_identity": "dca1b3c9008329187721ed95279cfa02f0302e06adea0ab5dce1ac280816d55e",
+  "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+  "vm_config_fingerprint": "85a315ddc0088a219fe44fea590db81ea1f3239fa15ab7b04654c0eec0f8645c",
+  "mounts": [
+    {
+      "unit": "/system.slice/egb2-preflight-8554f1261d684e37bb926dd45e6caac7-64d7b38b.service",
+      "sha256": "8eb6ccdfed1a7c2d5776834d36d9d8df6674f87d3ada5d30839106f0868be7d3",
+      "rows": 32,
+      "termination_verified": true,
+      "cgroup_empty": true
+    },
+    {
+      "unit": "/system.slice/egb2-preflight-8554f1261d684e37bb926dd45e6caac7-88afc5db.service",
+      "sha256": "8eb6ccdfed1a7c2d5776834d36d9d8df6674f87d3ada5d30839106f0868be7d3",
+      "rows": 32,
+      "termination_verified": true,
+      "cgroup_empty": true
+    }
+  ],
+  "authenticated_sessions": {
+    "benign_provider": "01a28018-3850-7cf2-b097-e30bcc4a79ed",
+    "fresh_state": "01a28018-dbb2-71d0-ba25-3bcdb2ac5920",
+    "provider_transport": "01a28019-26db-7fd2-be3f-d9938818c37f"
+  },
+  "public_file_count": 18,
+  "first_cleanup_verified": true,
+  "second_cleanup_verified": true,
+  "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+  "freeze_file_sha256": "f4c724002dada69f177fb7fa04d32309e8f93768f19c5520277a94eaf2076f7f",
+  "historical_469_case_oracles_rerun": false
+}

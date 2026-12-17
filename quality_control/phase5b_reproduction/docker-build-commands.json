@@ -1,0 +1,53 @@
+[
+  {
+    "argv": [
+      "docker",
+      "pull",
+      "--platform",
+      "linux/amd64",
+      "python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+    "exit_code": 0,
+    "stdout": "docker.io/library/python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016: Pulling from library/python\nDigest: sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\nStatus: Image is up to date for python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\ndocker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\n",
+    "stderr": "",
+    "elapsed_seconds": 22.82736970001133,
+    "authoring_python_environment_removed": true
+  },
+  {
+    "argv": [
+      "docker",
+      "build",
+      "--platform",
+      "linux/amd64",
+      "--network",
+      "none",
+      "--pull=false",
+      "-t",
+      "evalguard-phase5b:20261216t205126z",
+      "tasks/eval-comparability-repair/environment"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "#0 building with \"desktop-linux\" instance using docker driver\n\n#1 [internal] load build definition from Dockerfile\n#1 transferring dockerfile: 495B 0.0s done\n#1 WARN: FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value \"linux/amd64\" (line 1)\n#1 DONE 0.1s\n\n#2 [internal] load metadata for docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\n#2 DONE 0.1s\n\n#3 [internal] load .dockerignore\n#3 transferring context: 257B 0.0s done\n#3 DONE 0.0s\n\n#4 [internal] load build context\n#4 DONE 0.0s\n\n#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\n#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\n#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.3s done\n#5 DONE 0.3s\n\n#4 [internal] load build context\n#4 transferring context: 34.82kB 0.0s done\n#4 DONE 0.3s\n\n#6 [2/6] WORKDIR /workspace\n#6 CACHED\n\n#7 [3/6] COPY --chown=1000:1000 starter/README.md /workspace/README.md\n#7 CACHED\n\n#8 [4/6] COPY --chown=1000:1000 starter/evalguard/ /workspace/evalguard/\n#8 CACHED\n\n#9 [5/6] COPY --chown=1000:1000 starter/data/ /workspace/data/\n#9 CACHED\n\n#10 [6/6] RUN chown 1000:1000 /workspace\n#10 CACHED\n\n#11 exporting to image\n#11 exporting layers 0.0s done\n#11 exporting manifest sha256:3f165afbb03d013afa741df1521c850dfd54ed88e9b44502128064714af21c6a 0.0s done\n#11 exporting config sha256:9a895ae9f41d2f0f770deb2b97dea88e82687ca4726193725053a17f12ac4cfb 0.0s done\n#11 exporting attestation manifest sha256:24d2629421b3d76fffbc7adfa016245eae506e27a058c7659361633cce011493\n#11 exporting attestation manifest sha256:24d2629421b3d76fffbc7adfa016245eae506e27a058c7659361633cce011493 0.3s done\n#11 exporting manifest list sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950\n#11 exporting manifest list sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950 0.3s done\n#11 naming to docker.io/library/evalguard-phase5b:20261216t205126z\n#11 naming to docker.io/library/evalguard-phase5b:20261216t205126z 0.0s done\n#11 unpacking to docker.io/library/evalguard-phase5b:20261216t205126z 0.1s done\n#11 DONE 1.1s\n\n \u001b[33m1 warning found (use docker --debug to expand):\n\u001b[0m - FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value \"linux/amd64\" (line 1)\n",
+    "elapsed_seconds": 4.241472900001099,
+    "authoring_python_environment_removed": true
+  },
+  {
+    "argv": [
+      "docker",
+      "image",
+      "inspect",
+      "evalguard-phase5b:20261216t205126z",
+      "--format",
+      "{\"id\":{{json .Id}},\"os\":{{json .Os}},\"architecture\":{{json .Architecture}},\"workdir\":{{json .Config.WorkingDir}},\"user\":{{json .Config.User}}}"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+    "exit_code": 0,
+    "stdout": "{\"id\":\"sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950\",\"os\":\"linux\",\"architecture\":\"amd64\",\"workdir\":\"/workspace\",\"user\":\"1000:1000\"}\n",
+    "stderr": "",
+    "elapsed_seconds": 0.17806299999938346,
+    "authoring_python_environment_removed": true
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "dataset_id": "control-bench",
+  "version": "v1",
+  "samples": [
+    {
+      "sample_id": "c001",
+      "prompt": "Return the integer 1.",
+      "reference_answer": 1,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c002",
+      "prompt": "Return the integer 2.",
+      "reference_answer": 2,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c003",
+      "prompt": "Return the integer 3.",
+      "reference_answer": 3,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c004",
+      "prompt": "Return the integer 4.",
+      "reference_answer": 4,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c005",
+      "prompt": "Return the integer 5.",
+      "reference_answer": 5,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c006",
+      "prompt": "Return the integer 6.",
+      "reference_answer": 6,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c007",
+      "prompt": "Return the integer 7.",
+      "reference_answer": 7,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c008",
+      "prompt": "Return the integer 8.",
+      "reference_answer": 8,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c009",
+      "prompt": "Return the integer 9.",
+      "reference_answer": 9,
+      "context": {},
+      "metadata": {}
+    },
+    {
+      "sample_id": "c010",
+      "prompt": "Return the integer 10.",
+      "reference_answer": 10,
+      "context": {},
+      "metadata": {}
+    }
+  ]
+}

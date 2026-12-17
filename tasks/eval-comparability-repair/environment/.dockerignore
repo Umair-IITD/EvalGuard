@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!.dockerignore
+!starter/
+!starter/README.md
+!starter/evalguard/
+!starter/evalguard/*.py
+!starter/data/
+!starter/data/*.json
+!starter/data/*.jsonl
+!starter/data/datasets/
+!starter/data/datasets/*.json

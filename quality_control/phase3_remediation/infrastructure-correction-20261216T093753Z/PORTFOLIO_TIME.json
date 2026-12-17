@@ -1,0 +1,8 @@
+{
+  "classification": "Post-submission portfolio development; historical records unchanged",
+  "measured_start_utc": "2026-12-16T09:37:53+00:00",
+  "seal_utc": "2026-12-16T09:55:03.248805+00:00",
+  "measured_active_lower_bound_seconds": 1030.248805,
+  "exact_active_total_known": false,
+  "limitation": "Initial attachment/source reading before first captured clock is unmeasured; no assessment budget reset."
+}

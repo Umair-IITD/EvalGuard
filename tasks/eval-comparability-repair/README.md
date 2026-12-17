@@ -1,0 +1,15 @@
+# EvalGuard task - private reviewer instructions
+
+This release preserves the calibrated original starter, exact instruction, correct reference, expected reports, verifier and evidence. The task is validated for the recorded configuration; its intended low pass rate was not achieved. This author README is not public solver input.
+
+From the release root, follow [REPRODUCTION.md](../../REPRODUCTION.md). It builds the original image from the pinned Dockerfile, inspects the actual local ID and uses fresh external destinations. Apply `solution/solve.sh` through `scripts/phase3_validation.py`; it executes the shell payload in a fresh original container, checks stale-module removal, and retrieves only the repaired package. Never copy the reference onto environment/starter or replace the baseline image with a repaired image.
+
+The unchanged [public README](environment/starter/README.md) supplies schemas, reconciliation, matching/scoring compatibility, standalone/paired metrics, exclusions, thresholds, deterministic JSON, validation and input/output preservation. [instruction.md](instruction.md) is byte-identical to the approved instruction. No implementation hints were appended to it.
+
+Authoritative verification is trusted host Python controlling disposable offline Docker application containers. `scripts/trusted_grade.py` defaults to 30 seconds/case, four workers and eight-case batches. `--mode full` executes 469 required subcases; `--mode staged` can stop after a genuine required failure, but reward 1 still requires all 469. `--case-filter` is diagnostic only, includes prerequisite closure, and cannot award authoritative success. Read `results.json`: `authoritative=true`, valid status and `benchmark_reward` 0/1 are required. Invalid/unresolved or an initial reward.txt=0 is not an ordinary model failure. Diagnostic success uses diagnostic_reward.txt separately.
+
+Reset by starting from the unchanged starter and a fresh original container/evidence path. Existing evidence must not be overwritten. Reproduction outputs are kept outside the immutable release. The trusted verifier is never controlled by the candidate; do not mount hidden tests/rewards, this private package, SSH credentials or a Docker socket into a solver environment.
+
+Actual baseline A/B each passed 3/8 executed staged cases, reward 0; clean control passed and main fixture failed. Actual oracle A/B each passed 469/469, reward 1. All five independent actual candidates passed 469/469. See [acceptance matrix](../../quality_control/ACCEPTANCE_MATRIX.md), [Phase 4 completion](../../quality_control/PHASE4_COMPLETION.md), final freeze under quality_control/phase3_remediation, and evaluation/trial_manifest.json.
+
+Original task.toml is preserved, including its historical status and 120-second verifier timeout. The separate release/task.release.toml changes only status and recommends 1800 seconds as aggregate reproduction reserve. This does not change host grader settings or establish secure Harbor execution. Plain Docker is authoritative; native Harbor-managed secure grading remains unverified.

@@ -1,0 +1,5 @@
+# Private release exposure review
+
+The actual payload credential scan found zero matching credential patterns. Independent native review inspected the two original path-exposure files: freeze-bound public-export-persistent.json contains a historical public-export destination; guest_runtime/policy.py contains a required guest-home source path. They are relevant historical/source metadata, not SSH connection configuration or credential contents. Exact originals remain unchanged for hash verification. Session UUIDs in actual trial evidence are experiment identifiers, not authentication secrets.
+
+No private SSH key, auth file, connection JSON, raw provider/SSH log, development transcript/memory, .git/.codex/.agents/.claude-flow tree or unrelated personal file is selected. The scan is defense in depth; this package is private and contains reference, hidden tests and five candidate packages. Never use it as solver input. Public export is independently limited to the frozen18 files. No sanitized replacement is used for a freeze-bound original; no sensitive-data hash bypass was performed.

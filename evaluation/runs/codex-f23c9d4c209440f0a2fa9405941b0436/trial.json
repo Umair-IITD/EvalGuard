@@ -1,0 +1,32 @@
+{
+  "elapsed_seconds": 905.558,
+  "finished_utc": "2026-12-16T18:59:12.678317+00:00",
+  "grade_receipt": "evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade/results.json",
+  "harness": "Codex CLI over SSH",
+  "harness_version": "0.177.4",
+  "instruction_sha256": "02712994971f329db1abb61e258932564e115c3f669420d7342ddb421b072d8e",
+  "model_id": "gpt-6.2-sol",
+  "model_version": "unavailable",
+  "package_hashes": {
+    "__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+    "__main__.py": "f37ba06702db89a89bcf366928706e18cc956ce6eb48d05ac8d0f0f48869dde0",
+    "attempts.py": "6a611582e95f698636510dccccf8171d28d402cd12433a052c51126cb35bd3c1",
+    "cli.py": "0329644f4fc981c35f738d6a1683ed762b5adac119221fb2e57fdd8e45388ba7",
+    "compatibility.py": "fc91c54f8ec2a5a1fe4eb4c93829e365a932f8e128bcc1e16f570bef0095ffcd",
+    "loader.py": "cf6d0531fbbf22ee162e15ba299c8477735a0bb972c0234f7419aca359a0e4f5",
+    "metrics.py": "6ecf41bce91ba434979c762d9485ad9374bd6047d40484aa3a39c3d1d3d166e8",
+    "report.py": "d14aeab159941ad829b9d18e3a33370cad699394049793f136d678191268c054",
+    "validation.py": "e2024133d42e695eaf33eecf599e6938c19a5e240b511d8d8f58f8dbf3c90a7c"
+  },
+  "provider_session_id": "01a2802b-9d77-7f60-8f81-abe5eabb98be",
+  "public_bundle_sha256": "47af6a683f438e986bae43e0b2bdd41d65d32328da0955f93d596ffae22ad41f",
+  "reasoning_effort": "medium",
+  "run_id": "codex-f23c9d4c209440f0a2fa9405941b0436",
+  "session_id": "session-7f90e82451cf4c5cab584b2d3296691d",
+  "solve_status": "completed",
+  "solver_budget_seconds": 600,
+  "solver_isolation_verified": true,
+  "started_utc": "2026-12-16T18:44:07.118519+00:00",
+  "status": "graded",
+  "synthetic": false
+}

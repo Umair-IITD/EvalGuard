@@ -1,0 +1,86 @@
+{
+  "checks": {
+    "docker_controls": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/default-clean/results.json",
+        "quality_control/phase3_remediation/original-image-inventory.json"
+      ],
+      "limitation": "Observed/enforced container controls, not kernel exploit immunity"
+    },
+    "known_absence_vs_copy_failure": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/actual-copy-diagnostics.json",
+        "quality_control/phase3_remediation/mock-regressions.json",
+        "quality_control/phase3_remediation/invalid-absence/results.json"
+      ]
+    },
+    "oom_and_deadline_classification": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/mock-regressions.json",
+        "quality_control/phase3_remediation/controlled-timeout/results.json",
+        "quality_control/phase3_remediation/signal-style-invalid/results.json"
+      ],
+      "limitation": "OOM/negative/startup deadline branches mocked; controlled runtime timeout and deliberate exit137 actual; no intentional exhaustion"
+    },
+    "diagnostic_scope": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/default-clean/results.json",
+        "quality_control/phase3_remediation/default-cli-clean/results.json",
+        "quality_control/phase3_remediation/unicode/results.json",
+        "quality_control/phase3_remediation/invalid-absence/results.json"
+      ]
+    },
+    "staged_equivalence": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/oracle-a/results.json",
+        "quality_control/phase3_remediation/oracle-b/results.json"
+      ]
+    },
+    "artifact_and_reward_isolation": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/isolation-probe/results.json",
+        "quality_control/phase3_remediation/unsafe-output/results.json",
+        "quality_control/phase3_remediation/missing-output/results.json",
+        "quality_control/phase3_remediation/trusted-tests-after-probes.json"
+      ]
+    },
+    "disk_policy": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/disk-observations.jsonl",
+        "quality_control/phase3_remediation/host-disk-observations.jsonl",
+        "quality_control/phase3_remediation/disk-quota-probe.json",
+        "quality_control/phase3_remediation/mock-disk-pressure.json"
+      ],
+      "limitation": "Monitored virtual Docker space every8starts and physical host checkpoints; no verified writable-layer hard quota"
+    },
+    "public_export": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/public-export.json",
+        "quality_control/phase3_remediation/public-export-persistent.json",
+        "quality_control/phase3_remediation/export-byte-regression.json"
+      ]
+    },
+    "solver_transport": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-vm-preflight.json"
+      ],
+      "scope": "Actual final live-capable protected VM harmless preflight; not benchmark solve evidence"
+    },
+    "solver_isolation": {
+      "passed": true,
+      "evidence": [
+        "quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-vm-preflight.json"
+      ],
+      "scope": "Actual final live-capable protected VM harmless preflight; not benchmark solve evidence"
+    }
+  }
+}

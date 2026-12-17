@@ -1,0 +1,52 @@
+{
+  "runs": [
+    {
+      "run_id": "run-001",
+      "model_id": "model-a",
+      "dataset_id": "reasoning-bench",
+      "dataset_version": "v1",
+      "policy_id": "exact-match",
+      "policy_version": "1"
+    },
+    {
+      "run_id": "run-002",
+      "model_id": "model-b",
+      "dataset_id": "reasoning-bench",
+      "dataset_version": "v2",
+      "policy_id": "exact-match",
+      "policy_version": "1"
+    },
+    {
+      "run_id": "run-003",
+      "model_id": "model-c",
+      "dataset_id": "reasoning-bench",
+      "dataset_version": "v2",
+      "policy_id": "exact-match",
+      "policy_version": "2"
+    },
+    {
+      "run_id": "run-004",
+      "model_id": "model-a",
+      "dataset_id": "reasoning-bench",
+      "dataset_version": "v1",
+      "policy_id": "exact-match",
+      "policy_version": "1"
+    },
+    {
+      "run_id": "clean-001",
+      "model_id": "control-a",
+      "dataset_id": "control-bench",
+      "dataset_version": "v1",
+      "policy_id": "exact-match",
+      "policy_version": "1"
+    },
+    {
+      "run_id": "clean-002",
+      "model_id": "control-b",
+      "dataset_id": "control-bench",
+      "dataset_version": "v1",
+      "policy_id": "exact-match",
+      "policy_version": "1"
+    }
+  ]
+}

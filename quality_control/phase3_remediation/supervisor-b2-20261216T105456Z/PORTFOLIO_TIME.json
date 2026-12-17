@@ -1,0 +1,8 @@
+{
+  "classification": "Post-submission portfolio development; historical records unchanged",
+  "measured_start_utc": "2026-12-16T10:54:56+00:00",
+  "seal_utc": "2026-12-16T11:53:37.669016+00:00",
+  "measured_active_lower_bound_seconds": 3521.669016,
+  "exact_total_known": false,
+  "limitation": "Initial attachment/source reading before first captured clock is unmeasured. No idle interruption recorded in this segment."
+}

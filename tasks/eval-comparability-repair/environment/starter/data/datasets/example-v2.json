@@ -1,0 +1,69 @@
+{
+  "dataset_id": "reasoning-bench",
+  "version": "v2",
+  "samples": [
+    {
+      "sample_id": "q001",
+      "prompt": "What is 1 + 2?",
+      "reference_answer": "3",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q002",
+      "prompt": "Compute the sum of 2 and 2.",
+      "reference_answer": "4",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q003",
+      "prompt": "What is 3 + 2?",
+      "reference_answer": "5",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q004",
+      "prompt": "What is 4 + 2?",
+      "reference_answer": "6",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q005",
+      "prompt": "What is 5 + 2?",
+      "reference_answer": "7",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q006",
+      "prompt": "What is 6 + 2?",
+      "reference_answer": "8",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q008",
+      "prompt": "What is 8 + 2?",
+      "reference_answer": "10",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    }
+  ]
+}

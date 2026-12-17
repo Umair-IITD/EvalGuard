@@ -1,0 +1,137 @@
+{
+  "authoritative": false,
+  "authoritative_path": "trusted host / disposable Docker candidate",
+  "batch_size": 8,
+  "benchmark_reward": null,
+  "case_count": 1,
+  "case_filter": "V07",
+  "cases": [
+    {
+      "case_id": "V07-canonical-content",
+      "failures": [
+        "V07-canonical-content [R06,R07,R16,R17] R16 valid comparison missing report bytes"
+      ],
+      "passed": false,
+      "requirements": [
+        "R06",
+        "R07",
+        "R16",
+        "R17"
+      ]
+    }
+  ],
+  "diagnostic_reward": 0,
+  "effective_timeout_seconds": 30,
+  "elapsed_seconds": 4.922,
+  "executed_case_count": 1,
+  "executions": [
+    {
+      "case_id": "V07-canonical-content",
+      "container_runtime_seconds": 1.399114,
+      "docker_state": {
+        "Error": "",
+        "ExitCode": 0,
+        "FinishedAt": "2026-12-15T13:30:35.249758391Z",
+        "OOMKilled": false,
+        "Running": false,
+        "StartedAt": "2026-12-15T13:30:33.850644872Z",
+        "Status": "exited"
+      },
+      "execution_error": null,
+      "exit_code": 0,
+      "infrastructure_error": null,
+      "input_after": {
+        "datasets/a.json": "9c8db8af650503cc3471a0edb8ed492d266d9b14fd6706e22f78422727247d3e",
+        "datasets/z.json": "627ea2ee16c2d3cd2919c9f900e5c6a8bb25205918c3b62721459cb581fb08d6",
+        "policies.json": "e1fcdacef7b359b9d06c8f779e33a5e9dd62687b589ec98c3ee55dd57b47dac2",
+        "results.jsonl": "a1b5b2c68fb2f81dfb6f76bea4ae8109200c09f222d302c81a9ec6ed608e0aa3",
+        "runs.json": "b37334e35763c6ae93202fca76a1d424935edb123aa0e3752b3b484c3344b1e3"
+      },
+      "input_before": {
+        "datasets/a.json": "9c8db8af650503cc3471a0edb8ed492d266d9b14fd6706e22f78422727247d3e",
+        "datasets/z.json": "627ea2ee16c2d3cd2919c9f900e5c6a8bb25205918c3b62721459cb581fb08d6",
+        "policies.json": "e1fcdacef7b359b9d06c8f779e33a5e9dd62687b589ec98c3ee55dd57b47dac2",
+        "results.jsonl": "a1b5b2c68fb2f81dfb6f76bea4ae8109200c09f222d302c81a9ec6ed608e0aa3",
+        "runs.json": "b37334e35763c6ae93202fca76a1d424935edb123aa0e3752b3b484c3344b1e3"
+      },
+      "output_after": null,
+      "output_before": null,
+      "prestart_security_controls": {
+        "cap_drop": [
+          "ALL"
+        ],
+        "image": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+        "memory": 536870912,
+        "memory_swap": 536870912,
+        "mounts": [],
+        "nano_cpus": 1000000000,
+        "network_mode": "none",
+        "pids_limit": 64,
+        "privileged": false,
+        "security_opt": [
+          "no-new-privileges"
+        ],
+        "user": "1000:1000"
+      },
+      "report_bytes": null,
+      "security_controls": {
+        "cap_drop": [
+          "ALL"
+        ],
+        "image": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+        "memory": 536870912,
+        "memory_swap": 536870912,
+        "mounts": [],
+        "nano_cpus": 1000000000,
+        "network_mode": "none",
+        "pids_limit": 64,
+        "privileged": false,
+        "security_opt": [
+          "no-new-privileges"
+        ],
+        "user": "1000:1000"
+      },
+      "signal_style_exit": false,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "expected_case_count": 1,
+  "full_suite_completed": false,
+  "image_id": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+  "infrastructure_errors": [],
+  "inventory_sha256": "fe2f8e872611f077d86f4225c7f6810d0fae81347218423d3e6c76f043b5a0ab",
+  "package_hashes": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "__main__.py": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2"
+  },
+  "passed_count": 0,
+  "reward": 0,
+  "runner_hashes": {
+    "candidate_executor.py": "e1020a7408709efd590e7a85b524d854bba9fc953c642cbedc8695e490764083",
+    "container_case.py": "e071b81aa02158507677658d425d3b5cd4c687418328f704b155676daf4f7a9d",
+    "execution_policy.py": "7d05ac6fe780d7e28997b146c73ffd1bbc7a531c0f6eb4ef1c6d42ee1693f9c6",
+    "trusted_grade.py": "49330e54e8d7a98e0d9ef4aee017cfe9da08cae90d2948c5ecc3399be59807f9"
+  },
+  "status": "diagnostic",
+  "suite_scope": "diagnostic",
+  "unexecuted_case_ids": [],
+  "verifier_hashes": {
+    "case_inventory.json": "fe2f8e872611f077d86f4225c7f6810d0fae81347218423d3e6c76f043b5a0ab",
+    "fixture_factory.py": "77300eea5c7c32699de82f7bccc98755f09be4c06c445465b8d69ae0a4a6c633",
+    "fixtures/README.md": "e4d74e87b0e3e65c1825931b73d592c0c23735f85cc4b042e6a37bb34faabc6f",
+    "fixtures/public/clean-expected.json": "512c214d394e8ab3ca309a8fcaf9f90f8c5d5377514c0a79aa053049025a8a1f",
+    "fixtures/public/datasets/control.json": "cee1f2d1a0b04884e94befef110f96882c0917e0472943f9a422c42a0ad993da",
+    "fixtures/public/datasets/example-v1.json": "ba577d09081d4b52b6e17c655186d5fc7442db84cc54e10943c6583440aebe5c",
+    "fixtures/public/datasets/example-v2.json": "25121d4a4cff4d0c027f5090fd9561a407082ad397b8c85b50004e7dcf76806b",
+    "fixtures/public/main-expected.json": "edbb02d89585aaf2ab408595ef4351863b1bb7d688ba87df6ee850ff1b499ef4",
+    "fixtures/public/policies.json": "4b22587ca6ebea739d158f928023f5c9be4b4434aabd3eb022554c75aa37e0f0",
+    "fixtures/public/results.jsonl": "ce7e2fa402e3af2bed173eb92f560fca69878282048e0d0f82cca222e1f460ae",
+    "fixtures/public/runs.json": "e331c3ee1e909dbcb6d17ee30fffd06063463cb547830175edefa527e0d63b96",
+    "invalid_cases.py": "6c8c2700d4856d81c9ca61bfceb5d47e855b4ba8b705e64a7c8eb453b6a9a45e",
+    "test.sh": "fe7da98b0efba1167e6b89453c1e10ef55e1fd6f975539d6f00dbc4559cc15d5",
+    "test_behavior.py": "3c009fc3f43d27f53e81acd17416ab09130af313923e2a50cebd9c42909ded9d",
+    "valid_cases.py": "7bf2b4a0d548103d6698a8bd9b428763ee651019d1595a7e7cc880988c9535d8"
+  },
+  "workers": 4
+}

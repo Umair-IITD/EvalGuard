@@ -1,0 +1,60 @@
+{
+  "baseline": {
+    "accuracy": 0.6,
+    "completion_coverage": 1.0,
+    "dataset_samples": 10,
+    "run_id": "clean-001",
+    "valid_samples": 10
+  },
+  "candidate": {
+    "accuracy": 0.7,
+    "completion_coverage": 1.0,
+    "dataset_samples": 10,
+    "run_id": "clean-002",
+    "valid_samples": 10
+  },
+  "comparison": {
+    "accuracy_delta": 0.1,
+    "baseline_accuracy": 0.6,
+    "baseline_coverage": 1.0,
+    "candidate_accuracy": 0.7,
+    "candidate_coverage": 1.0,
+    "min_coverage": 0.5,
+    "min_pairs": 10,
+    "paired_sample_ids": [
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c005",
+      "c006",
+      "c007",
+      "c008",
+      "c009",
+      "c010"
+    ],
+    "paired_samples": 10,
+    "status": "comparable",
+    "transitions": {
+      "both_fail": 1,
+      "both_pass": 4,
+      "improved": 3,
+      "regressed": 2
+    },
+    "union_samples": 10
+  },
+  "diagnostics": {
+    "conflicting_attempts": 0,
+    "duplicate_records": 0,
+    "infrastructure_error_attempts": 0,
+    "pending_attempts": 0
+  },
+  "exclusions": {
+    "absent_from_baseline": 0,
+    "absent_from_candidate": 0,
+    "content_mismatch": 0,
+    "missing_valid_result": 0,
+    "policy_mismatch": 0
+  },
+  "schema_version": "1.0"
+}

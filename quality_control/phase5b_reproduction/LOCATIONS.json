@@ -1,0 +1,17 @@
+{
+  "base": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z",
+  "staging": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+  "reproduction": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+  "evidence": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence",
+  "final_release": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\final-private-release",
+  "initial_commit": "5450f3a1f659a1c6dd52a48e2f684c381eda899f",
+  "initial_git_archive": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\initial-git-archive.zip",
+  "initial_git_archive_sha256": "0e964e01c7d0404356434589f155dcffd541404fb0a52f8973684dc98a11671e",
+  "payload_files": 310,
+  "git_attributes_sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+  "exact_archive_byte_agreement": true,
+  "remotes": [],
+  "technical_local_commit_identity": "EvalGuard local delivery <evalguard@local.invalid>",
+  "global_git_configuration_modified": false,
+  "authoring_git_copied": false
+}

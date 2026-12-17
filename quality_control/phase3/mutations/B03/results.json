@@ -1,0 +1,108 @@
+{
+  "authoritative_path": "trusted host / disposable Docker candidate",
+  "case_count": 1,
+  "cases": [
+    {
+      "case_id": "V07-canonical-content",
+      "failures": [
+        "V07-canonical-content [R06,R07,R16,R17] $.comparison.transitions.regressed expected integer 1, actual 7",
+        "V07-canonical-content [R06,R07,R16,R17] $.comparison.paired_sample_ids expected ['content-6'], actual ['content-0', 'content-1', 'content-2', 'content-3', 'content-4', 'content-5', 'content-6']",
+        "V07-canonical-content [R06,R07,R16,R17] $.comparison.baseline_coverage expected number 0.14285714, actual 1.0",
+        "V07-canonical-content [R06,R07,R16,R17] $.comparison.paired_samples expected integer 1, actual 7",
+        "V07-canonical-content [R06,R07,R16,R17] $.comparison.candidate_coverage expected number 0.14285714, actual 1.0",
+        "V07-canonical-content [R06,R07,R16,R17] $.exclusions.content_mismatch expected integer 6, actual 0"
+      ],
+      "passed": false,
+      "requirements": [
+        "R06",
+        "R07",
+        "R16",
+        "R17"
+      ]
+    }
+  ],
+  "elapsed_seconds": 9.163,
+  "executions": [
+    {
+      "case_id": "V07-canonical-content",
+      "execution_error": null,
+      "exit_code": 0,
+      "infrastructure_error": null,
+      "input_after": {
+        "datasets/a.json": "9c8db8af650503cc3471a0edb8ed492d266d9b14fd6706e22f78422727247d3e",
+        "datasets/z.json": "627ea2ee16c2d3cd2919c9f900e5c6a8bb25205918c3b62721459cb581fb08d6",
+        "policies.json": "e1fcdacef7b359b9d06c8f779e33a5e9dd62687b589ec98c3ee55dd57b47dac2",
+        "results.jsonl": "a1b5b2c68fb2f81dfb6f76bea4ae8109200c09f222d302c81a9ec6ed608e0aa3",
+        "runs.json": "b37334e35763c6ae93202fca76a1d424935edb123aa0e3752b3b484c3344b1e3"
+      },
+      "input_before": {
+        "datasets/a.json": "9c8db8af650503cc3471a0edb8ed492d266d9b14fd6706e22f78422727247d3e",
+        "datasets/z.json": "627ea2ee16c2d3cd2919c9f900e5c6a8bb25205918c3b62721459cb581fb08d6",
+        "policies.json": "e1fcdacef7b359b9d06c8f779e33a5e9dd62687b589ec98c3ee55dd57b47dac2",
+        "results.jsonl": "a1b5b2c68fb2f81dfb6f76bea4ae8109200c09f222d302c81a9ec6ed608e0aa3",
+        "runs.json": "b37334e35763c6ae93202fca76a1d424935edb123aa0e3752b3b484c3344b1e3"
+      },
+      "output_after": {
+        "bytes": 1225,
+        "sha256": "72d3b53032bbc51a78c31adf4182998d616c002de87fdf15634dd6a97a782a9e",
+        "utf8": "{\n  \"baseline\": {\n    \"accuracy\": 1.0,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 7,\n    \"run_id\": \"left\",\n    \"valid_samples\": 7\n  },\n  \"candidate\": {\n    \"accuracy\": 0.0,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 7,\n    \"run_id\": \"right\",\n    \"valid_samples\": 7\n  },\n  \"comparison\": {\n    \"accuracy_delta\": -1.0,\n    \"baseline_accuracy\": 1.0,\n    \"baseline_coverage\": 1.0,\n    \"candidate_accuracy\": 0.0,\n    \"candidate_coverage\": 1.0,\n    \"min_coverage\": 0.5,\n    \"min_pairs\": 10,\n    \"paired_sample_ids\": [\n      \"content-0\",\n      \"content-1\",\n      \"content-2\",\n      \"content-3\",\n      \"content-4\",\n      \"content-5\",\n      \"content-6\"\n    ],\n    \"paired_samples\": 7,\n    \"status\": \"insufficient_overlap\",\n    \"transitions\": {\n      \"both_fail\": 0,\n      \"both_pass\": 0,\n      \"improved\": 0,\n      \"regressed\": 7\n    },\n    \"union_samples\": 7\n  },\n  \"diagnostics\": {\n    \"conflicting_attempts\": 0,\n    \"duplicate_records\": 0,\n    \"infrastructure_error_attempts\": 0,\n    \"pending_attempts\": 0\n  },\n  \"exclusions\": {\n    \"absent_from_baseline\": 0,\n    \"absent_from_candidate\": 0,\n    \"content_mismatch\": 0,\n    \"missing_valid_result\": 0,\n    \"policy_mismatch\": 0\n  },\n  \"schema_version\": \"1.0\"\n}\n"
+      },
+      "output_before": null,
+      "report_bytes": {
+        "bytes": 1225,
+        "sha256": "72d3b53032bbc51a78c31adf4182998d616c002de87fdf15634dd6a97a782a9e",
+        "utf8": "{\n  \"baseline\": {\n    \"accuracy\": 1.0,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 7,\n    \"run_id\": \"left\",\n    \"valid_samples\": 7\n  },\n  \"candidate\": {\n    \"accuracy\": 0.0,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 7,\n    \"run_id\": \"right\",\n    \"valid_samples\": 7\n  },\n  \"comparison\": {\n    \"accuracy_delta\": -1.0,\n    \"baseline_accuracy\": 1.0,\n    \"baseline_coverage\": 1.0,\n    \"candidate_accuracy\": 0.0,\n    \"candidate_coverage\": 1.0,\n    \"min_coverage\": 0.5,\n    \"min_pairs\": 10,\n    \"paired_sample_ids\": [\n      \"content-0\",\n      \"content-1\",\n      \"content-2\",\n      \"content-3\",\n      \"content-4\",\n      \"content-5\",\n      \"content-6\"\n    ],\n    \"paired_samples\": 7,\n    \"status\": \"insufficient_overlap\",\n    \"transitions\": {\n      \"both_fail\": 0,\n      \"both_pass\": 0,\n      \"improved\": 0,\n      \"regressed\": 7\n    },\n    \"union_samples\": 7\n  },\n  \"diagnostics\": {\n    \"conflicting_attempts\": 0,\n    \"duplicate_records\": 0,\n    \"infrastructure_error_attempts\": 0,\n    \"pending_attempts\": 0\n  },\n  \"exclusions\": {\n    \"absent_from_baseline\": 0,\n    \"absent_from_candidate\": 0,\n    \"content_mismatch\": 0,\n    \"missing_valid_result\": 0,\n    \"policy_mismatch\": 0\n  },\n  \"schema_version\": \"1.0\"\n}\n"
+      },
+      "security_controls": {
+        "cap_drop": [
+          "ALL"
+        ],
+        "image": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+        "memory": 536870912,
+        "mounts": [],
+        "nano_cpus": 1000000000,
+        "network_mode": "none",
+        "pids_limit": 64,
+        "security_opt": [
+          "no-new-privileges"
+        ],
+        "user": "1000:1000"
+      },
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "image_id": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+  "infrastructure_errors": [],
+  "package_hashes": {
+    "__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+    "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "attempts.py": "13966b65d7f9de43621ee99c6197e7272565bddcf89b0db9efd1f7008adff840",
+    "cli.py": "01c7d9930d87c6d214c145c8b62a8f10e369bf4c47673bb87921131b6e250d8f",
+    "compatibility.py": "a7262852bb5165994c2c71a69e2cb5128a38a0e44733e3cf197c50d8e7746620",
+    "loader.py": "df628be30e80c3bbe1131a55b00a7f4dbffa58dbab65cf6b1ffc6bb700c614bf",
+    "metrics.py": "3455f58443253c581a1ccdea0726232402a76055b8d85a54ccc8560d407a3506",
+    "report.py": "b57b03144cb6917d663a23a5b946fd2c04ee0fc4f7fc9ff56d64b230457ebaef",
+    "validation.py": "1d4a5b3b46582c9b710be663b6687f2714f39b053b75f4920df151e582c52a1e"
+  },
+  "passed_count": 0,
+  "reward": 0,
+  "runner_hashes": {
+    "build_phase3_candidates.py": "fdd79fd4cc6cee4f9c0fd394344e3598b5255d87b9363f70133b8b70f6acf303",
+    "build_public_fixtures.py": "c68b34660df6342b7d8b6b13168457d7def1a6499e490bd5a41ab14af61d5bf3",
+    "candidate_executor.py": "cf94b16ce4e0636dc936cbd8136d83642d5736eaedaffafa4bbbc1fe955c2a37",
+    "check_phase3_isolation.py": "3ab915d8ef3fb4a801064e0e7dd16faf4f403f019b2c6d48b63093547cdb11c0",
+    "container_case.py": "f0091a30b2fb510ad2eb01e57672c5636291876620d9a259811d0ac6b0a6bcfa",
+    "inspect_harbor.py": "78e448fa9a69330457f48b0ce4590cb085471ca9c8cd24f1dadb921181b98ddb",
+    "phase3_validation.py": "eb18d3506e08eea12d9c76d5913a885079022cfaa05bc1acfe8833550ec39818",
+    "run_phase2_smoke.py": "b622fd697f993484d92034e0cdb6dfce8c823d33d72629775673a09fd3734c2d",
+    "run_phase3_mutations.py": "a1aa2bd01c2b56d94ff0a9203dcdbf620d28259ea75bb792031b3e91c4e4ada1",
+    "trusted_grade.py": "0e1ec7da19a955a794307d0bd937df652f6b74a8a099b899c13bee14b302c453"
+  },
+  "verifier_hashes": {
+    "fixture_factory.py": "77300eea5c7c32699de82f7bccc98755f09be4c06c445465b8d69ae0a4a6c633",
+    "invalid_cases.py": "6c8c2700d4856d81c9ca61bfceb5d47e855b4ba8b705e64a7c8eb453b6a9a45e",
+    "test_behavior.py": "1f495a14c81de6d0bda41caf43651fe53e6cf7f44221c7b2a771ecbb28704c51",
+    "valid_cases.py": "148817fe24001b1ddbf79be09e0d0de6c2cabac31c3c9f4a8b7a3918c6ca2968"
+  }
+}

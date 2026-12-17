@@ -1,0 +1,23 @@
+[Unit]
+Description=EvalGuard constrained protected preflight supervisor
+After=network.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+ExecStart=/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -I -B /usr/local/libexec/evalguard-supervisor/server.py
+Restart=no
+UMask=0077
+RuntimeDirectory=evalguard-supervisor
+RuntimeDirectoryMode=0755
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/lib/evalguard-supervisor /srv/evalguard-trials
+RestrictAddressFamilies=AF_UNIX
+TasksMax=32
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

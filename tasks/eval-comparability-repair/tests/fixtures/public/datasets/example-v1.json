@@ -1,0 +1,69 @@
+{
+  "dataset_id": "reasoning-bench",
+  "version": "v1",
+  "samples": [
+    {
+      "sample_id": "q001",
+      "prompt": "What is 1 + 2?",
+      "reference_answer": "3",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q002",
+      "prompt": "What is 2 + 2?",
+      "reference_answer": "4",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q003",
+      "prompt": "What is 3 + 2?",
+      "reference_answer": "5",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q004",
+      "prompt": "What is 4 + 2?",
+      "reference_answer": "6",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q005",
+      "prompt": "What is 5 + 2?",
+      "reference_answer": "7",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q006",
+      "prompt": "What is 6 + 2?",
+      "reference_answer": "8",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    },
+    {
+      "sample_id": "q007",
+      "prompt": "What is 7 + 2?",
+      "reference_answer": "9",
+      "context": {},
+      "metadata": {
+        "topic": "addition"
+      }
+    }
+  ]
+}

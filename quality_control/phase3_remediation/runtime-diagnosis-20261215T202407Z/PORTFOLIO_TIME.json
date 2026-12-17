@@ -1,0 +1,12 @@
+{
+  "classification": "Post-assessment portfolio development; historical TIME_LOG unchanged",
+  "initial_segment_start": "2026-12-15T20:24:07Z",
+  "initial_segment_end": "2026-12-15T20:28:41Z",
+  "initial_seconds": 274,
+  "resumed_clocked_segment_start": "2026-12-16T01:21:10+00:00",
+  "evidence_seal_utc": "2026-12-16T01:28:19.758885+00:00",
+  "resumed_clocked_seconds": 429.758885,
+  "measured_active_lower_bound_seconds": 703.758885,
+  "exact_active_total_known": false,
+  "limitation": "Some resumed local reading/planning before 01:21:10 was not separately timed; interruption excluded."
+}

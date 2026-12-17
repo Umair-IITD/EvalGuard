@@ -1,0 +1,54 @@
+{
+  "cgroup_empty": true,
+  "control": {
+    "cgroup_empty": true,
+    "exec_main_status": "0",
+    "external_deadline": false,
+    "observed_group": "/system.slice/egb2-session-71445fcbb70d4d2e8b17d0d681dea8fa-c5aaf2d4.service",
+    "observed_populated": true,
+    "systemd_result": "success",
+    "termination_verified": true
+  },
+  "deadline_attribution": null,
+  "harness_version": "0.177.4",
+  "model_id": "gpt-6.2-sol",
+  "model_version": "unavailable",
+  "mount_inventory": null,
+  "mount_inventory_sha256": null,
+  "normal_turn_completed": true,
+  "observations": {
+    "authenticated_request_completed": true,
+    "harmless_task_only": false,
+    "provider_request_completed": true
+  },
+  "outcome_classification": "completed",
+  "passed": true,
+  "probe": null,
+  "provider_ok": true,
+  "provider_session_id": "01a2801a-4d1a-7983-b139-015af8555c4f",
+  "runtime_identity": {
+    "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+    "dependencies_sha256": {
+      "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+      "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+      "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+      "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+      "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+      "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+      "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+      "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+      "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+      "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+      "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+      "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+      "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+      "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+      "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+    }
+  },
+  "schema_version": 1,
+  "status": "completed",
+  "synthetic": false,
+  "termination_verified": true,
+  "transport_deadline_seconds": 750
+}

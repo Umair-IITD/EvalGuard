@@ -1,0 +1,7 @@
+{
+  "runtime_checks": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/runtime-checks-final.json",
+  "vm_preflight": "quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-vm-preflight.json",
+  "recorded_vm_config_fingerprint": "85a315ddc0088a219fe44fea590db81ea1f3239fa15ab7b04654c0eec0f8645c",
+  "recorded_service_identity": "dca1b3c9008329187721ed95279cfa02f0302e06adea0ab5dce1ac280816d55e",
+  "scope": "Historical frozen evidence, no connection configuration or credentials"
+}

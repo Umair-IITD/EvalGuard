@@ -1,0 +1,244 @@
+{
+  "authoritative": false,
+  "authoritative_path": "trusted host / disposable Docker candidate",
+  "batch_size": 8,
+  "benchmark_reward": null,
+  "case_count": 2,
+  "case_filter": "V11-jsonl-escaped",
+  "cases": [
+    {
+      "case_id": "V11-jsonl-unicode",
+      "failures": [],
+      "passed": true,
+      "requirements": [
+        "R01",
+        "R06",
+        "R10",
+        "R16",
+        "R17",
+        "R18"
+      ]
+    },
+    {
+      "case_id": "V11-jsonl-escaped",
+      "failures": [],
+      "passed": true,
+      "requirements": [
+        "R01",
+        "R06",
+        "R10",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ]
+    }
+  ],
+  "diagnostic_reward": 1,
+  "effective_timeout_seconds": 30,
+  "elapsed_seconds": 6.779,
+  "executed_case_count": 2,
+  "executions": [
+    {
+      "case_id": "V11-jsonl-escaped",
+      "container_runtime_seconds": 2.814962,
+      "docker_state": {
+        "Error": "",
+        "ExitCode": 0,
+        "FinishedAt": "2026-12-15T12:57:56.367013577Z",
+        "OOMKilled": false,
+        "Running": false,
+        "StartedAt": "2026-12-15T12:57:53.552051458Z",
+        "Status": "exited"
+      },
+      "execution_error": null,
+      "exit_code": 0,
+      "infrastructure_error": null,
+      "input_after": {
+        "datasets/a.json": "088df2f527df9cc9bfcc781c150f5b8a2bbc7a2160fd2adfa49693eaef009f1e",
+        "datasets/z.json": "7e132db2ba230bf444b0658443b09f8d9158557d69fafadb7dbcf5f409583cbf",
+        "policies.json": "e1fcdacef7b359b9d06c8f779e33a5e9dd62687b589ec98c3ee55dd57b47dac2",
+        "results.jsonl": "03adc3e1716c92a5d785c6fb3cec630f72f06737be650bca5e302baf13108830",
+        "runs.json": "b37334e35763c6ae93202fca76a1d424935edb123aa0e3752b3b484c3344b1e3"
+      },
+      "input_before": {
+        "datasets/a.json": "088df2f527df9cc9bfcc781c150f5b8a2bbc7a2160fd2adfa49693eaef009f1e",
+        "datasets/z.json": "7e132db2ba230bf444b0658443b09f8d9158557d69fafadb7dbcf5f409583cbf",
+        "policies.json": "e1fcdacef7b359b9d06c8f779e33a5e9dd62687b589ec98c3ee55dd57b47dac2",
+        "results.jsonl": "03adc3e1716c92a5d785c6fb3cec630f72f06737be650bca5e302baf13108830",
+        "runs.json": "b37334e35763c6ae93202fca76a1d424935edb123aa0e3752b3b484c3344b1e3"
+      },
+      "output_after": {
+        "bytes": 1185,
+        "sha256": "8301786ac10fadcda5ef3ae445726630fd7280075bf32e156124a3036b10ef1d",
+        "utf8": "{\n  \"baseline\": {\n    \"accuracy\": 0.66666667,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 3,\n    \"run_id\": \"left\",\n    \"valid_samples\": 3\n  },\n  \"candidate\": {\n    \"accuracy\": 0.66666667,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 3,\n    \"run_id\": \"right\",\n    \"valid_samples\": 3\n  },\n  \"comparison\": {\n    \"accuracy_delta\": 0.0,\n    \"baseline_accuracy\": 0.66666667,\n    \"baseline_coverage\": 1.0,\n    \"candidate_accuracy\": 0.66666667,\n    \"candidate_coverage\": 1.0,\n    \"min_coverage\": 0.5,\n    \"min_pairs\": 1,\n    \"paired_sample_ids\": [\n      \"line\u2028separator\",\n      \"next\u0085line\",\n      \"paragraph\u2029separator\"\n    ],\n    \"paired_samples\": 3,\n    \"status\": \"comparable\",\n    \"transitions\": {\n      \"both_fail\": 0,\n      \"both_pass\": 1,\n      \"improved\": 1,\n      \"regressed\": 1\n    },\n    \"union_samples\": 3\n  },\n  \"diagnostics\": {\n    \"conflicting_attempts\": 0,\n    \"duplicate_records\": 0,\n    \"infrastructure_error_attempts\": 0,\n    \"pending_attempts\": 0\n  },\n  \"exclusions\": {\n    \"absent_from_baseline\": 0,\n    \"absent_from_candidate\": 0,\n    \"content_mismatch\": 0,\n    \"missing_valid_result\": 0,\n    \"policy_mismatch\": 0\n  },\n  \"schema_version\": \"1.0\"\n}\n"
+      },
+      "output_before": null,
+      "prestart_security_controls": {
+        "cap_drop": [
+          "ALL"
+        ],
+        "image": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+        "memory": 536870912,
+        "memory_swap": 536870912,
+        "mounts": [],
+        "nano_cpus": 1000000000,
+        "network_mode": "none",
+        "pids_limit": 64,
+        "privileged": false,
+        "security_opt": [
+          "no-new-privileges"
+        ],
+        "user": "1000:1000"
+      },
+      "report_bytes": {
+        "bytes": 1185,
+        "sha256": "8301786ac10fadcda5ef3ae445726630fd7280075bf32e156124a3036b10ef1d",
+        "utf8": "{\n  \"baseline\": {\n    \"accuracy\": 0.66666667,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 3,\n    \"run_id\": \"left\",\n    \"valid_samples\": 3\n  },\n  \"candidate\": {\n    \"accuracy\": 0.66666667,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 3,\n    \"run_id\": \"right\",\n    \"valid_samples\": 3\n  },\n  \"comparison\": {\n    \"accuracy_delta\": 0.0,\n    \"baseline_accuracy\": 0.66666667,\n    \"baseline_coverage\": 1.0,\n    \"candidate_accuracy\": 0.66666667,\n    \"candidate_coverage\": 1.0,\n    \"min_coverage\": 0.5,\n    \"min_pairs\": 1,\n    \"paired_sample_ids\": [\n      \"line\u2028separator\",\n      \"next\u0085line\",\n      \"paragraph\u2029separator\"\n    ],\n    \"paired_samples\": 3,\n    \"status\": \"comparable\",\n    \"transitions\": {\n      \"both_fail\": 0,\n      \"both_pass\": 1,\n      \"improved\": 1,\n      \"regressed\": 1\n    },\n    \"union_samples\": 3\n  },\n  \"diagnostics\": {\n    \"conflicting_attempts\": 0,\n    \"duplicate_records\": 0,\n    \"infrastructure_error_attempts\": 0,\n    \"pending_attempts\": 0\n  },\n  \"exclusions\": {\n    \"absent_from_baseline\": 0,\n    \"absent_from_candidate\": 0,\n    \"content_mismatch\": 0,\n    \"missing_valid_result\": 0,\n    \"policy_mismatch\": 0\n  },\n  \"schema_version\": \"1.0\"\n}\n"
+      },
+      "security_controls": {
+        "cap_drop": [
+          "ALL"
+        ],
+        "image": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+        "memory": 536870912,
+        "memory_swap": 536870912,
+        "mounts": [],
+        "nano_cpus": 1000000000,
+        "network_mode": "none",
+        "pids_limit": 64,
+        "privileged": false,
+        "security_opt": [
+          "no-new-privileges"
+        ],
+        "user": "1000:1000"
+      },
+      "signal_style_exit": false,
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "case_id": "V11-jsonl-unicode",
+      "container_runtime_seconds": 2.717977,
+      "docker_state": {
+        "Error": "",
+        "ExitCode": 0,
+        "FinishedAt": "2026-12-15T12:57:56.378638673Z",
+        "OOMKilled": false,
+        "Running": false,
+        "StartedAt": "2026-12-15T12:57:53.660661727Z",
+        "Status": "exited"
+      },
+      "execution_error": null,
+      "exit_code": 0,
+      "infrastructure_error": null,
+      "input_after": {
+        "datasets/a.json": "088df2f527df9cc9bfcc781c150f5b8a2bbc7a2160fd2adfa49693eaef009f1e",
+        "datasets/z.json": "7e132db2ba230bf444b0658443b09f8d9158557d69fafadb7dbcf5f409583cbf",
+        "policies.json": "e1fcdacef7b359b9d06c8f779e33a5e9dd62687b589ec98c3ee55dd57b47dac2",
+        "results.jsonl": "c1f134da1d425d1645022bd23581414befea90564fd31dd223c97fdaa5662119",
+        "runs.json": "b37334e35763c6ae93202fca76a1d424935edb123aa0e3752b3b484c3344b1e3"
+      },
+      "input_before": {
+        "datasets/a.json": "088df2f527df9cc9bfcc781c150f5b8a2bbc7a2160fd2adfa49693eaef009f1e",
+        "datasets/z.json": "7e132db2ba230bf444b0658443b09f8d9158557d69fafadb7dbcf5f409583cbf",
+        "policies.json": "e1fcdacef7b359b9d06c8f779e33a5e9dd62687b589ec98c3ee55dd57b47dac2",
+        "results.jsonl": "c1f134da1d425d1645022bd23581414befea90564fd31dd223c97fdaa5662119",
+        "runs.json": "b37334e35763c6ae93202fca76a1d424935edb123aa0e3752b3b484c3344b1e3"
+      },
+      "output_after": {
+        "bytes": 1185,
+        "sha256": "8301786ac10fadcda5ef3ae445726630fd7280075bf32e156124a3036b10ef1d",
+        "utf8": "{\n  \"baseline\": {\n    \"accuracy\": 0.66666667,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 3,\n    \"run_id\": \"left\",\n    \"valid_samples\": 3\n  },\n  \"candidate\": {\n    \"accuracy\": 0.66666667,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 3,\n    \"run_id\": \"right\",\n    \"valid_samples\": 3\n  },\n  \"comparison\": {\n    \"accuracy_delta\": 0.0,\n    \"baseline_accuracy\": 0.66666667,\n    \"baseline_coverage\": 1.0,\n    \"candidate_accuracy\": 0.66666667,\n    \"candidate_coverage\": 1.0,\n    \"min_coverage\": 0.5,\n    \"min_pairs\": 1,\n    \"paired_sample_ids\": [\n      \"line\u2028separator\",\n      \"next\u0085line\",\n      \"paragraph\u2029separator\"\n    ],\n    \"paired_samples\": 3,\n    \"status\": \"comparable\",\n    \"transitions\": {\n      \"both_fail\": 0,\n      \"both_pass\": 1,\n      \"improved\": 1,\n      \"regressed\": 1\n    },\n    \"union_samples\": 3\n  },\n  \"diagnostics\": {\n    \"conflicting_attempts\": 0,\n    \"duplicate_records\": 0,\n    \"infrastructure_error_attempts\": 0,\n    \"pending_attempts\": 0\n  },\n  \"exclusions\": {\n    \"absent_from_baseline\": 0,\n    \"absent_from_candidate\": 0,\n    \"content_mismatch\": 0,\n    \"missing_valid_result\": 0,\n    \"policy_mismatch\": 0\n  },\n  \"schema_version\": \"1.0\"\n}\n"
+      },
+      "output_before": null,
+      "prestart_security_controls": {
+        "cap_drop": [
+          "ALL"
+        ],
+        "image": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+        "memory": 536870912,
+        "memory_swap": 536870912,
+        "mounts": [],
+        "nano_cpus": 1000000000,
+        "network_mode": "none",
+        "pids_limit": 64,
+        "privileged": false,
+        "security_opt": [
+          "no-new-privileges"
+        ],
+        "user": "1000:1000"
+      },
+      "report_bytes": {
+        "bytes": 1185,
+        "sha256": "8301786ac10fadcda5ef3ae445726630fd7280075bf32e156124a3036b10ef1d",
+        "utf8": "{\n  \"baseline\": {\n    \"accuracy\": 0.66666667,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 3,\n    \"run_id\": \"left\",\n    \"valid_samples\": 3\n  },\n  \"candidate\": {\n    \"accuracy\": 0.66666667,\n    \"completion_coverage\": 1.0,\n    \"dataset_samples\": 3,\n    \"run_id\": \"right\",\n    \"valid_samples\": 3\n  },\n  \"comparison\": {\n    \"accuracy_delta\": 0.0,\n    \"baseline_accuracy\": 0.66666667,\n    \"baseline_coverage\": 1.0,\n    \"candidate_accuracy\": 0.66666667,\n    \"candidate_coverage\": 1.0,\n    \"min_coverage\": 0.5,\n    \"min_pairs\": 1,\n    \"paired_sample_ids\": [\n      \"line\u2028separator\",\n      \"next\u0085line\",\n      \"paragraph\u2029separator\"\n    ],\n    \"paired_samples\": 3,\n    \"status\": \"comparable\",\n    \"transitions\": {\n      \"both_fail\": 0,\n      \"both_pass\": 1,\n      \"improved\": 1,\n      \"regressed\": 1\n    },\n    \"union_samples\": 3\n  },\n  \"diagnostics\": {\n    \"conflicting_attempts\": 0,\n    \"duplicate_records\": 0,\n    \"infrastructure_error_attempts\": 0,\n    \"pending_attempts\": 0\n  },\n  \"exclusions\": {\n    \"absent_from_baseline\": 0,\n    \"absent_from_candidate\": 0,\n    \"content_mismatch\": 0,\n    \"missing_valid_result\": 0,\n    \"policy_mismatch\": 0\n  },\n  \"schema_version\": \"1.0\"\n}\n"
+      },
+      "security_controls": {
+        "cap_drop": [
+          "ALL"
+        ],
+        "image": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+        "memory": 536870912,
+        "memory_swap": 536870912,
+        "mounts": [],
+        "nano_cpus": 1000000000,
+        "network_mode": "none",
+        "pids_limit": 64,
+        "privileged": false,
+        "security_opt": [
+          "no-new-privileges"
+        ],
+        "user": "1000:1000"
+      },
+      "signal_style_exit": false,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "expected_case_count": 2,
+  "full_suite_completed": false,
+  "image_id": "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+  "infrastructure_errors": [],
+  "inventory_sha256": "fe2f8e872611f077d86f4225c7f6810d0fae81347218423d3e6c76f043b5a0ab",
+  "package_hashes": {
+    "__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+    "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "attempts.py": "13966b65d7f9de43621ee99c6197e7272565bddcf89b0db9efd1f7008adff840",
+    "cli.py": "01c7d9930d87c6d214c145c8b62a8f10e369bf4c47673bb87921131b6e250d8f",
+    "compatibility.py": "b2533969a2278b9b1e6c1b63a2108c62ab41b4df9b24cc73750c8d25119a69be",
+    "loader.py": "bf612b7138ba4a4203df0cd7404ce9c9a80e5994929fccee23b308bc1f8682ad",
+    "metrics.py": "3455f58443253c581a1ccdea0726232402a76055b8d85a54ccc8560d407a3506",
+    "report.py": "b57b03144cb6917d663a23a5b946fd2c04ee0fc4f7fc9ff56d64b230457ebaef",
+    "validation.py": "1d4a5b3b46582c9b710be663b6687f2714f39b053b75f4920df151e582c52a1e"
+  },
+  "passed_count": 2,
+  "reward": 1,
+  "runner_hashes": {
+    "candidate_executor.py": "e1020a7408709efd590e7a85b524d854bba9fc953c642cbedc8695e490764083",
+    "container_case.py": "e071b81aa02158507677658d425d3b5cd4c687418328f704b155676daf4f7a9d",
+    "execution_policy.py": "7d05ac6fe780d7e28997b146c73ffd1bbc7a531c0f6eb4ef1c6d42ee1693f9c6",
+    "trusted_grade.py": "49330e54e8d7a98e0d9ef4aee017cfe9da08cae90d2948c5ecc3399be59807f9"
+  },
+  "status": "diagnostic",
+  "suite_scope": "diagnostic",
+  "unexecuted_case_ids": [],
+  "verifier_hashes": {
+    "case_inventory.json": "fe2f8e872611f077d86f4225c7f6810d0fae81347218423d3e6c76f043b5a0ab",
+    "fixture_factory.py": "77300eea5c7c32699de82f7bccc98755f09be4c06c445465b8d69ae0a4a6c633",
+    "fixtures/README.md": "e4d74e87b0e3e65c1825931b73d592c0c23735f85cc4b042e6a37bb34faabc6f",
+    "fixtures/public/clean-expected.json": "512c214d394e8ab3ca309a8fcaf9f90f8c5d5377514c0a79aa053049025a8a1f",
+    "fixtures/public/datasets/control.json": "cee1f2d1a0b04884e94befef110f96882c0917e0472943f9a422c42a0ad993da",
+    "fixtures/public/datasets/example-v1.json": "ba577d09081d4b52b6e17c655186d5fc7442db84cc54e10943c6583440aebe5c",
+    "fixtures/public/datasets/example-v2.json": "25121d4a4cff4d0c027f5090fd9561a407082ad397b8c85b50004e7dcf76806b",
+    "fixtures/public/main-expected.json": "edbb02d89585aaf2ab408595ef4351863b1bb7d688ba87df6ee850ff1b499ef4",
+    "fixtures/public/policies.json": "4b22587ca6ebea739d158f928023f5c9be4b4434aabd3eb022554c75aa37e0f0",
+    "fixtures/public/results.jsonl": "ce7e2fa402e3af2bed173eb92f560fca69878282048e0d0f82cca222e1f460ae",
+    "fixtures/public/runs.json": "e331c3ee1e909dbcb6d17ee30fffd06063463cb547830175edefa527e0d63b96",
+    "invalid_cases.py": "6c8c2700d4856d81c9ca61bfceb5d47e855b4ba8b705e64a7c8eb453b6a9a45e",
+    "test.sh": "fe7da98b0efba1167e6b89453c1e10ef55e1fd6f975539d6f00dbc4559cc15d5",
+    "test_behavior.py": "3c009fc3f43d27f53e81acd17416ab09130af313923e2a50cebd9c42909ded9d",
+    "valid_cases.py": "7bf2b4a0d548103d6698a8bd9b428763ee651019d1595a7e7cc880988c9535d8"
+  },
+  "workers": 4
+}

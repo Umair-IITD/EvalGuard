@@ -1,0 +1,11 @@
+{
+  "shortcut": {
+    "status": "diagnostic",
+    "authoritative": false,
+    "benchmark_reward": null,
+    "diagnostic_reward": 0,
+    "case_count": 10,
+    "passed_count": 2,
+    "expected_diagnostic_failure_verified": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "docker",
+    "ps",
+    "-a",
+    "--no-trunc",
+    "--format",
+    "{{.ID}} {{.State}}"
+  ],
+  "exit_code": 0,
+  "stdout": "29811c99c1f400dccf3389d7122cbd328e29f401f535a0e9403b021889a41dd7 exited\n",
+  "stderr": "",
+  "elapsed_seconds": 0.5631983999628574,
+  "before": "29811c99c1f400dccf3389d7122cbd328e29f401f535a0e9403b021889a41dd7 exited\n",
+  "unchanged": true,
+  "owned_cleanup_verified": {
+    "baseline": true,
+    "apply": true,
+    "oracle": true,
+    "shortcut": true
+  },
+  "unrelated_containers_removed": false
+}

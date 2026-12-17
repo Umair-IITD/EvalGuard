@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "trial_count": 5,
+  "trials": [
+    {
+      "run_id": "codex-3717c0a23db3493798d4e98d51e4b60a",
+      "status": "passed",
+      "provider_session_id": "01a2801a-4d1a-7983-b139-015af8555c4f",
+      "package_files": 9,
+      "reward": 1,
+      "executed_cases": 469,
+      "full_coverage": true,
+      "guest_cleanup": true,
+      "grader_cleanup": true
+    },
+    {
+      "run_id": "codex-f23c9d4c209440f0a2fa9405941b0436",
+      "status": "passed",
+      "provider_session_id": "01a2802b-9d77-7f60-8f81-abe5eabb98be",
+      "package_files": 9,
+      "reward": 1,
+      "executed_cases": 469,
+      "full_coverage": true,
+      "guest_cleanup": true,
+      "grader_cleanup": true
+    },
+    {
+      "run_id": "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+      "status": "passed",
+      "provider_session_id": "01a2803a-9865-77d3-838d-366ab617b8e1",
+      "package_files": 9,
+      "reward": 1,
+      "executed_cases": 469,
+      "full_coverage": true,
+      "guest_cleanup": true,
+      "grader_cleanup": true
+    },
+    {
+      "run_id": "codex-99298752ff2b4fdea84005b8401ab2ce",
+      "status": "passed",
+      "provider_session_id": "01a28048-661e-7f00-8a69-c89e4a7a7a08",
+      "package_files": 9,
+      "reward": 1,
+      "executed_cases": 469,
+      "full_coverage": true,
+      "guest_cleanup": true,
+      "grader_cleanup": true
+    },
+    {
+      "run_id": "codex-8a800873747e4e97a798c77b369c9ccb",
+      "status": "passed",
+      "provider_session_id": "01a28055-c17a-79a1-bfcc-70a7c0043964",
+      "package_files": 9,
+      "reward": 1,
+      "executed_cases": 469,
+      "full_coverage": true,
+      "guest_cleanup": true,
+      "grader_cleanup": true
+    }
+  ],
+  "aggregate": {
+    "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+    "groups": [
+      {
+        "model_id": "gpt-6.2-sol",
+        "model_version": "unavailable",
+        "harness": "Codex CLI over SSH",
+        "harness_version": "0.177.4",
+        "reasoning_effort": "medium",
+        "solver_budget_seconds": 600,
+        "valid_attempts": 5,
+        "successes": 5,
+        "pass_at_1": 1.0,
+        "pass_at_3": 1.0,
+        "provisional": false,
+        "invalid_attempts": 0,
+        "unresolved_attempts": 0,
+        "run_ids": [
+          "codex-3717c0a23db3493798d4e98d51e4b60a",
+          "codex-f23c9d4c209440f0a2fa9405941b0436",
+          "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+          "codex-99298752ff2b4fdea84005b8401ab2ce",
+          "codex-8a800873747e4e97a798c77b369c9ccb"
+        ]
+      }
+    ],
+    "excluded_trials": [],
+    "total_attempts": 5
+  }
+}

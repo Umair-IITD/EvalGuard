@@ -1,0 +1,27 @@
+{
+  "prestart": {
+    "passed": true,
+    "observation": "RuntimeError: pre-start isolation policy mismatch: user"
+  },
+  "unknown-copy": {
+    "passed": true,
+    "observation": "RuntimeError: report artifact copy failed: Cannot connect to Docker daemon"
+  },
+  "oom": {
+    "passed": true,
+    "observation": "candidate_resource_exhaustion: Docker OOMKilled"
+  },
+  "signal_oom_deadline": {
+    "passed": true,
+    "note": "mock state classification, no actual OOM/signal exhaustion"
+  },
+  "duplicate_receipt_content": {
+    "passed": true
+  },
+  "postfreeze_public_drift": {
+    "passed": true
+  },
+  "postfreeze_script_drift": {
+    "passed": true
+  }
+}

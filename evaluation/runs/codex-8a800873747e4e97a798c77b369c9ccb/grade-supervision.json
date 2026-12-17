@@ -1,0 +1,23 @@
+{
+  "cleanup_checks": [
+    {
+      "container_ids": [],
+      "exit_code": 0,
+      "operation": "list_owned"
+    },
+    {
+      "container_ids": [],
+      "exit_code": 0,
+      "operation": "verify_absence"
+    }
+  ],
+  "container_cleanup_verified": true,
+  "elapsed_seconds": 468.664,
+  "grading_deadline_seconds": 2715.4483164000258,
+  "label": "evalguard.calibration.owner=a83170b8ed8345f18f9d1e3bc742175d",
+  "raw_stdout_or_stderr_retained": false,
+  "status": "completed",
+  "synthetic": false,
+  "worker_exit": 0,
+  "worker_termination_verified": true
+}

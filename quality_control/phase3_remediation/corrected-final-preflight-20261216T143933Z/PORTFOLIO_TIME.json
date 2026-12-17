@@ -1,0 +1,11 @@
+{
+  "category": "additional portfolio development; assessment history unchanged",
+  "prior_segment_start": "2026-12-16T14:39:33+00:00",
+  "prior_segment_end": "2026-12-16T14:47:25.958821+00:00",
+  "prior_elapsed_seconds": 472.958821,
+  "recovery_measured_start": "2026-12-16T14:53:38+00:00",
+  "recovery_measured_end": "2026-12-16T14:56:04.747696+00:00",
+  "recovery_elapsed_seconds": 146.747696,
+  "total_recorded_seconds": 619.706517,
+  "limitations": "Prior segment includes actual in-flight validation through completion. Account transfer interval excluded; no additional author-side activity inferred. Initial recovery read before first captured clock is unmeasured. Final response overhead not included."
+}

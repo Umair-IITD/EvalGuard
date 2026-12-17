@@ -1,0 +1,18 @@
+{
+  "harness": "Codex CLI over SSH",
+  "harness_version": "0.177.4",
+  "instruction_sha256": "02712994971f329db1abb61e258932564e115c3f669420d7342ddb421b072d8e",
+  "model_id": "gpt-6.2-sol",
+  "model_version": "unavailable",
+  "provider_session_id": null,
+  "public_bundle_sha256": "47af6a683f438e986bae43e0b2bdd41d65d32328da0955f93d596ffae22ad41f",
+  "reason": "trial not completed",
+  "reasoning_effort": "medium",
+  "run_id": "codex-99298752ff2b4fdea84005b8401ab2ce",
+  "session_id": "session-1470226a249243c995e351eab990edf0",
+  "solver_budget_seconds": 600,
+  "solver_isolation_verified": false,
+  "started_utc": "2026-12-16T19:15:06.865286+00:00",
+  "status": "invalid",
+  "synthetic": false
+}

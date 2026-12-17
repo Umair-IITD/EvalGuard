@@ -1,0 +1,186 @@
+[
+  {
+    "argv": [
+      "git",
+      "init",
+      "--initial-branch=codex/delivery-v1"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "Initialized empty Git repository in C:/Users/HP/Desktop/EvalGuard-Phase5B-20261216T205126Z/git-staging/.git/\n",
+    "stderr": "",
+    "elapsed_seconds": 0.13317250000545755
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "--local",
+      "core.autocrlf",
+      "false"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 0.06666720000794157
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "--local",
+      "core.safecrlf",
+      "true"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 0.07345550000900403
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "--local",
+      "core.attributesfile",
+      "nul"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 0.07356699998490512
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "--local",
+      "user.name",
+      "EvalGuard local delivery"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 0.07349969999631867
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "--local",
+      "user.email",
+      "evalguard@local.invalid"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 0.06741190000320785
+  },
+  {
+    "argv": [
+      "git",
+      "add",
+      "--pathspec-from-file=C:\\Users\\HP\\Desktop\\Liitos-Terminal-Bench\\quality_control\\phase5b-20261216T205126Z\\initial-stage-paths.nul",
+      "--pathspec-file-nul"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 5.525998500001151
+  },
+  {
+    "argv": [
+      "git",
+      "commit",
+      "-m",
+      "chore(release): preserve bytes for private Git archive delivery"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "[codex/delivery-v1 (root-commit) 5450f3a] chore(release): preserve bytes for private Git archive delivery\n 311 files changed, 314649 insertions(+)\n create mode 100644 .gitattributes\n create mode 100644 LIMITATIONS.md\n create mode 100644 PHASE5A_COMPLETION.md\n create mode 100644 PORTFOLIO_TIME_LOG.md\n create mode 100644 PROVENANCE.md\n create mode 100644 README.md\n create mode 100644 RELEASE_VERIFICATION.json\n create mode 100644 REPRODUCTION.md\n create mode 100644 SUBMISSION_INVENTORY.json\n create mode 100644 TIME_LOG.md\n create mode 100644 docs/ENGINEERING_CONTRACT.md\n create mode 100644 evaluation/PHASE4_COMPLETION.md\n create mode 100644 evaluation/calibration-summary.json\n create mode 100644 evaluation/failure_analysis.md\n create mode 100644 evaluation/model_summary.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/__init__.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/__main__.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/attempts.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/cli.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/compatibility.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/loader.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/metrics.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/report.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/candidate/evalguard/validation.py\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/cleanup.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/collection.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade-supervision.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade/results.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/grade/reward.txt\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/reservation.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/runtime.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/solver.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/transfer.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/trial.json\n create mode 100644 evaluation/runs/codex-3717c0a23db3493798d4e98d51e4b60a/workspace.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/__init__.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/__main__.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/attempts.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/cli.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/compatibility.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/loader.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/metrics.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/report.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/candidate/evalguard/validation.py\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/cleanup.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/collection.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade-supervision.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade/results.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/grade/reward.txt\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/reservation.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/runtime.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/solver.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/transfer.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/trial.json\n create mode 100644 evaluation/runs/codex-8a800873747e4e97a798c77b369c9ccb/workspace.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/__init__.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/__main__.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/attempts.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/cli.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/compatibility.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/loader.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/metrics.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/report.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/candidate/evalguard/validation.py\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/cleanup.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/collection.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade-supervision.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade/results.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/grade/reward.txt\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/reservation.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/runtime.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/solver.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/transfer.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/trial.json\n create mode 100644 evaluation/runs/codex-99298752ff2b4fdea84005b8401ab2ce/workspace.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/__init__.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/__main__.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/attempts.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/cli.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/compatibility.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/loader.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/metrics.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/report.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/candidate/evalguard/validation.py\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/cleanup.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/collection.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade-supervision.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade/results.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/grade/reward.txt\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/reservation.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/runtime.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/solver.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/transfer.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/trial.json\n create mode 100644 evaluation/runs/codex-aeb0f7080cfd4a69916aad5dfbf98097/workspace.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/__init__.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/__main__.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/attempts.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/cli.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/compatibility.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/loader.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/metrics.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/report.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/candidate/evalguard/validation.py\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/cleanup.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/collection.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade-supervision.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade/results.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/grade/reward.txt\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/reservation.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/runtime.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/solver.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/transfer.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/trial.json\n create mode 100644 evaluation/runs/codex-f23c9d4c209440f0a2fa9405941b0436/workspace.json\n create mode 100644 evaluation/trial_manifest.json\n create mode 100644 provenance/original/README.md\n create mode 100644 provenance/original/tasks/eval-comparability-repair/README.md\n create mode 100644 provenance/phase5a/PORTFOLIO_TIME_LOG.md\n create mode 100644 provenance/phase5a/README.md\n create mode 100644 provenance/phase5a/REPRODUCTION.md\n create mode 100644 provenance/phase5a/SUBMISSION_INVENTORY.json\n create mode 100644 quality_control/ACCEPTANCE_MATRIX.md\n create mode 100644 quality_control/HARBOR_LIFECYCLE.md\n create mode 100644 quality_control/HARBOR_SCHEMA.md\n create mode 100644 quality_control/PHASE3_REVIEW.md\n create mode 100644 quality_control/PHASE3_VALIDATION.md\n create mode 100644 quality_control/PHASE4_COMPLETION.md\n create mode 100644 quality_control/clean-expected.json\n create mode 100644 quality_control/main-expected.json\n create mode 100644 quality_control/phase2-receipt.json\n create mode 100644 quality_control/phase3/mutation-results.json\n create mode 100644 quality_control/phase3/mutations/B01/results.json\n create mode 100644 quality_control/phase3/mutations/B01/reward.txt\n create mode 100644 quality_control/phase3/mutations/B02/results.json\n create mode 100644 quality_control/phase3/mutations/B02/reward.txt\n create mode 100644 quality_control/phase3/mutations/B03/results.json\n create mode 100644 quality_control/phase3/mutations/B03/reward.txt\n create mode 100644 quality_control/phase3/mutations/B04/results.json\n create mode 100644 quality_control/phase3/mutations/B04/reward.txt\n create mode 100644 quality_control/phase3/mutations/B05/results.json\n create mode 100644 quality_control/phase3/mutations/B05/reward.txt\n create mode 100644 quality_control/phase3/mutations/B06/results.json\n create mode 100644 quality_control/phase3/mutations/B06/reward.txt\n create mode 100644 quality_control/phase3/mutations/B07/results.json\n create mode 100644 quality_control/phase3/mutations/B07/reward.txt\n create mode 100644 quality_control/phase3/mutations/B08/results.json\n create mode 100644 quality_control/phase3/mutations/B08/reward.txt\n create mode 100644 quality_control/phase3/mutations/B09/results.json\n create mode 100644 quality_control/phase3/mutations/B09/reward.txt\n create mode 100644 quality_control/phase3/mutations/B10/results.json\n create mode 100644 quality_control/phase3/mutations/B10/reward.txt\n create mode 100644 quality_control/phase3_remediation/actual-copy-diagnostics.json\n create mode 100644 quality_control/phase3_remediation/baseline-a/results.json\n create mode 100644 quality_control/phase3_remediation/baseline-a/reward.txt\n create mode 100644 quality_control/phase3_remediation/baseline-b/results.json\n create mode 100644 quality_control/phase3_remediation/baseline-b/reward.txt\n create mode 100644 quality_control/phase3_remediation/controlled-timeout/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/controlled-timeout/results.json\n create mode 100644 quality_control/phase3_remediation/controlled-timeout/reward.txt\n create mode 100644 quality_control/phase3_remediation/corrected-final-preflight-20261216T143933Z/PORTFOLIO_TIME.json\n create mode 100644 quality_control/phase3_remediation/default-clean/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/default-clean/results.json\n create mode 100644 quality_control/phase3_remediation/default-clean/reward.txt\n create mode 100644 quality_control/phase3_remediation/default-cli-clean/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/default-cli-clean/results.json\n create mode 100644 quality_control/phase3_remediation/default-cli-clean/reward.txt\n create mode 100644 quality_control/phase3_remediation/deployment-c-20261216T122340Z/PORTFOLIO_TIME.json\n create mode 100644 quality_control/phase3_remediation/disk-observations.jsonl\n create mode 100644 quality_control/phase3_remediation/disk-quota-probe.json\n create mode 100644 quality_control/phase3_remediation/export-byte-regression.json\n create mode 100644 quality_control/phase3_remediation/final-freeze.json\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/INDEPENDENT_FREEZE_REVIEW.md\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/INDEPENDENT_PHASE4_REVIEW.md\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/PORTFOLIO_TIME.json\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-two-mounts.json\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/actual-vm-preflight.json\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/all-trial-lifecycle-validation.json\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/final-runtime-summary.json\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/freeze-validation.json\n create mode 100644 quality_control/phase3_remediation/final-runtime-20261216T182137Z/runtime-checks-final.json\n create mode 100644 quality_control/phase3_remediation/host-disk-observations.jsonl\n create mode 100644 quality_control/phase3_remediation/id-only/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/id-only/results.json\n create mode 100644 quality_control/phase3_remediation/id-only/reward.txt\n create mode 100644 quality_control/phase3_remediation/infrastructure-correction-20261216T093753Z/PORTFOLIO_TIME.json\n create mode 100644 quality_control/phase3_remediation/invalid-absence/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/invalid-absence/results.json\n create mode 100644 quality_control/phase3_remediation/invalid-absence/reward.txt\n create mode 100644 quality_control/phase3_remediation/isolation-probe/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/isolation-probe/results.json\n create mode 100644 quality_control/phase3_remediation/isolation-probe/reward.txt\n create mode 100644 quality_control/phase3_remediation/missing-output/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/missing-output/results.json\n create mode 100644 quality_control/phase3_remediation/missing-output/reward.txt\n create mode 100644 quality_control/phase3_remediation/mock-disk-pressure.json\n create mode 100644 quality_control/phase3_remediation/mock-regressions.json\n create mode 100644 quality_control/phase3_remediation/oracle-a/results.json\n create mode 100644 quality_control/phase3_remediation/oracle-a/reward.txt\n create mode 100644 quality_control/phase3_remediation/oracle-b/results.json\n create mode 100644 quality_control/phase3_remediation/oracle-b/reward.txt\n create mode 100644 quality_control/phase3_remediation/original-image-inventory.json\n create mode 100644 quality_control/phase3_remediation/protected-preflight-20261216T133752Z/PORTFOLIO_TIME.json\n create mode 100644 quality_control/phase3_remediation/public-export-persistent.json\n create mode 100644 quality_control/phase3_remediation/public-export.json\n create mode 100644 quality_control/phase3_remediation/report-limit/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/report-limit/results.json\n create mode 100644 quality_control/phase3_remediation/report-limit/reward.txt\n create mode 100644 quality_control/phase3_remediation/runtime-diagnosis-20261215T202407Z/PORTFOLIO_TIME.json\n create mode 100644 quality_control/phase3_remediation/shortcut/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/shortcut/results.json\n create mode 100644 quality_control/phase3_remediation/shortcut/reward.txt\n create mode 100644 quality_control/phase3_remediation/signal-style-invalid/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/signal-style-invalid/results.json\n create mode 100644 quality_control/phase3_remediation/signal-style-invalid/reward.txt\n create mode 100644 quality_control/phase3_remediation/solved-c/apply.json\n create mode 100644 quality_control/phase3_remediation/solved-d/apply.json\n create mode 100644 quality_control/phase3_remediation/stdout-limit/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/stdout-limit/results.json\n create mode 100644 quality_control/phase3_remediation/stdout-limit/reward.txt\n create mode 100644 quality_control/phase3_remediation/supervisor-b2-20261216T105456Z/PORTFOLIO_TIME.json\n create mode 100644 quality_control/phase3_remediation/trusted-tests-after-probes.json\n create mode 100644 quality_control/phase3_remediation/unicode/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/unicode/results.json\n create mode 100644 quality_control/phase3_remediation/unicode/reward.txt\n create mode 100644 quality_control/phase3_remediation/unsafe-output/diagnostic_reward.txt\n create mode 100644 quality_control/phase3_remediation/unsafe-output/results.json\n create mode 100644 quality_control/phase3_remediation/unsafe-output/reward.txt\n create mode 100644 release/EXPOSURE_REVIEW.md\n create mode 100644 release/METADATA_RECONCILIATION.json\n create mode 100644 release/PHASE5A_INPUT.json\n create mode 100644 release/RELEASE_CONTEXT.json\n create mode 100644 release/task.release.toml\n create mode 100644 scripts/build_phase3_candidates.py\n create mode 100644 scripts/calibration_grade.py\n create mode 100644 scripts/calibration_process.py\n create mode 100644 scripts/calibration_protocol.py\n create mode 100644 scripts/calibration_state.py\n create mode 100644 scripts/candidate_executor.py\n create mode 100644 scripts/container_case.py\n create mode 100644 scripts/evidence_paths.py\n create mode 100644 scripts/execution_policy.py\n create mode 100644 scripts/export_release_v1.py\n create mode 100644 scripts/export_solver_bundle.py\n create mode 100644 scripts/export_submission.py\n create mode 100644 scripts/guest_runtime/README.md\n create mode 100644 scripts/guest_runtime/client.py\n create mode 100644 scripts/guest_runtime/evalguard-supervisor.service\n create mode 100644 scripts/guest_runtime/install.py\n create mode 100644 scripts/guest_runtime/policy.py\n create mode 100644 scripts/guest_runtime/provider_events.py\n create mode 100644 scripts/guest_runtime/server.py\n create mode 100644 scripts/guest_runtime/service.py\n create mode 100644 scripts/guest_runtime/systemd_control.py\n create mode 100644 scripts/guest_runtime/worker.py\n create mode 100644 scripts/phase3_validation.py\n create mode 100644 scripts/release_inventory_v1.py\n create mode 100644 scripts/reproduce_probes.py\n create mode 100644 scripts/run_calibration.py\n create mode 100644 scripts/trusted_grade.py\n create mode 100644 scripts/verify_release_v1.py\n create mode 100644 scripts/verify_reproduction_v1.py\n create mode 100644 scripts/vm_guest.py\n create mode 100644 scripts/vm_preflight.py\n create mode 100644 scripts/vm_solver_transport.py\n create mode 100644 tasks/eval-comparability-repair/README.md\n create mode 100644 tasks/eval-comparability-repair/environment/.dockerignore\n create mode 100644 tasks/eval-comparability-repair/environment/Dockerfile\n create mode 100644 tasks/eval-comparability-repair/environment/starter/README.md\n create mode 100644 tasks/eval-comparability-repair/environment/starter/data/datasets/control.json\n create mode 100644 tasks/eval-comparability-repair/environment/starter/data/datasets/example-v1.json\n create mode 100644 tasks/eval-comparability-repair/environment/starter/data/datasets/example-v2.json\n create mode 100644 tasks/eval-comparability-repair/environment/starter/data/policies.json\n create mode 100644 tasks/eval-comparability-repair/environment/starter/data/results.jsonl\n create mode 100644 tasks/eval-comparability-repair/environment/starter/data/runs.json\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/__init__.py\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/__main__.py\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/attempts.py\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/cli.py\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/compatibility.py\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/loader.py\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/metrics.py\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/report.py\n create mode 100644 tasks/eval-comparability-repair/environment/starter/evalguard/validation.py\n create mode 100644 tasks/eval-comparability-repair/instruction.md\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/__init__.py\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/__main__.py\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/attempts.py\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/cli.py\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/compatibility.py\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/loader.py\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/metrics.py\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/report.py\n create mode 100644 tasks/eval-comparability-repair/solution/reference/evalguard/validation.py\n create mode 100644 tasks/eval-comparability-repair/solution/solve.sh\n create mode 100644 tasks/eval-comparability-repair/task.toml\n create mode 100644 tasks/eval-comparability-repair/tests/case_inventory.json\n create mode 100644 tasks/eval-comparability-repair/tests/fixture_factory.py\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/README.md\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/public/clean-expected.json\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/public/datasets/control.json\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/public/datasets/example-v1.json\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/public/datasets/example-v2.json\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/public/main-expected.json\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/public/policies.json\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/public/results.jsonl\n create mode 100644 tasks/eval-comparability-repair/tests/fixtures/public/runs.json\n create mode 100644 tasks/eval-comparability-repair/tests/invalid_cases.py\n create mode 100644 tasks/eval-comparability-repair/tests/test.sh\n create mode 100644 tasks/eval-comparability-repair/tests/test_behavior.py\n create mode 100644 tasks/eval-comparability-repair/tests/valid_cases.py\n",
+    "stderr": "",
+    "elapsed_seconds": 1.2417292000027373
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "5450f3a1f659a1c6dd52a48e2f684c381eda899f\n",
+    "stderr": "",
+    "elapsed_seconds": 0.05699539999477565
+  },
+  {
+    "argv": [
+      "git",
+      "show",
+      "HEAD:.gitattributes"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "* -text\n",
+    "stderr": "",
+    "elapsed_seconds": 0.07349809998413548
+  },
+  {
+    "argv": [
+      "git",
+      "remote",
+      "-v"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 0.06705840001814067
+  },
+  {
+    "argv": [
+      "git",
+      "status",
+      "--porcelain"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 0.10492159999557771
+  },
+  {
+    "argv": [
+      "git",
+      "archive",
+      "--format=zip",
+      "--output=C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\initial-git-archive.zip",
+      "HEAD"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\git-staging",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_seconds": 0.3815308000193909
+  },
+  {
+    "argv": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction\\scripts\\verify_release_v1.py",
+      "--out",
+      "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\offline-git-archive.json"
+    ],
+    "cwd": "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"passed\", \"file_count\": 310, \"freeze_id\": \"f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d\", \"public_file_count\": 18, \"fresh_docker_reproduction\": false}\r\n",
+    "stderr": "",
+    "elapsed_seconds": 5.053103799989913
+  }
+]

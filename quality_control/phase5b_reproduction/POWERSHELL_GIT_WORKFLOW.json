@@ -1,0 +1,8 @@
+{
+    "docker_commands_executed":  false,
+    "archive":  "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\powershell-git-archive.zip",
+    "offline_check":  "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\offline-powershell-git.json",
+    "actual_powershell_archive_and_expand":  true,
+    "status":  "passed",
+    "extraction":  "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\powershell-archive-extraction"
+}

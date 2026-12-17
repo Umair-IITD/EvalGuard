@@ -1,0 +1,24 @@
+{
+  "unchanged": true,
+  "files_sha256": {
+    "tasks/eval-comparability-repair/tests/case_inventory.json": "fe2f8e872611f077d86f4225c7f6810d0fae81347218423d3e6c76f043b5a0ab",
+    "tasks/eval-comparability-repair/tests/fixture_factory.py": "77300eea5c7c32699de82f7bccc98755f09be4c06c445465b8d69ae0a4a6c633",
+    "tasks/eval-comparability-repair/tests/invalid_cases.py": "6c8c2700d4856d81c9ca61bfceb5d47e855b4ba8b705e64a7c8eb453b6a9a45e",
+    "tasks/eval-comparability-repair/tests/test.sh": "fe7da98b0efba1167e6b89453c1e10ef55e1fd6f975539d6f00dbc4559cc15d5",
+    "tasks/eval-comparability-repair/tests/test_behavior.py": "3c009fc3f43d27f53e81acd17416ab09130af313923e2a50cebd9c42909ded9d",
+    "tasks/eval-comparability-repair/tests/valid_cases.py": "7bf2b4a0d548103d6698a8bd9b428763ee651019d1595a7e7cc880988c9535d8",
+    "tasks/eval-comparability-repair/tests/fixtures/README.md": "e4d74e87b0e3e65c1825931b73d592c0c23735f85cc4b042e6a37bb34faabc6f",
+    "tasks/eval-comparability-repair/tests/__pycache__/fixture_factory.cpython-314.pyc": "2d8e29521dc0c07ffe99f04fd1bda75e4c9011571e5c1460a43b00df459f91d3",
+    "tasks/eval-comparability-repair/tests/__pycache__/invalid_cases.cpython-314.pyc": "04f0719046d5671951170d19a3da1fe2591e92e6710fb1f50fc18fd3df7de494",
+    "tasks/eval-comparability-repair/tests/__pycache__/test_behavior.cpython-314.pyc": "0e1d6a42c239a5c7e09d749d0c2289af9b9d2386284dbb00e261764c40a1fc65",
+    "tasks/eval-comparability-repair/tests/__pycache__/valid_cases.cpython-314.pyc": "b40ee185ef40fc4702eb09b9f70f90fb2853808f8e0410a00fcb2b694b6ec211",
+    "tasks/eval-comparability-repair/tests/fixtures/public/clean-expected.json": "512c214d394e8ab3ca309a8fcaf9f90f8c5d5377514c0a79aa053049025a8a1f",
+    "tasks/eval-comparability-repair/tests/fixtures/public/main-expected.json": "edbb02d89585aaf2ab408595ef4351863b1bb7d688ba87df6ee850ff1b499ef4",
+    "tasks/eval-comparability-repair/tests/fixtures/public/policies.json": "4b22587ca6ebea739d158f928023f5c9be4b4434aabd3eb022554c75aa37e0f0",
+    "tasks/eval-comparability-repair/tests/fixtures/public/results.jsonl": "ce7e2fa402e3af2bed173eb92f560fca69878282048e0d0f82cca222e1f460ae",
+    "tasks/eval-comparability-repair/tests/fixtures/public/runs.json": "e331c3ee1e909dbcb6d17ee30fffd06063463cb547830175edefa527e0d63b96",
+    "tasks/eval-comparability-repair/tests/fixtures/public/datasets/control.json": "cee1f2d1a0b04884e94befef110f96882c0917e0472943f9a422c42a0ad993da",
+    "tasks/eval-comparability-repair/tests/fixtures/public/datasets/example-v1.json": "ba577d09081d4b52b6e17c655186d5fc7442db84cc54e10943c6583440aebe5c",
+    "tasks/eval-comparability-repair/tests/fixtures/public/datasets/example-v2.json": "25121d4a4cff4d0c027f5090fd9561a407082ad397b8c85b50004e7dcf76806b"
+  }
+}

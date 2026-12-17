@@ -1,0 +1,831 @@
+{
+  "freeze_id": "f912a2d39b498e5c7678853db06852602444d8074f8bdca277ea7b248efc1a9d",
+  "groups": [
+    {
+      "model_id": "gpt-6.2-sol",
+      "model_version": "unavailable",
+      "harness": "Codex CLI over SSH",
+      "harness_version": "0.177.4",
+      "reasoning_effort": "medium",
+      "solver_budget_seconds": 600,
+      "valid_attempts": 5,
+      "successes": 5,
+      "pass_at_1": 1.0,
+      "pass_at_3": 1.0,
+      "provisional": false,
+      "invalid_attempts": 0,
+      "unresolved_attempts": 0,
+      "run_ids": [
+        "codex-3717c0a23db3493798d4e98d51e4b60a",
+        "codex-f23c9d4c209440f0a2fa9405941b0436",
+        "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+        "codex-99298752ff2b4fdea84005b8401ab2ce",
+        "codex-8a800873747e4e97a798c77b369c9ccb"
+      ],
+      "genuine_failed_attempts": 0,
+      "wilson_95_percent_interval": [
+        0.5655175352168251,
+        1
+      ]
+    }
+  ],
+  "excluded_trials": [],
+  "total_attempts": 5,
+  "scope": "Actual post-deadline portfolio calibration; original assessment unmodified",
+  "trials": [
+    {
+      "run_id": "codex-3717c0a23db3493798d4e98d51e4b60a",
+      "status": "graded",
+      "reason": null,
+      "provider_session_id": "01a2801a-4d1a-7983-b139-015af8555c4f",
+      "lifecycle_elapsed_seconds": 953.72,
+      "solver.json": {
+        "cgroup_empty": true,
+        "control": {
+          "cgroup_empty": true,
+          "exec_main_status": "0",
+          "external_deadline": false,
+          "observed_group": "/system.slice/egb2-session-71445fcbb70d4d2e8b17d0d681dea8fa-c5aaf2d4.service",
+          "observed_populated": true,
+          "systemd_result": "success",
+          "termination_verified": true
+        },
+        "deadline_attribution": null,
+        "harness_version": "0.177.4",
+        "model_id": "gpt-6.2-sol",
+        "model_version": "unavailable",
+        "mount_inventory": null,
+        "mount_inventory_sha256": null,
+        "normal_turn_completed": true,
+        "observations": {
+          "authenticated_request_completed": true,
+          "harmless_task_only": false,
+          "provider_request_completed": true
+        },
+        "outcome_classification": "completed",
+        "passed": true,
+        "probe": null,
+        "provider_ok": true,
+        "provider_session_id": "01a2801a-4d1a-7983-b139-015af8555c4f",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "status": "completed",
+        "synthetic": false,
+        "termination_verified": true,
+        "transport_deadline_seconds": 750
+      },
+      "cleanup.json": {
+        "cgroup_empty": true,
+        "cleanup_verified": true,
+        "exec_main_status": "0",
+        "external_deadline": false,
+        "model_id": "gpt-6.2-sol",
+        "normal_turn_completed": true,
+        "observed_group": "/system.slice/egb2-session-71445fcbb70d4d2e8b17d0d681dea8fa-c5aaf2d4.service",
+        "observed_populated": true,
+        "phase": "cleaned",
+        "probe_home": "/srv/evalguard-trials/session-71445fcbb70d4d2e8b17d0d681dea8fa/probe-home",
+        "probe_home_created": true,
+        "provider_ok": true,
+        "provider_session_id": "01a2801a-4d1a-7983-b139-015af8555c4f",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "solve_started": true,
+        "status": "passed",
+        "synthetic": false,
+        "systemd_result": "success",
+        "termination_verified": true,
+        "transport_deadline_seconds": 55,
+        "trial_id": "session-71445fcbb70d4d2e8b17d0d681dea8fa",
+        "unit": "egb2-session-71445fcbb70d4d2e8b17d0d681dea8fa-c5aaf2d4.service"
+      },
+      "collection.json": {
+        "package_hashes": {
+          "__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+          "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+          "attempts.py": "eb6d0a6dbead5b61e14d6f6069b64af3e8578f650d301ee4d7de2f249ad2db9d",
+          "cli.py": "f1e47500d05dcdb2b39bb6dd46dbebe0f3a82539f4506cab414d53b2ef2005ac",
+          "compatibility.py": "34e5cb6fbbce46618236369caef7e7b7af57eb57f66a0449700622eb0836379f",
+          "loader.py": "e303da3695002dba2d6b1bec49e85dbb8fa25d3f53d4064ab02e167ef11406d3",
+          "metrics.py": "51169ac20dcb0d62b0391cf0b3781ab34952c0cf63d06a01f753ff2f3142e759",
+          "report.py": "d14aeab159941ad829b9d18e3a33370cad699394049793f136d678191268c054",
+          "validation.py": "1eb208bd0b554011f25432a43f7faccd3658c63597cf52286cd17c1ee21c9b55"
+        },
+        "status": "passed",
+        "synthetic": false,
+        "termination_verified": true
+      },
+      "grade-supervision.json": {
+        "cleanup_checks": [
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "list_owned"
+          },
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "verify_absence"
+          }
+        ],
+        "container_cleanup_verified": true,
+        "elapsed_seconds": 659.275,
+        "grading_deadline_seconds": 6562.563144099999,
+        "label": "evalguard.calibration.owner=1d0a0ac5df5245a88f7c7c5294a5e93c",
+        "raw_stdout_or_stderr_retained": false,
+        "status": "completed",
+        "synthetic": false,
+        "worker_exit": 0,
+        "worker_termination_verified": true
+      },
+      "grade": {
+        "status": "success",
+        "benchmark_reward": 1,
+        "authoritative": true,
+        "executed_case_count": 469,
+        "expected_case_count": 469,
+        "full_suite_completed": true,
+        "elapsed_seconds": 658.223,
+        "passed_count": 469,
+        "infrastructure_errors": [],
+        "unexecuted_case_count": 0
+      },
+      "solver_transport_elapsed_seconds": 267.18688130000373,
+      "solver_duration_scope": "SSH protected-run call including helper overhead; not token-generation-only time"
+    },
+    {
+      "run_id": "codex-f23c9d4c209440f0a2fa9405941b0436",
+      "status": "graded",
+      "reason": null,
+      "provider_session_id": "01a2802b-9d77-7f60-8f81-abe5eabb98be",
+      "lifecycle_elapsed_seconds": 905.558,
+      "solver.json": {
+        "cgroup_empty": true,
+        "control": {
+          "cgroup_empty": true,
+          "exec_main_status": "0",
+          "external_deadline": false,
+          "observed_group": "/system.slice/egb2-session-7f90e82451cf4c5cab584b2d3296691d-11bb90cc.service",
+          "observed_populated": true,
+          "systemd_result": "success",
+          "termination_verified": true
+        },
+        "deadline_attribution": null,
+        "harness_version": "0.177.4",
+        "model_id": "gpt-6.2-sol",
+        "model_version": "unavailable",
+        "mount_inventory": null,
+        "mount_inventory_sha256": null,
+        "normal_turn_completed": true,
+        "observations": {
+          "authenticated_request_completed": true,
+          "harmless_task_only": false,
+          "provider_request_completed": true
+        },
+        "outcome_classification": "completed",
+        "passed": true,
+        "probe": null,
+        "provider_ok": true,
+        "provider_session_id": "01a2802b-9d77-7f60-8f81-abe5eabb98be",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "status": "completed",
+        "synthetic": false,
+        "termination_verified": true,
+        "transport_deadline_seconds": 750
+      },
+      "cleanup.json": {
+        "cgroup_empty": true,
+        "cleanup_verified": true,
+        "exec_main_status": "0",
+        "external_deadline": false,
+        "model_id": "gpt-6.2-sol",
+        "normal_turn_completed": true,
+        "observed_group": "/system.slice/egb2-session-7f90e82451cf4c5cab584b2d3296691d-11bb90cc.service",
+        "observed_populated": true,
+        "phase": "cleaned",
+        "probe_home": "/srv/evalguard-trials/session-7f90e82451cf4c5cab584b2d3296691d/probe-home",
+        "probe_home_created": true,
+        "provider_ok": true,
+        "provider_session_id": "01a2802b-9d77-7f60-8f81-abe5eabb98be",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "solve_started": true,
+        "status": "passed",
+        "synthetic": false,
+        "systemd_result": "success",
+        "termination_verified": true,
+        "transport_deadline_seconds": 55,
+        "trial_id": "session-7f90e82451cf4c5cab584b2d3296691d",
+        "unit": "egb2-session-7f90e82451cf4c5cab584b2d3296691d-11bb90cc.service"
+      },
+      "collection.json": {
+        "package_hashes": {
+          "__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+          "__main__.py": "f37ba06702db89a89bcf366928706e18cc956ce6eb48d05ac8d0f0f48869dde0",
+          "attempts.py": "6a611582e95f698636510dccccf8171d28d402cd12433a052c51126cb35bd3c1",
+          "cli.py": "0329644f4fc981c35f738d6a1683ed762b5adac119221fb2e57fdd8e45388ba7",
+          "compatibility.py": "fc91c54f8ec2a5a1fe4eb4c93829e365a932f8e128bcc1e16f570bef0095ffcd",
+          "loader.py": "cf6d0531fbbf22ee162e15ba299c8477735a0bb972c0234f7419aca359a0e4f5",
+          "metrics.py": "6ecf41bce91ba434979c762d9485ad9374bd6047d40484aa3a39c3d1d3d166e8",
+          "report.py": "d14aeab159941ad829b9d18e3a33370cad699394049793f136d678191268c054",
+          "validation.py": "e2024133d42e695eaf33eecf599e6938c19a5e240b511d8d8f58f8dbf3c90a7c"
+        },
+        "status": "passed",
+        "synthetic": false,
+        "termination_verified": true
+      },
+      "grade-supervision.json": {
+        "cleanup_checks": [
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "list_owned"
+          },
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "verify_absence"
+          }
+        ],
+        "container_cleanup_verified": true,
+        "elapsed_seconds": 655.452,
+        "grading_deadline_seconds": 5480.724455900006,
+        "label": "evalguard.calibration.owner=cc86f5997ca54ad5a746d016e7ea6d41",
+        "raw_stdout_or_stderr_retained": false,
+        "status": "completed",
+        "synthetic": false,
+        "worker_exit": 0,
+        "worker_termination_verified": true
+      },
+      "grade": {
+        "status": "success",
+        "benchmark_reward": 1,
+        "authoritative": true,
+        "executed_case_count": 469,
+        "expected_case_count": 469,
+        "full_suite_completed": true,
+        "elapsed_seconds": 654.148,
+        "passed_count": 469,
+        "infrastructure_errors": [],
+        "unexecuted_case_count": 0
+      },
+      "solver_transport_elapsed_seconds": 205.75569849999738,
+      "solver_duration_scope": "SSH protected-run call including helper overhead; not token-generation-only time"
+    },
+    {
+      "run_id": "codex-aeb0f7080cfd4a69916aad5dfbf98097",
+      "status": "graded",
+      "reason": null,
+      "provider_session_id": "01a2803a-9865-77d3-838d-366ab617b8e1",
+      "lifecycle_elapsed_seconds": 891.221,
+      "solver.json": {
+        "cgroup_empty": true,
+        "control": {
+          "cgroup_empty": true,
+          "exec_main_status": "0",
+          "external_deadline": false,
+          "observed_group": "/system.slice/egb2-session-b4bf9d80fe1e49fd9daede6d51321c51-55fbf78b.service",
+          "observed_populated": true,
+          "systemd_result": "success",
+          "termination_verified": true
+        },
+        "deadline_attribution": null,
+        "harness_version": "0.177.4",
+        "model_id": "gpt-6.2-sol",
+        "model_version": "unavailable",
+        "mount_inventory": null,
+        "mount_inventory_sha256": null,
+        "normal_turn_completed": true,
+        "observations": {
+          "authenticated_request_completed": true,
+          "harmless_task_only": false,
+          "provider_request_completed": true
+        },
+        "outcome_classification": "completed",
+        "passed": true,
+        "probe": null,
+        "provider_ok": true,
+        "provider_session_id": "01a2803a-9865-77d3-838d-366ab617b8e1",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "status": "completed",
+        "synthetic": false,
+        "termination_verified": true,
+        "transport_deadline_seconds": 750
+      },
+      "cleanup.json": {
+        "cgroup_empty": true,
+        "cleanup_verified": true,
+        "exec_main_status": "0",
+        "external_deadline": false,
+        "model_id": "gpt-6.2-sol",
+        "normal_turn_completed": true,
+        "observed_group": "/system.slice/egb2-session-b4bf9d80fe1e49fd9daede6d51321c51-55fbf78b.service",
+        "observed_populated": true,
+        "phase": "cleaned",
+        "probe_home": "/srv/evalguard-trials/session-b4bf9d80fe1e49fd9daede6d51321c51/probe-home",
+        "probe_home_created": true,
+        "provider_ok": true,
+        "provider_session_id": "01a2803a-9865-77d3-838d-366ab617b8e1",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "solve_started": true,
+        "status": "passed",
+        "synthetic": false,
+        "systemd_result": "success",
+        "termination_verified": true,
+        "transport_deadline_seconds": 55,
+        "trial_id": "session-b4bf9d80fe1e49fd9daede6d51321c51",
+        "unit": "egb2-session-b4bf9d80fe1e49fd9daede6d51321c51-55fbf78b.service"
+      },
+      "collection.json": {
+        "package_hashes": {
+          "__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+          "__main__.py": "b11bdae343df4d65bbd10e957c2eca5925b1928aa32bfc7e640bd461380f1aeb",
+          "attempts.py": "49ee8045936a26e812b19ba8c7ab15dc96434f1035548a2ff324c2aeec0908a5",
+          "cli.py": "491a010d273b04991fb4ffdf2d8c03363730da9864d762ffccb404aa1a484120",
+          "compatibility.py": "7ceff502d6caac00d4729a84db8c3cddf18f033ea1053f721f1bcfb88ffa8322",
+          "loader.py": "e0e3dda1670fa577d6194521a64be03290b452aea10bcec3d7b88153d4034a5a",
+          "metrics.py": "5634d59e91b66e2833d766774f77b3fa3af855c9e314dc4956960dece4439ffe",
+          "report.py": "e0921f6e97edffa2cc3a2b7aaf1f478445ef24df860ede7e26cab0dc9d4a85c1",
+          "validation.py": "e86f2868903a38105c464e9d02e8eadf1cd6b94c7411fe76a38ffd67a84995f8"
+        },
+        "status": "passed",
+        "synthetic": false,
+        "termination_verified": true
+      },
+      "grade-supervision.json": {
+        "cleanup_checks": [
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "list_owned"
+          },
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "verify_absence"
+          }
+        ],
+        "container_cleanup_verified": true,
+        "elapsed_seconds": 536.313,
+        "grading_deadline_seconds": 4439.890957600015,
+        "label": "evalguard.calibration.owner=e73996a264c94035aab9f64b8fd3ec1b",
+        "raw_stdout_or_stderr_retained": false,
+        "status": "completed",
+        "synthetic": false,
+        "worker_exit": 0,
+        "worker_termination_verified": true
+      },
+      "grade": {
+        "status": "success",
+        "benchmark_reward": 1,
+        "authoritative": true,
+        "executed_case_count": 469,
+        "expected_case_count": 469,
+        "full_suite_completed": true,
+        "elapsed_seconds": 535.271,
+        "passed_count": 469,
+        "infrastructure_errors": [],
+        "unexecuted_case_count": 0
+      },
+      "solver_transport_elapsed_seconds": 285.4621412999986,
+      "solver_duration_scope": "SSH protected-run call including helper overhead; not token-generation-only time"
+    },
+    {
+      "run_id": "codex-99298752ff2b4fdea84005b8401ab2ce",
+      "status": "graded",
+      "reason": null,
+      "provider_session_id": "01a28048-661e-7f00-8a69-c89e4a7a7a08",
+      "lifecycle_elapsed_seconds": 868.917,
+      "solver.json": {
+        "cgroup_empty": true,
+        "control": {
+          "cgroup_empty": true,
+          "exec_main_status": "0",
+          "external_deadline": false,
+          "observed_group": "/system.slice/egb2-session-1470226a249243c995e351eab990edf0-dd8fe327.service",
+          "observed_populated": true,
+          "systemd_result": "success",
+          "termination_verified": true
+        },
+        "deadline_attribution": null,
+        "harness_version": "0.177.4",
+        "model_id": "gpt-6.2-sol",
+        "model_version": "unavailable",
+        "mount_inventory": null,
+        "mount_inventory_sha256": null,
+        "normal_turn_completed": true,
+        "observations": {
+          "authenticated_request_completed": true,
+          "harmless_task_only": false,
+          "provider_request_completed": true
+        },
+        "outcome_classification": "completed",
+        "passed": true,
+        "probe": null,
+        "provider_ok": true,
+        "provider_session_id": "01a28048-661e-7f00-8a69-c89e4a7a7a08",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "status": "completed",
+        "synthetic": false,
+        "termination_verified": true,
+        "transport_deadline_seconds": 750
+      },
+      "cleanup.json": {
+        "cgroup_empty": true,
+        "cleanup_verified": true,
+        "exec_main_status": "0",
+        "external_deadline": false,
+        "model_id": "gpt-6.2-sol",
+        "normal_turn_completed": true,
+        "observed_group": "/system.slice/egb2-session-1470226a249243c995e351eab990edf0-dd8fe327.service",
+        "observed_populated": true,
+        "phase": "cleaned",
+        "probe_home": "/srv/evalguard-trials/session-1470226a249243c995e351eab990edf0/probe-home",
+        "probe_home_created": true,
+        "provider_ok": true,
+        "provider_session_id": "01a28048-661e-7f00-8a69-c89e4a7a7a08",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "solve_started": true,
+        "status": "passed",
+        "synthetic": false,
+        "systemd_result": "success",
+        "termination_verified": true,
+        "transport_deadline_seconds": 55,
+        "trial_id": "session-1470226a249243c995e351eab990edf0",
+        "unit": "egb2-session-1470226a249243c995e351eab990edf0-dd8fe327.service"
+      },
+      "collection.json": {
+        "package_hashes": {
+          "__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+          "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+          "attempts.py": "0e934c657eda618ff38a68b0f3d5311b78fa078cc1d0f268936054af822ad9cf",
+          "cli.py": "01c7d9930d87c6d214c145c8b62a8f10e369bf4c47673bb87921131b6e250d8f",
+          "compatibility.py": "51427aa9929c922cf5bebd87074d44f3ae57a853151bcc3399ce17af16936d15",
+          "loader.py": "58845ac1399aa4cdc662e50ed19470164855cbb9d848da252fb8897b64f46f46",
+          "metrics.py": "74a285361bd05440374eeaacac419b84e1fd60715c89807b0ab369803118df06",
+          "report.py": "57813511da21c598a88bdf7cedda04b69ac7ff7eb082a1b7ee0bd372048e98e4",
+          "validation.py": "531362a14b8bba183bf0fd3d5802f4536424be6bf1359221c351880d8b5517d0"
+        },
+        "status": "passed",
+        "synthetic": false,
+        "termination_verified": true
+      },
+      "grade-supervision.json": {
+        "cleanup_checks": [
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "list_owned"
+          },
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "verify_absence"
+          }
+        ],
+        "container_cleanup_verified": true,
+        "elapsed_seconds": 551.24,
+        "grading_deadline_seconds": 3553.1223816000065,
+        "label": "evalguard.calibration.owner=d4ab412482934ed4a6df4721dfa4e0e2",
+        "raw_stdout_or_stderr_retained": false,
+        "status": "completed",
+        "synthetic": false,
+        "worker_exit": 0,
+        "worker_termination_verified": true
+      },
+      "grade": {
+        "status": "success",
+        "benchmark_reward": 1,
+        "authoritative": true,
+        "executed_case_count": 469,
+        "expected_case_count": 469,
+        "full_suite_completed": true,
+        "elapsed_seconds": 549.988,
+        "passed_count": 469,
+        "infrastructure_errors": [],
+        "unexecuted_case_count": 0
+      },
+      "solver_transport_elapsed_seconds": 254.11406849999912,
+      "solver_duration_scope": "SSH protected-run call including helper overhead; not token-generation-only time"
+    },
+    {
+      "run_id": "codex-8a800873747e4e97a798c77b369c9ccb",
+      "status": "graded",
+      "reason": null,
+      "provider_session_id": "01a28055-c17a-79a1-bfcc-70a7c0043964",
+      "lifecycle_elapsed_seconds": 729.124,
+      "solver.json": {
+        "cgroup_empty": true,
+        "control": {
+          "cgroup_empty": true,
+          "exec_main_status": "0",
+          "external_deadline": false,
+          "observed_group": "/system.slice/egb2-session-a7ac6ec576b54ca4850288150b175f24-7cee39fa.service",
+          "observed_populated": true,
+          "systemd_result": "success",
+          "termination_verified": true
+        },
+        "deadline_attribution": null,
+        "harness_version": "0.177.4",
+        "model_id": "gpt-6.2-sol",
+        "model_version": "unavailable",
+        "mount_inventory": null,
+        "mount_inventory_sha256": null,
+        "normal_turn_completed": true,
+        "observations": {
+          "authenticated_request_completed": true,
+          "harmless_task_only": false,
+          "provider_request_completed": true
+        },
+        "outcome_classification": "completed",
+        "passed": true,
+        "probe": null,
+        "provider_ok": true,
+        "provider_session_id": "01a28055-c17a-79a1-bfcc-70a7c0043964",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "status": "completed",
+        "synthetic": false,
+        "termination_verified": true,
+        "transport_deadline_seconds": 750
+      },
+      "cleanup.json": {
+        "cgroup_empty": true,
+        "cleanup_verified": true,
+        "exec_main_status": "0",
+        "external_deadline": false,
+        "model_id": "gpt-6.2-sol",
+        "normal_turn_completed": true,
+        "observed_group": "/system.slice/egb2-session-a7ac6ec576b54ca4850288150b175f24-7cee39fa.service",
+        "observed_populated": true,
+        "phase": "cleaned",
+        "probe_home": "/srv/evalguard-trials/session-a7ac6ec576b54ca4850288150b175f24/probe-home",
+        "probe_home_created": true,
+        "provider_ok": true,
+        "provider_session_id": "01a28055-c17a-79a1-bfcc-70a7c0043964",
+        "runtime_identity": {
+          "config_sha256": "0c61b75df30e02d35edc072bc7a391ab0b233487b0f89e1323989f3ccc710086",
+          "dependencies_sha256": {
+            "/etc/systemd/system/evalguard-supervisor.service": "9083e7a2e8edf6c69192154feac4da485b3da89de54476ec2c4115c99a5fa421",
+            "/opt/evalguard/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "9a073c8d6862d78257f05069dbc1b426903e394403c0666d28a8ed2a33839976",
+            "/usr/bin/bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+            "/usr/bin/systemctl": "de4c5cdd03758593036da105a57f959b76bd1ad6e0d1e567d29d16458aeaddf6",
+            "/usr/bin/systemd-run": "132133b730684e848dac376b16b43316285cb9302c209ed0777569e4e39f809f",
+            "/usr/local/bin/codex": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+            "/usr/local/libexec/evalguard-solver-launcher": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/README.md": "2d03ea91d3d6d21f02f788d9c39f98cf755059e9fcd6a5104b7b4639660bb2ab",
+            "/usr/local/libexec/evalguard-supervisor/client.py": "0036a9f769e9022d22ea7031f70f68234cc14a29ae79834e7ecea23d3801ba3b",
+            "/usr/local/libexec/evalguard-supervisor/policy.py": "e58bcd74653e6b995045d2a0bf7296d6ea226d8033d9526b926557123b44bca8",
+            "/usr/local/libexec/evalguard-supervisor/provider_events.py": "e9ecdadad7bcdeda477ce7ccda6ec81dec1835673a93089cdedb484d1859f5fc",
+            "/usr/local/libexec/evalguard-supervisor/server.py": "e5f21b890800eed05228dd81e9fb025b577948480babff53a611007d0eca92ca",
+            "/usr/local/libexec/evalguard-supervisor/service.py": "84ea0a0076e1879e19d2b7ea153b26600515c9c601926a9b3c809260de59041b",
+            "/usr/local/libexec/evalguard-supervisor/systemd_control.py": "9844036f23a179281f8e6efcecf680d7d7fc41ef911be1dc905209582c9d1e86",
+            "/usr/local/libexec/evalguard-supervisor/worker.py": "e637f4e60996527a816e15f789efef444e35c80011457b552000b01546aa6a2b"
+          }
+        },
+        "schema_version": 1,
+        "solve_started": true,
+        "status": "passed",
+        "synthetic": false,
+        "systemd_result": "success",
+        "termination_verified": true,
+        "transport_deadline_seconds": 55,
+        "trial_id": "session-a7ac6ec576b54ca4850288150b175f24",
+        "unit": "egb2-session-a7ac6ec576b54ca4850288150b175f24-7cee39fa.service"
+      },
+      "collection.json": {
+        "package_hashes": {
+          "__init__.py": "ee76a67a72dc1be064cdd63c099f066386237d75bf05ee0e5a07e671c99e2f85",
+          "__main__.py": "67177c93658cd73600e11340b5550fa69bbed6f447eb7fe8158d96fda9a52fb2",
+          "attempts.py": "b7c33a47cfd04b729c7fb52e4114bf53455580b925322ee21b36b5672be06139",
+          "cli.py": "d0b2a6c024c23244bb5b58575eb8f371dcbfe875aaacc9d1a3945691d166914f",
+          "compatibility.py": "de32cbf588001d92ce543ca23cb1e4bd73028bcfd2aa57db6cf3d03db22aa4a6",
+          "loader.py": "fc475c4a661320d8e7d5327b43e08cde399183096d1e6f8cdee5e8448d382e31",
+          "metrics.py": "1ecb2d5de145353ff773af4b21758e20bf0249a807a957c41b3dcf320c017778",
+          "report.py": "d14aeab159941ad829b9d18e3a33370cad699394049793f136d678191268c054",
+          "validation.py": "0060c78fe5a79c39aefdbb5646e74c7ceae87c058e91a5e3d890bbc949901d55"
+        },
+        "status": "passed",
+        "synthetic": false,
+        "termination_verified": true
+      },
+      "grade-supervision.json": {
+        "cleanup_checks": [
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "list_owned"
+          },
+          {
+            "container_ids": [],
+            "exit_code": 0,
+            "operation": "verify_absence"
+          }
+        ],
+        "container_cleanup_verified": true,
+        "elapsed_seconds": 468.664,
+        "grading_deadline_seconds": 2715.4483164000258,
+        "label": "evalguard.calibration.owner=a83170b8ed8345f18f9d1e3bc742175d",
+        "raw_stdout_or_stderr_retained": false,
+        "status": "completed",
+        "synthetic": false,
+        "worker_exit": 0,
+        "worker_termination_verified": true
+      },
+      "grade": {
+        "status": "success",
+        "benchmark_reward": 1,
+        "authoritative": true,
+        "executed_case_count": 469,
+        "expected_case_count": 469,
+        "full_suite_completed": true,
+        "elapsed_seconds": 467.644,
+        "passed_count": 469,
+        "infrastructure_errors": [],
+        "unexecuted_case_count": 0
+      },
+      "solver_transport_elapsed_seconds": 218.23070590000134,
+      "solver_duration_scope": "SSH protected-run call including helper overhead; not token-generation-only time"
+    }
+  ],
+  "model_snapshot_limitation": "Requested alias only; exact provider model snapshot unavailable",
+  "resource_policy": "One solver then one trusted4-worker grader; no solve/grade overlap",
+  "statistical_method": "Existing calibration_protocol.aggregate + Wilson95% z=1.959963984540054",
+  "grading_policy": "Fixed staged batches8, timeout30, workers4; reward1 requires all469"
+}

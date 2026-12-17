@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction\\scripts\\verify_reproduction_v1.py",
+    "--kind",
+    "apply",
+    "--evidence",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\solved\\apply.json",
+    "--package",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\solved\\evalguard",
+    "--image",
+    "sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950",
+    "--out",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\apply-review.json"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"status\": \"passed\", \"solve_exit\": 0, \"stale_package_file_removed\": true, \"container_id\": \"08efb016f6fa0ec686292166c9aa0e6fc32517c43f12bdf0b91fa1fe771f70ff\", \"actual_solve_execution\": true}\n",
+  "stderr": ""
+}

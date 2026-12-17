@@ -1,0 +1,24 @@
+{
+  "known-absence": {
+    "command": [
+      "docker",
+      "cp",
+      "0d50a81c170fd671f011eba0750ae92bd1d59a67223482ae09826c6f4c340456:/workspace/output/report.json",
+      "-"
+    ],
+    "exit_code": 1,
+    "stderr": "Error response from daemon: Could not find the file /workspace/output/report.json in container 0d50a81c170fd671f011eba0750ae92bd1d59a67223482ae09826c6f4c340456\n",
+    "known_missing_path": true
+  },
+  "unknown-copy": {
+    "command": [
+      "docker",
+      "cp",
+      "evalguard-nonexistent-e15c2acc92cf4383917487b0dfa31ca6:/workspace/output/report.json",
+      "-"
+    ],
+    "exit_code": 1,
+    "stderr": "Error response from daemon: No such container: evalguard-nonexistent-e15c2acc92cf4383917487b0dfa31ca6\n",
+    "known_missing_path": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction\\scripts\\verify_reproduction_v1.py",
+    "--kind",
+    "baseline",
+    "--evidence",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\baseline",
+    "--package",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\archive-reproduction\\tasks\\eval-comparability-repair\\environment\\starter\\evalguard",
+    "--image",
+    "sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950",
+    "--out",
+    "C:\\Users\\HP\\Desktop\\EvalGuard-Phase5B-20261216T205126Z\\evidence\\baseline-review.json"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"status\": \"passed\", \"kind\": \"baseline\", \"image_id\": \"sha256:d4570547427a6b908015893e80db53dced641c90dab3857fee34aa452bcc5950\", \"case_count\": 8, \"passed_count\": 3, \"benchmark_reward\": 0, \"full_suite_completed\": false, \"execution_controls_verified\": 8, \"historical_calibration_modified\": false, \"candidate_code_executed_on_host\": false}\n",
+  "stderr": ""
+}

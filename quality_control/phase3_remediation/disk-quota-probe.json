@@ -1,0 +1,18 @@
+{
+  "command": [
+    "docker",
+    "create",
+    "--network",
+    "none",
+    "--storage-opt",
+    "size=1024M",
+    "sha256:ce466ec2af4d7e56f4d0b52cc5b3c95e4d1fd8357243e28cbfcb32dbdf74d79a",
+    "true"
+  ],
+  "exit_code": 0,
+  "stdout": "d2859da9026be29f21a71ff6954ff6d9e8828addfb5c11027f83587156a7a057\n",
+  "stderr": "",
+  "hard_quota_verified": false,
+  "policy": "No disk-filling test; monitor free Docker storage before every grade and between every8candidate starts; stop below max(10GiB,5% total).",
+  "cleanup_exit": 0
+}
